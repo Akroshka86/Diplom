@@ -1,0 +1,28 @@
+{
+ "python": "3.11.9",
+ "platform": "Windows-10-10.0.26300-SP0",
+ "packages": {
+  "torch": "2.12.0",
+  "transformers": "5.9.0",
+  "numpy": "2.4.1",
+  "scipy": "1.17.1",
+  "scikit-learn": "1.9.1",
+  "soundfile": "0.14.0",
+  "praat-parselmouth": "0.4.7",
+  "matplotlib": "3.11.2",
+  "huggingface-hub": "1.16.4"
+ },
+ "pretrained_sha256": "3249fe98bfc62fcbc26067f724716a6ec49d12c4728a2af1df659013905dff21",
+ "source_hashes": {
+  "architectures.py": "10588770b22d18d52d7dbb76cd9a44086a3ec3f0c1eee8a02813bf183c025dc5",
+  "audit_checks.py": "c17ab49d8cc6e69dc3be89ec79fe4136dc4e8e85ecd0e7bcbcb0fe54be9ccab4",
+  "cache_wav.py": "e04168edacfd7d39154120c5fa3f3af9495449b50affb865bbcb4dee7bd3d09f",
+  "data.py": "9cdcef87b4165acaf0f331054b8da5e16000918df7c7d280bcca8fd0c04220ed",
+  "infer.py": "6f889b7ba0760b82dc0993e9377ac789f1016b16cd927be298c01ef01c82b031",
+  "report.py": "458807a92aee7df821328fb399ee9f77cbd9114ae49aabf05cbde075504639a4",
+  "run.py": "6cdd5e56fb98afa9baef679274ea6da003bc07ffd1dd695c95878ded847fe2d6",
+  "scoring.py": "d97b7af7149fbf9559799244001d869776e746f4ddbac851143c6562194d8933",
+  "test_pipeline.py": "e23adbdcad3c10a8891df2d39b61f6e4a6cbebe6a58b78b43d2a0643b6063aae",
+  "train_demo.py": "26e0a8488bb9683b2a956238c76058948faae4f75f6c2144df7c0032d983b50c"
+ }
+}

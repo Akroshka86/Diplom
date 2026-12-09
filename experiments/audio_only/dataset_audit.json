@@ -1,0 +1,174 @@
+{
+ "recordings": 46,
+ "duration_seconds": 2897.2866875,
+ "rows_by_task": {
+  "syllable": 6168,
+  "pause": 4210
+ },
+ "source_class_counts": {
+  "syllable": {
+   "S": 881,
+   "none": 3132,
+   "RL": 184,
+   "H": 285,
+   "FL": 370,
+   "FH": 387,
+   "PRE": 69,
+   "SL": 307,
+   "AM": 35,
+   "UP": 45,
+   "FR": 176,
+   "RF": 8,
+   "FM": 63,
+   "AH": 30,
+   "DESC": 1,
+   "RH": 53,
+   "RM": 14,
+   "LV": 115,
+   "SC": 3,
+   "ASC+SL": 5,
+   "AL": 3,
+   "ASC": 2
+  },
+  "pause": {
+   "none": 3653,
+   "P2": 123,
+   "P1": 398,
+   "ungraded": 9,
+   "P3": 26,
+   "None": 1
+  }
+ },
+ "usable_events": {
+  "syllable": {
+   "S": 881,
+   "RL": 184,
+   "H": 285,
+   "FL": 370,
+   "FH": 387,
+   "PRE": 69,
+   "SL": 307,
+   "AM": 35,
+   "UP": 45,
+   "FR": 176,
+   "RF": 8,
+   "RH": 53,
+   "FM": 63,
+   "AH": 30,
+   "DESC": 1,
+   "LV": 115,
+   "RM": 14,
+   "ASC+SL": 5,
+   "SC": 3,
+   "AL": 3,
+   "ASC": 2
+  },
+  "pause": {
+   "P2": 110,
+   "P1": 378,
+   "P3": 16
+  }
+ },
+ "covered_seconds": [
+  1562.7200000000003,
+  869.3499999999667
+ ],
+ "exclusions": {
+  "pause_missing_next_word": 140,
+  "ungraded": 9,
+  "None": 1
+ },
+ "duplicate_rows": 0,
+ "exact_duplicate_audio": [],
+ "source_hashes": {
+  "rich_examples.jsonl": "f981bc4c3534bc516ad5f6ac195254b2d31243f93817ac2f53b9938e80a885c7",
+  "rich_extensions.jsonl": "5218203827af15c46fbf59389eda076e8fa9984104d1d2421cd1f21bfa95d240",
+  "rich_recovered.jsonl": "7b26140f801d81bb585e57948b83e79f41eac6f0fe39f53ffe612ed56491e358"
+ },
+ "classes": [
+  [
+   "none",
+   "AH",
+   "AL",
+   "AM",
+   "ASC",
+   "ASC+SL",
+   "DESC",
+   "FH",
+   "FL",
+   "FM",
+   "FR",
+   "H",
+   "LV",
+   "PRE",
+   "RF",
+   "RH",
+   "RL",
+   "RM",
+   "S",
+   "SC",
+   "SL",
+   "UP"
+  ],
+  [
+   "none",
+   "P1",
+   "P2",
+   "P3"
+  ]
+ ],
+ "symbols": {
+  "S": "ˈ",
+  "H": "ˌ",
+  "FR": "∨",
+  "RF": "∧",
+  "LV": ">",
+  "SL": "ﻻ",
+  "SC": "⤻",
+  "UP": "↑",
+  "PRE": "⁻",
+  "DESC": "↘",
+  "ASC": "↗",
+  "ASC+SL": "↗ﻻ",
+  "P1": "¦",
+  "P2": "|",
+  "P3": "||",
+  "none": "",
+  "FL": "\\ₗ",
+  "FM": "\\ₘ",
+  "FH": "\\ₕ",
+  "RL": "/ₗ",
+  "RM": "/ₘ",
+  "RH": "/ₕ",
+  "AL": "→ₗ",
+  "AM": "→ₘ",
+  "AH": "→ₕ"
+ },
+ "temporal_reference": "Syllable nucleus midpoint from earlier forced alignment; pause interval from word offsets. Proxy timing, not manual event boundaries.",
+ "negative_coverage": "Syllable head: retained fully mapped words only. Pause head: retained known junction intervals only. Outside coverage is ignored in loss and evaluation.",
+ "limitations": [
+  "No independent manual verification of exhaustive coverage within retained words",
+  "No verified physical pause boundaries",
+  "Cross-file near-duplicate audio has not yet been ruled out",
+  "Publication rights require confirmation from corpus rights holders"
+ ],
+ "near_duplicate_screen": {
+  "method": "4-second log-Mel fingerprints, 1-second stride, cosine > .999; candidate screen only",
+  "candidates": [],
+  "windows": 2752
+ },
+ "passages": 119,
+ "fully_represented_passages": [
+  16,
+  8
+ ],
+ "transcribed_words": 5116,
+ "retained_syllable_words": 4662,
+ "target_sha256": "420c07cb3d881878a466642de11e8caa0b1dae2e6eafbb1e061a8b1a0725b798",
+ "excluded_word_fraction": 0.08874120406567632,
+ "excluded_pause_row_fraction": 0.035629453681710214,
+ "coverage_fractions": [
+  0.5393736169576074,
+  0.300056602527694
+ ]
+}

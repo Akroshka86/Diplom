@@ -1,4 +1,74 @@
-.venv/
+# Local Python environments, caches and temporary files
+.venv*/
+venv/
 .cache/
 __pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+*.log
+*.tmp
+*.tmp.*
+Thumbs.db
+.DS_Store
+
+# Machine-local settings; examples may be committed
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Corpus media, downloaded corpora and derived data stay local
+/Dataset/
+/data/asr/
+/data/ivie/
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.db-wal
+*.db-shm
+
+# Learned weights (do not ignore models/ globally: v2/models contains Python code)
+*.joblib
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+
+# Previous generated outputs; keep human-reviewed source annotation files in data/
+/results/
+/experiments/audio_only/cache/
+/experiments/audio_only/pretrained/
+/experiments/audio_only/models/
+/experiments/audio_only/pilot_v*/
+/experiments/audio_only/predictions/
+/experiments/audio_only/figures/
+/experiments/audio_only/metrics.json
+/experiments/audio_only/targets.json
+/experiments/audio_only/smoke.json
+/experiments/audio_only/gpu_*diagnostics.json
+/experiments/audio_only/gpu_setup_validation.json
+/experiments/audio_only/local_gpu_runs*/
+/experiments/audio_only/local_gpu_cache*/
+/experiments/audio_only/local_gpu_demo*/
+
+# v2 run state and outputs; retain .gitkeep and model source files
+/experiments/audio_only_v2/results/*
+!/experiments/audio_only_v2/results/.gitkeep
+/experiments/audio_only_v2/checkpoints/*
+!/experiments/audio_only_v2/checkpoints/.gitkeep
+/experiments/audio_only_v2/reports/
+/experiments/audio_only_v2/selections/
+/experiments/audio_only_v2/diagnostics/
+/experiments/audio_only_v2/progress.json
+/experiments/audio_only_v2/*.lock
+
+# Intentionally NOT ignored: Python/PowerShell source, configs/, requirements,
+# annotation references/reviews in data/, Marking system.docx, README/AUDIT,
+# compact audio_only/metrics.csv, report.md and report_tables/ for publication.
 

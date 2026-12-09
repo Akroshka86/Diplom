@@ -1,0 +1,8 @@
+{
+ "name": "facebook/wav2vec2-base",
+ "frozen_parameters": 94371712,
+ "trainable_encoder_parameters": 0,
+ "chunk_seconds": 10.0,
+ "feature_stride_seconds": 0.02,
+ "asr_decoder_used": false
+}
