@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Паузы внутри предложения</title>
+<style>
+body{font:17px/1.5 system-ui;color:#222;max-width:42rem;margin:2rem auto;padding:0 1rem}
+h1{line-height:1.15}fieldset{border:1px solid #ccc;padding:1rem;margin:1.3rem 0;border-radius:.5rem}
+legend{font-weight:650}audio,textarea{width:100%}label{display:inline-block;margin:.5rem 1rem 0 0;cursor:pointer}
+button{font:inherit;padding:.45rem .8rem}textarea{box-sizing:border-box;font:inherit}
+</style>
+<h1>Паузы внутри предложения</h1>
+<p>Прослушайте стык двух слов у черты. Отметьте «Есть», если слышите даже короткий перерыв. Если одного прослушивания мало, повторите фрагмент.</p>
+<!--CASES-->
+<p id="count" aria-live="polite"></p>
+<button id="copy" disabled>Скопировать ответы для чата</button>
+<textarea hidden readonly rows="8" aria-label="Ответы для отправки в чат"></textarea>
+<script>
+const cases = [...document.querySelectorAll('fieldset')];
+const key = 'internal-pause-MANIFEST_KEY';
+const summary = document.querySelector('#count'), copy = document.querySelector('#copy'), box=document.querySelector('textarea');
+let saved;
+try { saved=JSON.parse(localStorage.getItem(key)) } catch {}
+cases.forEach((card,i)=>{
+  for (const input of card.querySelectorAll('input')) input.checked=input.value===saved?.[i];
+  const player=card.querySelector('audio');
+  player.onplay=()=>{ for(const other of document.querySelectorAll('audio')) if(other!==player)other.pause() };
+});
+function refresh(){
+  const values=cases.map(card=>card.querySelector(':checked')?.value || '');
+  const n=values.filter(Boolean).length;
+  summary.textContent='Отмечено '+n+' из '+cases.length;
+  copy.disabled=n!==cases.length;
+  box.value=values.map((v,i)=>(i+1)+') '+v).join('\n');
+  try {localStorage.setItem(key,JSON.stringify(values))} catch {}
+}
+document.addEventListener('change',refresh);
+copy.onclick=async()=>{
+  try {await navigator.clipboard.writeText(box.value); summary.textContent='Ответы скопированы. Вставьте их в чат.'}
+  catch {box.hidden=false;box.select();summary.textContent='Скопируйте выделенные ответы и вставьте их в чат.'}
+};
+refresh();
+</script></html>

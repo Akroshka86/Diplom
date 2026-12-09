@@ -1,0 +1,28 @@
+﻿record_id,audio,left,right,left_end_s,right_start_s,reference,prediction
+5,5_An Expensive Holiday.mp3,Ellen,Hello,5.45,5.75,0,1
+5,5_An Expensive Holiday.mp3,Ben,Hello,6.9,6.93,0,1
+5,5_An Expensive Holiday.mp3,Eddie,Have,8.72,9.32,0,1
+10,10_Joyce Royal_s Rolls Royce.mp3,a,terrible,7.96,7.96,0,1
+10,10_Joyce Royal_s Rolls Royce.mp3,annoying,Roy,12.02,12.02,1,0
+10,10_Joyce Royal_s Rolls Royce.mp3,Roy,It's,12.53,12.91,0,1
+15,15_An Interesting Film.mp3,coming,to,8.29,8.29,0,1
+20,20_A Damaged Telephone Line.mp3,Hello,This,8.59,8.59,0,1
+20,20_A Damaged Telephone Line.mp3,Daisy,This,13.0,13.0,0,1
+25,25_Cuckoo Clock.mp3,like,some,6.23,6.23,0,1
+25,25_Cuckoo Clock.mp3,cream,in,6.89,6.89,0,1
+25,25_Cuckoo Clock.mp3,coffee,Mrs,7.66,7.66,0,1
+25,25_Cuckoo Clock.mp3,Kate,Karen,10.19,10.19,0,1
+30,30_A proud parent.mp3,all,the,4.87,4.87,0,1
+30,30_A proud parent.mp3,Oh,yes,7.43,7.43,0,1
+30,30_A proud parent.mp3,Ruby,is,9.45,9.45,1,0
+30,30_A proud parent.mp3,cleverest,one,10.25,10.25,0,1
+30,30_A proud parent.mp3,one,She's,10.54,10.93,0,1
+30,30_A proud parent.mp3,librarian,in,12.05,12.05,1,0
+30,30_A proud parent.mp3,in,the,12.16,12.16,0,1
+40,40_At the Butcher_s Shop.mp3,morning,Mrs,15.03,15.03,1,0
+40,40_At the Butcher_s Shop.mp3,Charles,I'd,17.75,18.15,0,1
+40,40_At the Butcher_s Shop.mp3,like,some,18.62,18.62,0,1
+40,40_At the Butcher_s Shop.mp3,children's,lunch,20.13,20.13,0,1
+45,45_Stephen Fry.mp3,Thank,you,1.24,1.24,0,1
+45,45_Stephen Fry.mp3,you,Dan,3.04,3.61,1,0
+45,45_Stephen Fry.mp3,pleasure,to,9.09,9.09,0,1

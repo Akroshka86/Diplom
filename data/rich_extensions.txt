@@ -1,0 +1,127 @@
+[2]
+[S]Here you [FL]are. [FL]Thanks. [S]That's e[RL]nough.
+A[FR]lana! [FR]Margaret! [S]Come into the [FR]garden. [S]Tara [FR]Darling [P2] and [S]Markus [FR]Marsh [P2] are [S]dancing on the [FL]grass.
+[PRE]In the [FR]dark?
+They are [SL]dancing under the [FR]stars.
+Fan[FR]tastic! And [S]Bart [S]Jackson is [S]playing his gui[FR]tar.
+[S]Just [S]look at [FR]Tara! She [S]can't [FR]dance but she [SL]looks [UP]very [FR]smart.
+[S]Look at [FR]Markus. What a [S]fabulous [FH]dancer!
+[SL]What an a[SL]ttractive [FH]couple they [H]are! Let's [SL]take a [FR]photograph of [H]them.
+
+[6]
+[PRE]A [RH]mistake? My [FR]timetable [H]says: [P2] [S]Baker [S]Street [AM]train [P1] [S]eight eigh[FH]teen.
+[FL]Oh [P2] [FL]no. The [S]Baker [S]Street [S]train [S]leaves at [S]eight oh [FL]eight.
+At [S]eight oh [FR]eight?
+They [S]changed the [FR]timetable [P2] at the [S]end of [FL]April. It's the [S]first of [FL]May to[RL]day.
+[RH]Changed it? [S]May I [S]see the [S]new [FR]timetable? [S]What does it [FL]say?
+It [FR]says: [P2] [S]Baker [S]Street [S]train [P2] [S]eight oh [FL]eight.
+[FL]Oh [P2] [FL]no, [P2] you're [FL]right. The [S]train [RL]isn't [H]late. [FL]I [H]am.
+
+[7]
+[PRE]Ex[FH]cuse [H]me, [P2] [S]Miss [FL]Luke.
+[RL]Yes, [H]Lucy?
+[PRE]There's some [FH]chewing [H]gum [P2] on [S]your [FH]shoe.
+[SL]Who [SL]threw [SL]their [FH]chewing [H]gum on the [RL]floor? [PRE]Was it [FL]you, [RL]Lucy?
+[FH]No, [P2] Miss [FL]Luke. [SL]It was [FR]Susan.
+[RH]Who?
+[AM]Susan [P1] [FH]Duke.
+[PRE]It wasn't [FH]me, [P2] stupid. [SL]It was [FR]Julie.
+[PRE]It was [FH]you!
+[PRE]It wasn't [FL]me! [SL]My [SL]mouth's [FH]full of [H]chewing [H]gum. [FH]Look, [P2] Miss [RL]Luke!
+[SL]Stop [SL]pulling my [FH]hair, [P2] [RL]Susan. [PRE]It was [FH]you!
+[FR]You!
+[FR]You!
+[PRE]Ex[FH]cuse [RL]me! [PRE]If [S]you [FL]two [P2] con[S]tinue with [S]this [FH]rudeness, [P2] you can [S]stay [S]after [FL]school [P2] in[FH]stead of [H]going to the [FH]pool.
+
+[8]
+[FL]No. That [S]fat [FL]lady [P2] with the [S]big [S]black [FH]handbag [P2] in her [S]left [FL]hand.
+[S]Is she [S]standing [S]next to the [FR]lavatory?
+[FL]Yes. She's [S]travelling to [S]Amster[FL]dam.
+You're [FH]mad, [H]Anne, I [S]don't under[FH]stand.
+You [FL]see, [P2] [S]when she [S]went [FL]into the [RL]lavatory [P2] she [S]didn't [FH]have that [H]handbag in her [H]hand, [P2] and [FH]now [LV]she's...
+
+[9]
+[SL]Buy a [SL]bottle of "[FH]Onwash", [P1] Mrs. [FR]Bloggs!
+"[FR]Onwash" [P1] is [S]so [FH]soft and [FL]strong.
+You [SL]don't [SL]want [SL]lots of [SL]hot [FH]water with "[RL]Onwash".
+It is [SL]not a [SL]long [FH]job with "[RL]Onwash".
+[S]Use "[FR]Onwash" [H]often.
+[S]You won't be [FH]sorry [P1] when [SL]you've [SL]got "[FR]Onwash".
+[FH]Every[RL]body [S]wants "[FH]Onwash".
+"[FR]Onwash" is [UP]so [FH]popular!
+
+[12]
+[S]Look [S]out of the [FH]window.
+[FL]No. My [S]eyes are [FL]closed, [P2] and I'm [SL]going to [SL]go to [FH]sleep a[H]gain.
+[RH]Oh! [SL]Don't [SL]go to [FH]sleep, [P2] [RL]Joe. [S]Look at the [FR]snow!
+[FR]Snow? But it's [SL]only Oc[FH]tober. I [FH]know [H]there's [H]no [H]snow.
+[S]Come [S]over to the [FH]window, [P2] [RL]Joe.
+You're [FH]joking, [P2] Joanna. There's [S]no [FL]snow.
+[S]O[RL]K. I'll [SL]put my [SL]coat [RL]on [P2] and [S]go [RH]out [P2] and [SL]make a [FR]snowball [P2] and [SL]throw it at [SL]your [FR]nose, [P2] [S]Joe [RL]Jones!
+
+[19]
+[FL]Thanks, [H]Bob. [FH]Somebody [H]gave me [H]this [FH]blouse for my [H]birthday.
+[S]What a [UP]beautiful [FH]blouse! It's [S]got... [LV]mm... er... [S]blue [FH]butterflies [H]on it.
+And [S]big [S]black [FH]buttons.
+[S]Did... er... [LV]mm... [FH]Ruby [S]buy it for [RL]you?
+[FH]Yes. And my [S]brother [S]gave me a [S]book a[S]bout [FH]birds.
+I [FH]didn't re[H]member your [RL]birthday, [H]Barbara. I'm [FH]terribly [H]sorry. I've been [S]so [S]busy with my [S]new [FH]job. I [S]left my [FL]old [H]job. The [S]one in the [FL]pub. [S]Guess [RH]what? I'm [S]driving a [FH]cab.
+A [FR]cabbie! Con[H]gratu[FL]lations! [SL]Don't [SL]worry about the [SL]birthday [FL]present, [H]Bob. But, re[S]member that [FR]proverb: "[S]Better late than [FR]never".
+
+[23]
+[S]Helena's [FR]husband [P1] has [S]had an accident [S]on his [FH]horse.
+[S]How [FH]awful! [PRE]Is he [FR]injured?
+[FH]Yes. [PRE]He's been [S]taken to [FR]hospital in an [FH]ambulance.
+How [S]did it [FH]happen?
+He was [FH]hit [P1] by an [S]ice-[FH]cream [H]van. It was on the [FH]crossing [P1] just be[S]hind his [FH]house.
+[UP]How [FH]horrible!
+He's [S]having an e[S]mergency ope[S]ration in [S]hospital [FR]now. [S]Poor [FH]Helena! She's [S]so un[FH]happy.
+Per[S]haps [S]he'll be [S]all [FH]right, [H]Holly.
+[S]I [FH]hope [H]so.
+
+[27]
+You [SL]met [S]him in the [FH]summer. He's [S]very [FL]small.
+[S]Oh, yes. [S]I re[S]member [FL]Tim. He's [SL]very [FL]smart. And he has [S]charming [FL]manners. [S]Does his [S]family [S]come from [RL]Cambridge?
+[FH]Yes. [LV]And... [FL]Oh, [FR]Mum! [SL]Will you [SL]make [S]some home[SL]made [FH]muffins, to[RL]morrow?
+[FH]Mm. [FR]Maybe. [S]If I [S]have [FL]time.
+[PRE]I [SL]told [SL]Tim a[SL]bout your [FH]muffins, [RL]Mum. [SL]That's [SL]why he's [SL]coming for [FH]tea to[H]morrow.
+
+[29]
+[S]How [FH]stupid of [RL]you, [H]Peter! [SL]Didn't you [SL]put them in [S]your [FR]pocket?
+[S]Here's a [RL]pen... a [RL]pencil... my [RL]pipe... a [RL]postcard... an [S]envelope with a [LV]stamp... a [LV]pin...
+[LV]Oh, [P1] [SL]stop [SL]taking [SL]things out of [SL]your [FR]pockets. Per[S]haps you [S]put them in the [S]plastic [FL]bag.
+Here's a [RL]newspaper [P1] ... an [RH]apple... [P1] a [RH]pear... [P1] a [S]plastic [RH]cup, [P1] a [RL]spoon... [P1] some [S]paper [RH]plates... [P1] a [S]piece of po[S]tato [RH]pie... [P1] a [S]pepper [RH]pot...
+
+[PRE]Oh, [P1] [SL]stop [SL]pulling [SL]things out of the [SL]plastic [FH]bag, [P1] [FL]Peter. [S]These [S]people are [S]getting im[FH]patient.
+[FL]Well, [P1] [FH]help me, [P1] [RL]Poppy.
+We've [S]lost our [FH]passports. Per[SL]haps we've [SL]dropped them on the [FL]plane.
+Then [S]let the [S]other [S]passengers [FL]pass, [H]please.
+[FR]Poppy, [P1] [SL]why [SL]don't you [FH]help? You [SL]aren't [SL]being [SL]very [FH]helpful. [S]Put the [LV]things [P1] in the [S]plastic [FL]bag.
+[S]Your [FL]name, [H]please.
+[FL]Tupman.
+[S]Please [S]go up[UP]stairs with [S]this po[FL]liceman, [P1] Mr. [FL]Tupman.
+
+[31]
+It's ex[FH]pensive, [RL]sweetie. [SL]Let's just [FH]sit in the [H]sun [P1] and [SL]go [FH]swimming in[H]stead.
+[S]Let's [FL]stay [P1] in the [S]Six [S]Star Ho[FR]tel [P1] and spend [S]Sunday [S]there [FL]too.
+[S]Be [FL]sensible, [P1] [RL]Sue. [PRE]It's [S]too ex[FH]pensive. [SL]Let's [SL]sleep out[FH]side in[H]stead.
+[S]Sleep on the [RH]sand? You [FH]never [S]want to [S]spend [RL]more [P1] than the [S]smallest [S]possible [S]sum of [FL]money, [P1] [S]Sam [FL]Smith [P1] [SL]you're [SL]such a [FH]cheap[H]skate!
+
+[33]
+[PRE]What a [FH]lovely [H]view you [H]have!
+[FL]Yes. It's [FH]fabulous.
+[FL]Look! [S]You can [S]see the [FH]village [P1] [S]down in the [FH]valley.
+[FL]Yes. We just [FH]love [H]living [H]here [P1] [S]because of the [FH]view.
+
+[46]
+[RH]Yes, [P1] but [S]what's the [S]banging [FH]noise, [RL]Sharon?
+[FR]Angus [P1] is [S]standing on a [FR]ladder [P1] and [S]banging some [FR]nails [P1] into the [FR]wall [P1] with a [FH]hammer. [FR]Now [P1] he's [S]hanging [S]some [UP]strong [S]string on the [FH]nails.
+And [S]what's [FH]Susan Lang [H]doing?
+[FR]Susan's [P1] [S]bringing [S]something [FH]interesting [P1] for [S]Angus to [FH]drink. [S]Now she's [S]putting it [S]under the [RL]ladder, [AM]and... [FR]Oh!
+[S]What's [FR]happening?
+The [S]ladder's [FR]going...
+[S]What's [FH]Angus [RH]doing?
+He's [S]holding the [S]string in his [FR]fingers [P1] and [S]he's [S]shouting to [FH]Susan.
+And is [S]Susan [FH]helping [RH]him?
+[FR]No. She's [S]running to [S]our [FH]house. [S]Now she's [S]ringing our [FH]bell.
+I'm [S]not [S]going to [FH]answer [H]it. [S]I'm [FH]sleeping.

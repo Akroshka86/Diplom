@@ -1,0 +1,133 @@
+[3]
+[S]I've [S]found a [FH]mouse!
+[FR]Ow! [S]You're [UP]shouting [S]too [FL]loudly. [S]Sit [FL]down [P1] and [S]don't [FL]frown.
+[S]I've [FR]found [P1] a [FL]mouse [P1] in the [FH]house.
+A [RL]brown [H]mouse?
+[FH]Yes. A [S]little [FH]round [H]mouse. It's [S]running a[S]round in the [FH]lounge.
+[PRE]On the [FR]ground?
+[FH]Yes. It's [S]under the [FH]couch [H]now.
+[PRE]Well, [S]get it [FH]out.
+[RF]How?
+[S]Turn the [FH]couch up[H]side [H]down. [S]Get it [S]out [FR]somehow. We [S]don't [S]want a [FH]mouse in [H]our [RL]house. [FR]Ours [P1] is the [S]cleanest [S]house in the [FH]town!
+
+[5]
+He[SL]llo, [RL]Ellen! He[AM]llo, [H]Ben! He[FM]llo, [RL]Jenny!
+He[SL]llo, [RL]Eddie! [UP]Have a ciga[FH]rette.
+[FM]Thanks, [RL]Ben.
+[SL]Help your[S]self to [FL]whiskey!
+It's [AH]on the [FH]shelf.
+[DESC]How did you [S]spend your [FL]holiday, [RL]Eddie?
+I [SL]went to A[FM]merica with a [FH]friend.
+[FM]Well!
+We're [AH]all [FL]jealous.
+Was it ex[RL]pensive?
+[FL]Yes. [FM]Very. I've [AH]spent [FH]everything.
+[AH]Haven't you any [H]money [FM]left?
+[FL]Yes, [H]Jenny! [SL]Ten [FL]pence!
+[10]
+[PRE]What a [S]terrible [FH]noise, [P2] [S]Mrs. [FL]Royal!
+[S]Isn't it a[FL]nnoying, [P2] [FL]Roy! [PRE]It's [S]out of [FH]oil.
+[14]
+[RH]Nurse!
+[FH]Nurse! [S]I'm [FL]thirsty!
+[FR]Nurse! My [S]head [FL]hurts!
+[S]Nurse [FR]Sherman [P2] [S]always [S]wears such [UP]dirty [FL]shirts.
+He [S]never a[S]rrives at [S]work [FR]early.
+[FR]He [P2] and ... [P2] [LV]er ... [P2] [S]Nurse [FL]Turner [P2] [S]weren't at [FL]work on Thursday, [P2] [FL]were [H]they?
+[FH]No, [P2] they [FL]weren't.
+[SL]Nurse [SL]Sherman is the [UP]worst [S]nurse in the [FL]ward, [P2] [FL]isn't he, [H]sir [H]Herbert?
+[S]No, he [FH]isn't, [S]Colonel [RL]Burton, [P2] he is the [S]worst [UP]nurse in the [FH]world!
+[19]
+[FH]Hi, [RL]Barbara!
+[FH]Hi, [RL]Bob. [S]It's my [FH]birthday to[RL]day.
+[PRE]Oh, [FH]yes! [S]Your [FR]birthday! Er, [S]happy [FH]birthday, [P1] [RL]Barbara!
+[35]
+[S]This [S]parcel [FH]smells, [P1] Mrs. [FL]Lazarus.
+[S]Call me [FL]Zena, [H]Susan.
+[1]
+[S]What would you [S]like to [RL]eat, [H]Edith?
+A [S]meat [FL]sandwich.
+[FL]Jean? [S]Would you like a [RL]meat sandwich [P2] or a [FH]cheese [H]sandwich?
+A [FH]cheese [H]sandwich, [H]please, [RL]Peter.
+[PRE]Good [RL]evening.
+Good [FL]evening. We'll have [S]one [RL]meat [H]sandwich [P2] and [S]two [FL]cheese [H]sandwiches.
+And [SL]three [FL]teas, [RL]please!
+[S]One [RL]meat [H]sandwich... [AM]two [RL]cheese [H]sandwiches... and... [SL]three [FL]teas.
+[6]
+[PRE]This [SL]train's [FH]late! [SL]I've been [SL]waiting [FR]here for [FH]ages.
+[PRE]Which [RH]train?
+The [S]eight eigh[FR]teen [P2] to [FH]Baker [H]Street.
+The [S]eight eigh[FR]teen? I'm a[SL]fraid you've [SL]made a [FL]mistake, [H]sir.
+[9]
+[S]What's [S]wrong with [FH]you, Mrs. [RL]Bloggs?
+[S]What's [FH]wrong with [RL]me? I [S]want a [FH]holiday [P1] from this [S]horrible [S]job of [S]washing [FH]socks!
+[11]
+I am [S]going to the [FL]library.
+[S]Can you [S]buy some[S]thing for me at the [FL]news [RL]agent's?
+But the [S]newsagent's is a [FM]mile from the [FL]library.
+[FR]No. Not [FM]that newsagent's. [S]Not the [S]one that's [S]next to the [FL]fish and [RM]chip shop. I [S]mean the [S]one that's [S]near the [FL]butcher's.
+[AM]Oh, [FL]yes. [AM]Well, [S]what do you [FL]want?
+Some [RL]chocolates and a [S]tin of [RL]sweets and an [FL]address book.
+[12]
+[FR]Joe! [FR]Joe! [FR]Joe! He[FR]llo, [P2] [S]wake [RH]up, [P2] [FL]Joe!
+[FH]Oh! [S]What [FL]is it, Jo[H]anna?
+[17]
+[SL]Could you [SL]tell me [SL]where you've [SL]put my [FL]book, [P2] [RL]Bronwen?
+[S]Isn't it [S]on the [RL]bookshelf?
+[FL]No. The [S]bookshelf is [S]full of [UP]your [FL]cookery [H]books.
+[PRE]Then you [SL]should [SL]look in the [FH]bedroom, [P2] [FH]shouldn't [H]you?
+[S]I've [FH]looked. [S]You [S]took [S]that [FL]book [P1] and [FH]put it [H]somewhere, [P2] [FL]didn't [H]you?
+The [RH]living [H]room?
+[FM]No. [P2] [PRE]I've [FH]looked. [SL]I'm [SL]going to [SL]put [UP]all [SL]my [SL]books in a [FH]box [P1] and [FH]lock it!
+[AM]Look, [P2] [FL]John! [PRE]It's on the [FH]floor [P1] [S]next to your [FH]foot.
+[AM]Ah, [FL]good.
+[21]
+[AH]Good after[FL]noon. [AH]How can I [FL]help [H]you?
+[S]I'm [S]Fred [FL]Phillips. I want a [S]photograph of my[RL]self [P1] and my [S]wife [FL]Phillippa.
+[FH]Certainly, [P1] Mr. [FL]Phillips. [S]Please [S]fill [S]in this [RL]form.
+[S]I'll [S]fill it [RL]in, [H]Fred.
+[S]Please, [S]use [S]this [S]felt-tip [RL]pen, Mrs. [H]Phillips. [FL]Mr. [H]Phillips, [P1] [S]do you [LV]prefer [P1] a [S]full [FH]front [RL]photograph [P1] or a [FL]profile?
+A [S]full [FL]front, [P1] [H]don't you [H]think, [RL]Phillippa?
+[FL]Yes. A [S]full [FL]front [H]photograph.
+[S]Full [FL]front.
+It's [FR]finished.
+[FL]Thank you, [P1] Mrs. [RL]Phillips. [S]Please [S]sit on [S]this [RH]sofa. [S]Is it [RH]comfortable?
+[FR]Yes. It [SL]feels [FH]fine.
+[S]Mr. [FL]Phillips, [P1] [S]please [SL]give a [SL]friendly [RH]laugh.
+[S]That's [FR]difficult. [SL]If you [SL]say [SL]something [FH]funny [P1] I [S]can [RH]laugh.
+[LV]And, [P1] [RH]Mrs. [H]Phillips, [P1] please [S]look [FH]soft and [RH]beautiful.
+[S]That's [FL]it [P1] [FH]finished.
+[FR]Finished?
+[FR]Finished, [P1] Mr. [FL]Phillips.
+[S]Will the [S]photograph be [S]ready for the [S]fifth of [FR]February?
+[RF]Yes. [P1] [S]Please [S]phone my [S]office [S]after [S]five [RH]days, Mrs. [H]Phillips.
+[31]
+[S]Let's [S]go to the [FR]seaside on [H]Saturday, [H]sweetie.
+[FH]Yes! Let's go [S]sailing and [FH]water-[H]skiing. [SL]That's ex[FH]citing.
+[33]
+[S]Has the [S]Vander [S]family [S]lived [S]here for [S]very [RL]long, [H]Victor?
+[S]Five and a [S]half [FH]years, [P1] [RL]Vivienne. We a[FR]rrived [P1] on the [S]first of [FH]February.
+[2]
+[S]What a [S]marvelous [FH]party [H]this is! I'm [S]having [UP]so [S]much [FH]fun, [H]Margaret.
+[S]Where's your [FL]glass, A[RL]lana?
+[7]
+[PRE]Good after[FL]noon, [P2] [FL]girls.
+[PRE]Good after[FL]noon, [P2] Miss [RL]Luke.
+[PRE]This after[FL]noon [P2] we're [SL]going to [SL]learn [SL]how to [SL]cook [FL]soup.
+[S]Turn [S]on your com[FR]puters [P2] and [S]look at [UP]unit [S]twenty-[FL]two.
+[8]
+[FL]Alice! Per[S]haps [S]that [S]passenger is a [FH]hijacker!
+[S]Which [FL]passenger, [H]Anne? [SL]That [SL]sad [SL]man with the [FR]camera? He's wearing [S]black [S]slacks and a [FL]jacket.
+[23]
+[FH]Hi, [RH]Holly.
+[FR]Emma, [PRE]have you [FH]heard? There's been a horrible [FH]accident.
+[PRE]Oh, [FH]dear! [S]What's [FH]happened?
+[27]
+[FR]Mum, [P1] [S]may [S]Tim [FR]Mitcham [P1] [S]come [FH]home [H]with [H]me [P1] for [FH]tea to[RL]morrow.
+[PRE]Of [FH]course, [P1] [RL]Malcolm. [S]Have I [S]met [S]Tim be[RL]fore?
+[29]
+[FR]Passports, [H]please!
+[FR]Poppy! [FL]Poppy! [UP]I [H]think I've [H]lost the [FH]passports!
+[46]
+[FH]Bang! [FH]Bang! [FH]Bang! [FR]Sharon! [SL]What are the [SL]Langs [SL]doing at [SL]nine o'[SL]clock on [SL]Sunday [FH]morning?
+[FR]Well, [P1] [S]Angus [S]Lang is [FH]singing, [RL]Duncan.

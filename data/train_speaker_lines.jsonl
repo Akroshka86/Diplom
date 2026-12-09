@@ -1,0 +1,136 @@
+{"segment": "1-initial-1", "line": 1, "page_role": "Peter", "text": "What would you like to eat, Edith?"}
+{"segment": "1-initial-1", "line": 2, "page_role": "Edith", "text": "A meat sandwich."}
+{"segment": "1-initial-1", "line": 3, "page_role": "Peter", "text": "Jean? Would you like a meat sandwich or a cheese sandwich?"}
+{"segment": "1-initial-1", "line": 4, "page_role": "Jean", "text": "A cheese sandwich, please, Peter."}
+{"segment": "1-initial-1", "line": 5, "page_role": "Waiter", "text": "Good evening."}
+{"segment": "1-initial-1", "line": 6, "page_role": "Peter", "text": "Good evening. We'll have one meat sandwich and two cheese sandwiches."}
+{"segment": "1-initial-1", "line": 7, "page_role": "Edith", "text": "And three teas, please!"}
+{"segment": "1-initial-1", "line": 8, "page_role": "Waiter", "text": "One meat sandwich... two cheese sandwiches... and... three teas."}
+{"segment": "2-initial-1", "line": 1, "page_role": "Alana", "text": "What a marvelous party this is! I'm having so much fun, Margaret."}
+{"segment": "2-initial-1", "line": 2, "page_role": "Margaret", "text": "Where's your glass, Alana?"}
+{"segment": "3-initial-1", "line": 1, "page_role": "Mr. Brown", "text": "I've found a mouse!"}
+{"segment": "3-initial-1", "line": 2, "page_role": "Mrs. Brown", "text": "Ow! You're shouting too loudly. Sit down and don't frown."}
+{"segment": "3-initial-1", "line": 3, "page_role": "Mr. Brown", "text": "I've found a mouse in the house."}
+{"segment": "3-continuation-1", "line": 1, "page_role": "Mrs. Brown", "text": "A brown mouse?"}
+{"segment": "3-continuation-1", "line": 2, "page_role": "Mr. Brown", "text": "Yes. A little round mouse. It's running around in the lounge."}
+{"segment": "3-continuation-1", "line": 3, "page_role": "Mrs. Brown", "text": "On the ground?"}
+{"segment": "3-continuation-1", "line": 4, "page_role": "Mr. Brown", "text": "Yes. It's under the couch now."}
+{"segment": "3-continuation-1", "line": 5, "page_role": "Mrs. Brown", "text": "Well, get it out."}
+{"segment": "3-continuation-1", "line": 6, "page_role": "Mr. Brown", "text": "How?"}
+{"segment": "3-continuation-1", "line": 7, "page_role": "Mrs. Brown", "text": "Turn the couch upside down. Get it out somehow. We don't want a mouse in our house. Ours is the cleanest house in the town!"}
+{"segment": "4-initial-1", "line": 1, "page_role": "Heidi", "text": "Hi, Nigel."}
+{"segment": "4-initial-1", "line": 2, "page_role": "Nigel", "text": "Hi, Heidi. Hi, Caroline. You're looking nice, Caroline."}
+{"segment": "6-initial-1", "line": 1, "page_role": "Mr. Grey", "text": "This train's late! I've been waiting here for ages."}
+{"segment": "6-initial-1", "line": 2, "page_role": "Porter", "text": "Which train?"}
+{"segment": "7-initial-1", "line": 1, "page_role": "Miss Luke", "text": "Good afternoon, girls."}
+{"segment": "7-initial-1", "line": 2, "page_role": "Girls", "text": "Good afternoon, Miss Luke.", "status": "group"}
+{"segment": "7-initial-1", "line": 3, "page_role": "Miss Luke", "text": "This afternoon we're going to learn how to cook soup."}
+{"segment": "8-initial-1", "line": 1, "page_role": "Hostess Bradley", "text": "Alice! Perhaps that passenger is a hijacker!"}
+{"segment": "8-initial-1", "line": 2, "page_role": "Hostess Allen", "text": "Which passenger, Anne? That sad man with the camera? He's wearing black slacks and a jacket."}
+{"segment": "9-initial-1", "line": 1, "page_role": "Voice A", "text": "What's wrong with you, Mrs. Bloggs?"}
+{"segment": "9-initial-1", "line": 2, "page_role": "Mrs Bloggs", "text": "What's wrong with me? I want a holiday from this horrible job of washing socks!"}
+{"segment": "11-initial-1", "line": 1, "page_role": "A", "text": "I am going to the library."}
+{"segment": "11-initial-1", "line": 2, "page_role": "B", "text": "Can you buy something for me at the news agent's?"}
+{"segment": "11-continuation-1", "line": 1, "page_role": "A", "text": "But the newsagent's is a mile from the library."}
+{"segment": "11-continuation-1", "line": 2, "page_role": "B", "text": "No. Not that newsagent's. Not the one that's next to the fish and chip shop. I mean the one that's near the butcher's."}
+{"segment": "11-continuation-1", "line": 3, "page_role": "A", "text": "Oh, yes. Well, what do you want?"}
+{"segment": "11-continuation-1", "line": 4, "page_role": "B", "text": "Some chocolates and a tin of sweets and an address book."}
+{"segment": "12-initial-1", "line": 1, "page_role": "Joanna", "text": "Joe! Joe! Joe! Hello, wake up, Joe!"}
+{"segment": "12-initial-1", "line": 2, "page_role": "Joe", "text": "Oh! What is it, Joanna?"}
+{"segment": "13-initial-1", "line": 1, "page_role": "Mary", "text": "I've lost two small hairclips, Clair."}
+{"segment": "13-initial-1", "line": 2, "page_role": "Clair", "text": "Have you looked carefully everywhere?", "gap_before": true}
+{"segment": "14-initial-1", "line": 1, "page_role": "Sir Herbert", "text": "Nurse!"}
+{"segment": "14-initial-1", "line": 2, "page_role": "Colonel Burton", "text": "Nurse! I'm thirsty!"}
+{"segment": "14-initial-1", "line": 3, "page_role": "Sir Herbert", "text": "Nurse! My head hurts!"}
+{"segment": "14-continuation-1", "line": 1, "page_role": "Colonel Burton", "text": "Nurse Sherman always wears such dirty shirts."}
+{"segment": "14-continuation-1", "line": 2, "page_role": "Sir Herbert", "text": "He never arrives at work early."}
+{"segment": "14-continuation-1", "line": 3, "page_role": "Colonel Burton", "text": "He and ... er ... Nurse Turner weren't at work on Thursday, were they?"}
+{"segment": "14-continuation-1", "line": 4, "page_role": "Sir Herbert", "text": "No, they weren't."}
+{"segment": "14-continuation-1", "line": 5, "page_role": "Colonel Burton", "text": "Nurse Sherman is the worst nurse in the ward, isn't he, sir Herbert?"}
+{"segment": "14-continuation-1", "line": 6, "page_role": "Sir Herbert", "text": "No, he isn't, Colonel Burton, he is the worst nurse in the world!"}
+{"segment": "16-initial-1", "line": 1, "page_role": "Mr Lear", "text": "Let's have a beer here, dear."}
+{"segment": "16-initial-1", "line": 2, "page_role": "Mrs Lear", "text": "What a good idea! They have very good beer here."}
+{"segment": "17-initial-1", "line": 1, "page_role": "Mr Cook", "text": "Could you tell me where you've put my book, Bronwen?"}
+{"segment": "17-initial-1", "line": 2, "page_role": "Mrs Cook", "text": "Isn't it on the bookshelf?"}
+{"segment": "17-continuation-1", "line": 1, "page_role": "Mr Cook", "text": "No. The bookshelf is full of your cookery books."}
+{"segment": "17-continuation-1", "line": 2, "page_role": "Mrs Cook", "text": "Then you should look in the bedroom, shouldn't you?"}
+{"segment": "17-continuation-1", "line": 3, "page_role": "Mr Cook", "text": "I've looked. You took that book and put it somewhere, didn't you?"}
+{"segment": "17-continuation-1", "line": 4, "page_role": "Mrs Cook", "text": "The living room?"}
+{"segment": "17-continuation-1", "line": 5, "page_role": "Mr Cook", "text": "No. I've looked. I'm going to put all my books in a box and lock it!"}
+{"segment": "17-continuation-1", "line": 6, "page_role": "Mrs Cook", "text": "Look, John! It's on the floor next to your foot."}
+{"segment": "17-continuation-1", "line": 7, "page_role": "Mr Cook", "text": "Ah, good."}
+{"segment": "18-initial-1", "line": 1, "page_role": "Jasmine", "text": "Honey, why are you so sad?"}
+{"segment": "18-initial-1", "line": 2, "page_role": "Jasmine", "text": "Honey, why are you so unhappy? I don't understand."}
+{"segment": "19-initial-1", "line": 1, "page_role": "Bob", "text": "Hi, Barbara!"}
+{"segment": "19-initial-1", "line": 2, "page_role": "Barbara", "text": "Hi, Bob. It's my birthday today."}
+{"segment": "19-initial-1", "line": 3, "page_role": "Bob", "text": "Oh, yes! Your birthday! Er, happy birthday, Barbara!"}
+{"segment": "21-initial-1", "line": 1, "page_role": "Photographer", "text": "Good afternoon. How can I help you?"}
+{"segment": "21-initial-1", "line": 2, "page_role": "Fred", "text": "I'm Fred Phillips. I want a photograph of myself and my wife Phillippa."}
+{"segment": "22-initial-1", "line": 1, "page_role": "Craig's Voice", "text": "Craig and Maggie are unable to take your call. Please leave a message and we'll get back to you."}
+{"segment": "22-train_pause-1", "line": 1, "page_role": "Greg", "text": "Hi, Craig. Hi, Maggie. This is Greg. Carol and I are coming back to Glasgow. Err, can we stay again for a couple of days? Bye!"}
+{"segment": "22-train_pause-1", "line": 2, "page_role": "Greg", "text": "Hi, Maggie. Hi, Craig. This is Greg again. Carol says I forgot to tell you, we're coming in a couple of weeks. Is that okay? I'm not sure exactly but it's err the beginning of August. I, I'll call you again. Bye!"}
+{"segment": "22-train_pause-2", "line": 1, "page_role": "Carol", "text": "Hi, Maggie. This is Carol. I'm so glad I'm going to see you again. We can catch up on all the gossip. And go shopping together again while those big guys can play computer games. I guess you're out. Give us a call. Bye!"}
+{"segment": "22-train_pause-2", "line": 2, "page_role": "Greg", "text": "Hi there, Craig and Maggie. This is Greg. Did you get our messages? Err, is it okay if we come? Err, give us a call. Bye!"}
+{"segment": "22-train_pause-3", "line": 1, "page_role": "Carol", "text": "Hi, Maggie. Hi, Craig. Did you get Greg's message that we're coming at the beginning of August? I think he forgot to tell you it's the second actually. I guess you've got away for the weekend. Give us a call when you get back. Bye!"}
+{"segment": "22-train_pause-3", "line": 2, "page_role": "Carol", "text": "Hi there. This is Carol again. We've just got your postcard from Portugal. And the photographs. So you are in Portugal until the beginning of August. And then you're going to Greece! And I don't suppose you'll get this message until you get back. Well, I hope you'll have a great time in Greece."}
+{"segment": "22-train_pause-4", "line": 1, "page_role": "Greg", "text": "Hi Craig and Maggie. This is Greg. Err, I like the photograph of Craig in that magnificent Portuguese garden. Um, we're still going to come to Glasgow. And oh, we hope it's okay if we camp in your garden while you're in Greece. We'll be very grateful. And we'll cut the grass for you. Bye!"}
+{"segment": "23-initial-1", "line": 1, "page_role": "Emma", "text": "Hi, Holly."}
+{"segment": "23-initial-1", "line": 2, "page_role": "Holly", "text": "Emma, have you heard? There's been a horrible accident."}
+{"segment": "23-initial-1", "line": 3, "page_role": "Emma", "text": "Oh, dear! What's happened?"}
+{"segment": "24-initial-1", "line": 1, "page_role": "John Yee", "text": "Excuse me. Did you use to live in York?"}
+{"segment": "24-initial-1", "line": 2, "page_role": "Joe Young", "text": "Yes."}
+{"segment": "24-initial-1", "line": 3, "page_role": "John Yee", "text": "Did you use to be a tutor at the university?"}
+{"segment": "26-initial-1", "line": 1, "page_role": "Lily", "text": "Hello, Lesly."}
+{"segment": "26-initial-1", "line": 2, "page_role": "Lesley", "text": "Hello, Mrs. Carpello. You're very early for lunch."}
+{"segment": "27-initial-1", "line": 1, "page_role": "Malcolm", "text": "Mum, may Tim Mitcham come home with me for tea tomorrow."}
+{"segment": "27-initial-1", "line": 2, "page_role": "Mrs. Maccallum", "text": "Of course, Malcolm. Have I met Tim before?"}
+{"segment": "28-initial-1", "line": 1, "page_role": "Martin", "text": "Good morning. My name is Martin Nelson. Are you the manager?"}
+{"segment": "28-initial-1", "line": 2, "page_role": "Manager", "text": "Yes, I am. How can I help you, Mr. Nelson?"}
+{"segment": "28-train_pause-1", "line": 1, "page_role": "Martin", "text": "I want an apartment in central London."}
+{"segment": "28-train_pause-1", "line": 2, "page_role": "Manager", "text": "Certainly, Mr. Nelson. How much rent do you want to pay?"}
+{"segment": "28-train_pause-1", "line": 3, "page_role": "Martin", "text": "No more than one thousand pounds a month."}
+{"segment": "28-train_pause-1", "line": 4, "page_role": "Manager", "text": "One thousand pounds a month? We don't often have apartments as inexpensive as that. Not in central London."}
+{"segment": "28-train_pause-2", "line": 1, "page_role": "Martin", "text": "Is it furnished?", "gap_before": true}
+{"segment": "28-train_pause-2", "line": 2, "page_role": "Manager", "text": "No. It's unfurnished. The kitchen has no oven. It's forbidden to use the garden. No friends in the apartment after eleven in the evening. No noise and no television after eleven fifteen p.m. No…"}
+{"segment": "28-train_pause-2", "line": 3, "page_role": "Martin", "text": "No thank you! I want an apartment, not a prison!"}
+{"segment": "29-initial-1", "line": 1, "page_role": "Official", "text": "Passports, please!"}
+{"segment": "29-initial-1", "line": 2, "page_role": "Mr. Tupman", "text": "Poppy! Poppy! I think I've lost the passports!"}
+{"segment": "31-initial-1", "line": 1, "page_role": "Sam", "text": "Let's go to the seaside on Saturday, sweetie."}
+{"segment": "31-initial-1", "line": 2, "page_role": "Sue", "text": "Yes! Let's go sailing and water-skiing. That's exciting."}
+{"segment": "32-initial-1", "line": 1, "page_role": "Customer", "text": "I want to buy a skirt."}
+{"segment": "32-initial-1", "line": 2, "page_role": "Assistant", "text": "Skirts are upstairs on the next floor."}
+{"segment": "32-initial-1", "line": 3, "page_role": "Customer 2", "text": "Where can I get some Thai food?"}
+{"segment": "33-initial-1", "line": 1, "page_role": "Vivienne", "text": "Has the Vander family lived here for very long, Victor?"}
+{"segment": "33-initial-1", "line": 2, "page_role": "Victor", "text": "Five and a half years, Vivienne. We arrived on the first of February."}
+{"segment": "34-initial-1", "line": 1, "page_role": "Virginia", "text": "I saw ... William again on Wednesday, Winona."}
+{"segment": "34-initial-1", "line": 2, "page_role": "Winona", "text": "Oh? William again ... Well, what happened?"}
+{"segment": "36-initial-1", "line": 1, "page_role": "Miss Brothers", "text": "I want to buy the hat in the window."}
+{"segment": "36-initial-1", "line": 2, "page_role": "Assistant", "text": "There are three hats together in the window, madam. Do you want the one with the feathers?"}
+{"segment": "37-initial-1", "line": 1, "page_role": "Mrs. Marsh", "text": "Does this shop sell washing machines?"}
+{"segment": "37-initial-1", "line": 2, "page_role": "Mr. Shaw", "text": "Yes. This is the latest washing machine."}
+{"segment": "37-initial-1", "line": 3, "page_role": "Mrs. Marsh", "text": "Is it Swedish?"}
+{"segment": "37-initial-1", "line": 4, "page_role": "Mr. Shaw", "text": "No, madam. It's English."}
+{"segment": "37-initial-1", "line": 5, "page_role": "Mrs. Marsh", "text": "Could you show me how it washes?"}
+{"segment": "37-initial-1", "line": 6, "page_role": "Mr. Shaw", "text": "Shall I give you a demonstration? This one is our special demonstration machine. It's so simple. You take some sheets and shirts. You put them in the machine. You shut this door. And you push this button."}
+{"segment": "37-initial-1", "line": 7, "page_role": "Mrs. Marsh", "text": "The machine shouldn't shake like that, should it?"}
+{"segment": "37-initial-1", "line": 8, "page_role": "Mr. Shaw", "text": "Washing machines always shake, madam ... Ah! It's finished now."}
+{"segment": "37-initial-1", "line": 9, "page_role": "Mrs. Marsh", "text": "But the sheets have shrunk and so have the shirts."}
+{"segment": "37-initial-1", "line": 10, "page_role": "Mr. Shaw", "text": "Do you wish to buy this machine, madam?"}
+{"segment": "37-initial-1", "line": 11, "page_role": "Mrs. Marsh", "text": "I'm not sure."}
+{"segment": "38-initial-1", "line": 1, "page_role": null, "text": "Sharon, Sean, Charlotte and Mrs. Marsh are watching television.", "status": "unattributed"}
+{"segment": "38-initial-1", "line": 2, "page_role": null, "text": "These are the television programmes on Channel five.", "status": "unattributed"}
+{"segment": "39-initial-1", "line": 1, "page_role": "Jerry", "text": "Just outside this village there's a very dangerous bridge."}
+{"segment": "39-initial-1", "line": 2, "page_role": "John", "text": "Yes. Charles told me two jeeps crashed on it in January. What happened?"}
+{"segment": "39-train_pause-1", "line": 1, "page_role": "Jerry", "text": "Well, George Churchill was the driver of the larger jeep, and he was driving very dangerously."}
+{"segment": "39-train_pause-1", "line": 2, "page_role": "John", "text": "George Churchill? Do I know George Churchill?"}
+{"segment": "39-train_pause-1", "line": 3, "page_role": "Jerry", "text": "Yes. That ginger-haired chap. He's the manager of the travel agency in Chester."}
+{"segment": "39-train_pause-1", "line": 4, "page_role": "John", "text": "Oh, yes. I remember George. He's always telling jokes. Well, was anybody injured?"}
+{"segment": "39-train_pause-1", "line": 5, "page_role": "Jerry", "text": "Oh, yes. The other jeep went over the edge of the bridge, and two children and another passenger were badly injured."}
+{"segment": "39-train_pause-1", "line": 6, "page_role": "Jerry", "text": "Oh dear! Were both the jeeps damaged?", "status": "needs_listening"}
+{"segment": "39-train_pause-1", "line": 7, "page_role": "Jerry", "text": "Oh, yes."}
+{"segment": "39-train_pause-1", "line": 8, "page_role": "John", "text": "And what happened to George?"}
+{"segment": "39-train_pause-1", "line": 9, "page_role": "Jerry", "text": "George? He's telling jokes in jail now, I suppose!"}
+{"segment": "41-initial-1", "line": 1, "page_role": "Catherine", "text": "Samantha Roth is only thirty."}
+{"segment": "41-initial-1", "line": 2, "page_role": "Ruth", "text": "Is she? I thought she was thirty-three."}
+{"segment": "46-initial-1", "line": 1, "page_role": "Dunkan King", "text": "Bang! Bang! Bang! Sharon! What are the Langs doing at nine o'clock on Sunday morning?"}
+{"segment": "46-initial-1", "line": 2, "page_role": "Sharon King", "text": "Well, Angus Lang is singing, Duncan."}

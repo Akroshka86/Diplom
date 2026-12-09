@@ -1,0 +1,302 @@
+[4]
+[S]Hi, [RH]Nigel.
+[PRE]Hi, [RH]Heidi. [PRE]Hi, [RL]Caroline. [SL]You're [SL]looking [FL]nice, [P2] [RL]Caroline. [S]Would you [S]like some [S]iced-[FH]coffee, [P2] [RL]Caroline?
+[PRE]No [FH]thanks, [P2] [RL]Nigel. I'm [S]busy [FL]typing. I have [S]ninety [S]nine [FL]pages [P1] to [S]type by [FL]Friday.
+[S]Never [RL]mind. [S]Do you [S]like [FR]motorbike [H]riding, [P2] [RL]Caroline?
+
+[FR]Sometimes. [PRE]My [FL]mobile! [PRE]Hel[RH]lo... [PRE]Hi, [RL]Riley! [FR]Mmmm! [P3] [PRE]I'd [S]like [FR]that. [P3] [FL]Mmmm. [P3] [PRE]At [FR]five. [P3] [PRE]At the [FL]library. [P3] It's [S]nineteen [FL]High [H]Street. [P3] [S]Bye-[RH]bye!
+[S]Would you [S]like to [S]come [S]riding with [FR]me tonight, [P2] [RL]Caroline?
+[PRE]Not to[RL]night, [H]Nigel. I'm [S]going for a [FR]drive [P2] with [RF]Riley.
+
+[S]What about [FR]Friday?
+[RF]Friday? I'm [S]going [FH]climbing [P2] with [FR]Miles.
+All [FL]right [H]then. [RH]Bye.
+[FR]Caroline, [P2] [SL]Nigel's [SL]put [SL]something be[SL]hind your com[FH]puter.
+[S]Is it [S]something [RL]nice, [H]Heidi?
+[FL]No. [S]It's a [FH]spider.
+
+[13]
+[PRE]I've [S]lost [UP]two [S]small [FR]hairclips, [H]Clair. [S]They're a [FL]pair.
+[S]Have you [S]looked [S]carefully [FR]everywhere?
+[FH]Yes. They're [S]nowhere [FL]here. [PRE]They just [SL]aren't [FR]anywhere!
+[S]Have you [S]looked [RF]upstairs?
+[RH]Upstairs! [FL]Downstairs! [FH]Every[H]where! [PRE]They just [S]aren't [FH]there!
+
+[FL]Hm! [S]Are they [RL]square, [H]Mary?
+[FL]Yes. [FH]Why?
+[AM]Well, [P2] [PRE]you're [S]wearing [S]one of them in [S]your [FH]hair!
+[FR]Oh! [PRE]Then [SL]where's the [FH]other [H]one?
+It's [S]over [FL]there [P1] [S]under [S]that [RL]chair.
+[FL]Hm!
+
+[15]
+Is [SL]Tim [RL]in?
+[AH]Is he [S]coming to the [FR]pictures?
+[SL]Tim's [FH]ill.
+[FM]Here he [RM]is! [AH]He[RH]llo, [H]Tim.
+He[FM]llo, [RM]Bill.
+Are you [FH]ill, [RL]Tim?
+Is it an [SL]interesting [RL]film?
+[SL]It's "[S]Big [S]Jim and the [FH]Indians".
+And it be[FR]gins [P2] in [AH]six [FH]minutes.
+If [S]you're [FM]ill, [RL]Tim...
+[FM]Quick! Or we'll [SL]miss the [SL]beginning of the [FH]film!
+
+[16]
+[S]Let's [S]have a [FL]beer [H]here, [P2] [RL]dear.
+[S]What a [S]good i[FH]dea! [S]They [S]have [UP]very [S]good [FL]beer [H]here. We [SL]came here [FH]last [H]year.
+The [FH]atmosphere [RL]here [P2] is [S]very [FL]clear.
+[AM]But [P2] it's [S]windier than [FH]last [H]year.
+[S]Two [FH]beers, [RL]please.
+
+[FH]Look, [H]dear! [SL]Look at [SL]that mountai[SL]neer [P2] [SL]drinking [FH]beer.
+[FL]Uh! [PRE]His [SL]beard is [FH]in his [H]beer.
+[S]His [FR]beard [P2] has [SL]nearly disa[FH]ppeared [H]into his [H]beer!
+[AM]Sh! He [S]might [FR]hear.
+Here you [AM]are, [P2] [RH]sir. [S]Two [FL]beers.
+[FL]Thank [H]you. [FR]Cheers!
+[FR]Cheers! [PRE]Here's to the [S]bearded mountai[FL]neer!
+
+[18]
+[FR]Honey, [P2] [S]why are you [S]so [FL]sad? [FR]Honey, [P2] [S]why are you [S]so un[FL]happy? [PRE]I [S]don't under[FH]stand.
+You [S]don't [FL]love [H]me, [P2] [FL]Jasmine.
+[SL]But [FR]Duncan, [P2] I [SL]love you [SL]very [FH]much!
+[S]That's un[FH]true, [P2] [FR]Jasmine. You [S]love my [FH]cousin.
+[FR]Justine?
+[S]No, his [FL]brother.
+[FR]Dudley?
+
+[LV]No. [FH]Stop being [RL]funny, [H]Jasmine. [SL]Not [FL]that [H]one. The [S]other [FL]brother. [FL]Hunter. [S]You [S]think he's [LV]lovely [P2] and [S]I'm un[FL]attractive.
+[FL]Duncan! That's [S]utter [FL]rubbish!
+[PRE]And [SL]Hunter [SL]loves [FL]you [P2] [FL]too.
+[PRE]No, he [FH]doesn't.
+[PRE]Yes, he [FL]does.
+
+[FL]Duncan, [P2] just [S]once [S]last [S]month I had [FL]lunch [P1] with [FL]Hunter. You [SL]mustn't [FR]worry. I [S]like [S]your [S]company [UP]much [FH]better than [LV]Hunter's. Hunter's...
+[LV]Oh, [P2] just [FH]shut [RL]up [H]Jasmine!
+[S]But [FR]honey, [P2] [S]I [SL]think [SL]you're [FH]wonderful.
+[FH]Oh, [P2] [FH]shut [RL]up, [H]Jasmine.
+[LV]Now, [P2] [S]that's [FL]enough! [S]You're [UP]just [FL]jealous, [FR]Duncan, [P2] [FH]you [H]shut [RL]up.
+
+[20]
+[AH]He[FR]llo. [S]This [LV]is [S]double [LV]two [P1] [S]double [LV]eight [P1] [S]triple [S]two [RM]eight.
+[AH]He[FH]llo, [RL]Daisy. [S]This is [FH]David.
+[FR]Oh, [P1] [FH]hi, [RL]darling.
+[S]What did you [S]do [FH]yester[H]day, [P1] [RL]Daisy? You for[S]got [S]our [FH]date, [P1] [FM]didn't you?
+
+[LV]Well, [P1] it [FH]rained [H]all [H]day, [P1] [FL]David... [LV]and... [P1] I [SL]had a [SL]bad [FL]cold, [P1] so [LV]I... er... de[S]cided to [S]stay at [FH]home.
+[RL]Did [H]you? I [SL]phoned [SL]twenty [FH]times [P1] and [S]nobody [FH]answered.
+[FL]Oh, [P1] the [S]tele[H]phone [S]line was [FL]damaged. They re[S]paired it to[FH]day.
+[FL]Well... [FH]Daisy!
+[FH]What, [FL]David?
+
+[FL]Oh! [S]Don't [FL]worry a[H]bout it! [S]What [S]did... [LV]er... [FH]Donald [H]do [RL]yesterday? Did [S]he and [S]Diane [S]go [FH]dancing?
+[FL]No, [P1] they [FL]didn't [H]yesterday. They just [S]stayed at [FH]home [P1] and [S]played [FH]cards.
+[LV]And [P1] [S]what did [FL]you do? [SL]Did you [SL]play [SL]cards [RL]too?
+[FL]No... [S]Jordan and [RL]I [P1] [S]listened to the [FH]radio and... [LV]er... [FH]studied. [S]What did [FL]you [H]do [H]yesterday, [P1] [RL]David?
+[SL]I've just [FH]told you, [P1] [FL]Daisy. I [SL]tried to [SL]phone [FR]you [P1] [S]twenty [FH]times!
+
+[22]
+[S]Craig and [FR]Maggie [P1] are un[S]able to [FH]take [H]your [H]call. [LV]Please [P1] [S]leave a [FL]message [P1] and [S]we'll get [FL]back to [H]you.
+[FH]Hi, [RL]Craig. [FH]Hi, [LV]Maggie. [S]This is [FL]Greg. [S]Carol and [S]I are [S]coming [S]back to [FR]Glasgow. [LV]Er... [S]can we [FL]stay a[H]gain [P1] for a [S]couple of [RL]days? [FR]Bye!
+
+[FH]Hi, [RL]Maggie. [S]Hi, [RL]Craig. [S]This is [FL]Greg a[H]gain. [S]Carol [LV]says [P1] [S]I for[S]got to [FL]tell you, [P1] we're [LV]coming [P1] in a [S]couple of [FL]weeks. [PRE]Is that o[RH]kay? I'm [S]not [S]sure e[LV]xactly [P1] but it's... [LV]er... the be[S]ginning of [FL]August. I... I'll [S]call you a[FL]gain. [FR]Bye!
+
+[FH]Hi, [FL]Maggie. [S]This is [FL]Carol. I'm [FH]so [H]glad [P1] I'm [S]going to [FH]see [H]you a[H]gain. We can [S]catch [S]up on [S]all the [FR]gossip. And [S]go [FH]shopping to[H]gether a[H]gain [P1] while those [S]big [S]guys can [S]play com[FH]puter [H]games. I [S]guess you're [FL]out. [S]Give us a [LV]call. [FR]Bye!
+
+[FH]Hi [H]there, [P1] [S]Craig and [FR]Maggie. [S]This is [FL]Greg. [S]Did you [FL]get our [RL]messages? Err... Is it [S]okay if we [RH]come? [LV]Er... [P1] [S]give us a [FL]call. [FR]Bye!
+[FH]Hi, [FR]Maggie. [FH]Hi, [FR]Craig. [SL]Did you [SL]get [SL]Greg's [FH]message [P1] that [SL]we're [SL]coming at the be[SL]ginning of [FR]August? I [S]think he [S]forgot to [FL]tell you [P1] it's the [FH]second [RL]actually. I [S]guess you've [S]got a[FL]way for the [H]week[H]end. [SL]Give us a [FL]call [P1] [SL]when you [SL]get [FL]back. [FR]Bye!
+
+[FH]Hi [LV]there. This is [S]Carol a[LV]gain. [SL]We've [SL]just [SL]got your [SL]postcard from [FH]Portugal. And the [FR]photographs. So you are in [FH]Portugal [P1] until the be[S]ginning of [FH]August. And [S]then you're [S]going to [FH]Greece! And I [S]don't sup[S]pose you'll [S]get this [FR]message [P1] until you [S]get [FL]back. [FL]Well, [P1] I [SL]hope you'll [SL]have a [SL]great [FH]time in [H]Greece.
+
+[FH]Hi [H]Craig and [H]Maggie. [S]This is [FL]Greg. [LV]Er... I [S]like the [S]photograph of [FH]Craig [P1] in [S]that mag[S]nificent [H]Portu[S]guese [FH]garden. [LV]Um... [P1] we're [S]still [S]going to [S]come to [FH]Glasgow. [FL]And... [P1] [LV]oh... we [S]hope it's [FH]okay [P1] if we [S]camp in [S]your [FL]garden [P1] [S]while you're in [FL]Greece. [S]We'll be [UP]very [FL]grateful. And [LV]we'll [P1] [S]cut the [FH]grass [H]for you. [FR]Bye!
+[FR]Bye!
+
+[24]
+[PRE]Ex[FH]cuse [RL]me. [S]Did you [S]use to [S]live in [FR]York?
+[FH]Yes.
+[S]Did you [S]use to be a [FH]tutor [P1] at the uni[FL]versity?
+[FR]Yes. For a [S]few [FR]years.
+Do [S]you re[S]member [S]Hugh [FH]Yip? He was a [S]music [FL]student.
+[RH]Hugh [FL]Yip? Did he [S]use to [S]have a [UP]huge [S]yellow [FL]jeep?
+
+[FL]Yes. And he [S]used to [S]play [UP]beautiful [FH]tunes [P1] on the [FL]tuba.
+[FH]Yes, [P1] [S]I [S]knew [FR]Hugh. He [S]used to [S]be a [UP]very [S]stupid [FL]student. [S]Do you [S]have any [FH]news of [RL]Hugh?
+[FL]Yes. He's a millio[S]naire [RL]now [P1] in [S]New [FL]York.
+A millio[FR]naire? [S]Playing the [FR]tuba?
+
+[S]Oh, [FL]no. [SL]He [SL]produces [FH]jam [P1] in [FH]tubes, [P1] and [S]tins of [S]onion [FH]stew, [P1] and [S]sells them in [FH]Europe. I [SL]read about [SL]him in the [FH]newspaper [P1] [FH]yesterday.
+[FH]Oh! [FL]Well, [P1] he [S]wasn't [S]so [FL]stupid.
+
+[25]
+[S]Would you [S]like some [FH]cream in your [RL]coffee, Mrs. [H]Clark?
+[S]Call me [FL]Kate, [H]Karen.
+[FR]Okay... [P1] [RH]Cream... [P1] [RL]Kate?
+[S]No [FL]thanks, [P1] [RL]Karen. [LV]But [P1] I'd [S]like a [S]little [FL]milk. [FL]Thanks.
+[S]Would you [S]like some [S]little [FH]cream [RL]cakes, [P1] [RL]Kate?
+[FH]Thank [H]you. [S]Did you [RL]make [H]them?
+
+[FL]Yes. [S]Take [FR]two. [S]Here's a [FH]cake [RL]fork and [LV]here's a...
+Ex[FH]cuse [RL]me, [H]Karen. [LV]But [P1] [S]what's [FH]that [P1] [S]next to your [FH]book[H]shelf? [S]Is it a [RL]clock?
+It's an e[S]lectric [FH]cu[H]ckoo [H]clock. It's A[RF]merican.
+[S]Is it [RL]plastic?
+[S]Oh [FL]no, [H]Kate. It's a [S]hand-[S]carved [UP]wooden [FL]clock. It was [SL]very ex[FR]pensive.
+
+[FR]Well. It's [SL]exactly [SL]six o'[SL]clock [FR]now, [P1] and it's [S]very [FL]quiet. [SL]Doesn't it [SL]say "[FH]cu[RL]ckoo"?
+Of [FH]course it [H]does, [P1] [FL]Kate... [FH]Look!
+[S]Cu[FL]ckoo! [S]Cu[FL]ckoo! [S]Cu[FL]ckoo! [S]Cu[FL]ckoo! [S]Cu[FL]ckoo! [S]Cu[FL]ckoo!
+[S]Fan[FL]tastic! [S]How ex[FH]citing! [S]What a [FL]clever [H]clock!
+
+[26]
+[PRE]He[FH]llo, [RL]Lesly.
+[PRE]He[FH]llo, [P1] [H]Mrs. Car[RL]pello. [ASC][SL]You're [SL]very [SL]early for [FR]lunch. It's [SL]only e[SL]leven o'[FR]clock.
+[SL]When I [SL]come [FR]later [P1] [SL]there's [SL]usually [SL]nothing [FR]left.
+[S]What [S]would you [RL]like, Mrs. Car[H]pello?
+[S]Leg of [FL]lamb, [RL]please.
+
+[LV]And [P1] [S]would you [S]like a [S]plate of [FR]salad? It's [FL]lettuce [P1] with [S]black [FL]olives.
+[FL]Mm. [FH]Lovely. I [S]really [FL]like [H]olives.
+A [S]glass of [FR]lemonade?
+[FL]Yes, [H]please. I'd [FL]like [H]that. And I'd [S]love a [S]slice of [FL]melon [P1] and [S]some of that [S]yellow [FL]jelly.
+
+[28]
+[S]Good [RH]morning. My [S]name is [S]Martin [FL]Nelson. [S]Are [S]you the [RL]manager?
+[FL]Yes, [P1] I [FL]am. [S]How can [S]I [FL]help you, Mr. [H]Nelson?
+I [S]want an a[FH]partment [P1] in [S]central [FL]London.
+[FL]Certainly, [P1] Mr. [FL]Nelson. [S]How much [FL]rent do you [H]want to [H]pay?
+[S]No [LV]more [P1] than [S]one [S]thousand [S]pounds a [FL]month.
+
+[S]One [S]thousand [S]pounds a [FR]month? We [SL]don't [SL]often have a[SL]partments as [UP]inexpensive as [FR]that. [SL]Not in [SL]central [FR]London. We [S]have [UP]one a[S]partment for [S]two [S]thousand [S]one [S]hundred [S]seventy-[S]nine [S]pounds a [S]month in [FR]Notting [H]Hill. It's [S]down [S]near the [FL]station [P1] in [S]North [H]End [FL]Avenue.
+
+[S]Is it [FR]furnished?
+[FL]No. It's [FH]un[H]furnished. The [S]kitchen [S]has [S]no [FL]oven. It's for[FR]bidden [P1] to [S]use the [FR]garden. [S]No [FL]friends in the a[H]partment [P1] [S]after e[S]leven in the e[RL]vening. [S]No [FH]noise [P1] and [S]no [FH]tele[RL]vision after e[S]leven fif[S]teen [S]p [RL]m. [S]No...
+[S]No [FH]thank [H]you! I [S]want an a[FH]partment, [P1] [S]not a [FL]prison!
+
+[30]
+[S]Are all the [S]children [S]grown [RL]up [H]now, [H]Ruth?
+[S]Oh, [FL]yes, [H]Lara. [FR]Ruby [P1] is the [FL]cleverest one. [S]She's a [FH]librarian [P1] in the [S]public [FH]library.
+[UP]Very [FH]interesting. And [S]what a[S]bout [FL]Laura?
+She's a [FL]secretary [P1] at the [S]central [FL]railway [H]station.
+And [S]what a[S]bout [FH]Rose? She was [FH]always a [S]very [FL]pretty [H]child.
+[S]Rose is a [FL]waitress [P1] in a [S]restaurant in [FL]Paris. She's [S]married to an elec[FH]trician.
+
+And [S]what a[S]bout [S]Jerry and [FL]Roland?
+[SL]Jerry [SL]drives a [FH]lorry. He [S]drives [FH]everywhere [P1] in [FL]Europe.
+[FR]Really? [S]Which [FH]countries [P1] does he [FH]drive to?
+[RL]France [P1] and [RL]Austria [P1] and [RH]Greece [P1] and [FH]Russia.
+And does [RL]Roland [H]drive a [H]lorry [H]too?
+[S]Oh, [FL]no. [FR]Roland [P1] is a [FH]pilot, [H]Lara.
+[FR]Really? Which [FH]countries does he [H]fly to?
+[RL]Australia [P1] and A[FH]merica.
+
+[32]
+[AH]I [S]want to [S]buy a [FL]skirt.
+[FR]Skirts [P1] are [UP]up[S]stairs on the [S]next [FL]floor.
+[S]Where can I [S]get some [S]Thai [FL]food?
+The [S]cafe[FR]teria [P1] is [S]on the [S]first [FL]floor.
+[S]Where's the [FH]fruit [H]juice, [P1] [RL]please.
+The [S]mixed [S]counter on [S]your [FL]left.
+[S]Tins of [FR]tomatoes.
+[S]Try the [FH]supermarket [P1] in the [FL]basement.
+
+[S]Could you [S]tell me [S]where the... [LV]erm... [FH]travel [H]agent's [RL]is?
+[FH]Yes. It's [S]right [S]next to the [FL]restaurant [P1] on the [S]third [FL]floor.
+[S]I [S]want to [S]buy a [FL]cricket [H]bat. [S]How do I [S]get to [LV]the... [LV]the... [LV]um... [FH]sports e[H]quipment?
+[S]Take the [S]lift to the [FL]sports de[RL]partment. It's on the [S]top [FL]floor.
+
+[S]Where's the [FH]telephone, [P1] [RL]please?
+It's on the [S]next [FL]floor [P1] [S]opposite the pho[FL]tographer's.
+[S]What's the [FH]time, [P1] [RL]please?
+It's exactly [S]twenty-[H]two [S]minutes to [FL]ten.
+
+[34]
+[S]I [LV]saw [P1] [FH]William a[H]gain on [H]Wednesday, Wi[RL]nona.
+[FR]Oh? [FR]William a[H]gain... [FR]Well, [P1] [S]what [FH]happened?
+[S]We [S]went for a [UP]lovely [S]walk in the [FL]woods.
+[FR]Oh? [PRE]In the [FR]wet? [S]Wasn't it [UP]very [S]wet on [FR]Wednes[H]day?
+It [FR]was [P1] [S]very [S]cold and [FL]wet. [PRE]But we were [S]wearing [UP]very [S]warm [FL]clothes [P1] and we [S]walked [S]quickly [P1] to [S]keep [FL]warm.
+
+Is [S]that the [S]woods [S]next to the [FR]railway? It's [SL]not [SL]very [FR]quiet.
+[FL]Yes. But [S]further a[S]way from the [FR]railway [P1] it was [S]very [FL]quiet [P1] and [S]there were [S]wild [S]squirrels [FR]everywhere. [S]We [S]counted [UP]twenty [FL]squirrels.
+[FH]Twenty [FR]squirrels? [PRE]And [S]what did you [S]do for [FL]lunch? A [S]picnic with the [FR]squirrels?
+
+It was [S]too [FL]wet. [FR]Afterwards [P1] we [S]went to a [FH]restaurant. It was [S]twelve o'[FL]clock. We had [S]walnut [FL]cake [P1] and [S]sweet [S]white [FL]wine. It was [FL]wonderful.
+[FR]So? [FH]William a[H]gain... [RL]Well...?
+[RL]Well?
+
+[36]
+[PRE]I [S]want to [S]buy the [S]hat in the [FL]window.
+There are [S]three [S]hats to[FH]gether in the [H]window, [H]madam. [SL]Do you [SL]want the [SL]one with the [FR]feathers?
+[FL]No. The [FH]other [H]one.
+The [FH]small [H]one for [P1] [S]three [S]hundred and [S]three [FL]euros?
+[FH]No. [S]Not [S]that [S]one [FH]either. The [S]one [S]over [FH]there. The [FH]leather [H]one.
+
+[FH]Ah! The [FH]leather [H]one. [LV]Now, [P1] [FH]this [P1] is a[S]nother [S]leather [S]hat, [RL]madam. It's [FH]better [S]than the [S]one in the [RL]window. It's a [S]smoother [FL]leather.
+[PRE]But I'd [S]rather have the [S]one in the [FH]window. It [SL]goes with my [FH]clothes.
+[FH]Certainly, [H]madam. But we [S]don't take [S]anything [UP]out of the [RL]window [P1] until [S]three o'[S]clock on [FH]Thursday.
+
+[37]
+Does [S]this [S]shop [S]sell [FH]washing [RL]machines?
+[FL]Yes. [S]This is the [FH]latest [H]washing ma[H]chine.
+[S]Is it [RL]Swedish?
+[FH]No, [H]madam. [S]It's [FL]English.
+[S]Could you [S]show me [S]how it [RL]washes?
+[S]Shall I [S]give you a demon[RL]stration? [S]This [LV]one [P1] is [S]our [S]special demon[FL]stration ma[H]chine. [PRE]It's [S]so [FL]simple. [S]You [S]take [S]some [RH]sheets [P1] and [RH]shirts. You [S]put them in the [RH]machine. You [S]shut this [RH]door. [S]And you [S]push [S]this [FL]button.
+
+The ma[FR]chine [P1] [SL]shouldn't [FH]shake like [RH]that, [P1] [RH]should it?
+[S]Washing ma[S]chines [FH]always [H]shake, [P1] [RL]madam... [FL]Ah! [S]It's [FL]finished [H]now.
+But the [RF]sheets have [RF]shrunk [P1] and [S]so [S]have the [FL]shirts.
+[S]Do you [S]wish to [FL]buy this ma[RL]chine, [H]madam?
+I'm [S]not [FL]sure.
+
+[38]
+[FR]Sharon, [P1] [FR]Sean, [P1] [FR]Charlotte [P1] and [S]Mrs. [FL]Marsh [P1] are [S]watching [FH]television. [S]These [S]are the [UP]television [S]programmes on [S]Channel [FL]five.
+[S]Seven o'[FL]clock [P1] [S]Children's [FL]Film [P1] [S]Treasure [FL]Island.
+[S]Seven fif[FH]teen [P1] [S]News [FH]Update [P1] An Un[S]usual Co[FH]llision.
+[S]Seven [FL]thirty [P1] [S]Fashion [FL]Show [P1] [S]Casual [FL]Clothes.
+
+[S]Seven [S]forty-[FH]five [P1] [S]Travel [FL]Film [P1] [S]Crossing [FL]Asia.
+[S]Eight fif[FL]teen [P1] [S]Do It Your[FH]self [H]Show [P1] [S]How to [S]Measure a [S]New [FH]Garage.
+[S]Eight [FH]thirty [P1] Va[FH]riety [H]Show [P1] [S]It's a [FL]pleasure.
+
+[39]
+[SL]Just out[SL]side this [RL]village [P1] there's a [S]very [S]dangerous [FL]bridge.
+[FL]Yes. [SL]Charles [FL]told me [P1] [S]two [S]jeeps [FH]crashed on it [P1] in [FH]January. [S]What [FH]happened?
+[FL]Well, [P1] [S]George [FR]Churchill [P1] was the [S]driver of the [FH]larger [H]jeep, [P1] and he was [S]driving [UP]very [FL]dangerously.
+[S]George [FR]Churchill? Do I [S]know [S]George [FL]Churchill?
+[FL]Yes. That [S]ginger-[S]haired [FL]chap. He's the [S]manager of the [S]travel [S]agency in [FL]Chester.
+
+[S]Oh, [FL]yes. [S]I re[S]member [RL]George. He's [S]always [S]telling [FH]jokes. [LV]Well, [P1] was [S]anybody [FL]injured?
+[S]Oh, [FH]yes. The [S]other [RL]jeep [P1] went [S]over the [S]edge of the [FL]bridge, [P1] and [S]two [FH]children [P1] and a[S]nother [FL]passenger [P1] were [FH]badly [H]injured.
+[S]Oh [FH]dear! [S]Were [S]both the [FH]jeeps [H]damaged?
+[S]Oh, [FH]yes.
+And [S]what [S]happened to [FR]George?
+[RH]George? He's [SL]telling [SL]jokes in [FH]jail [RL]now, I su[H]ppose!
+
+[40]
+[PRE]Good [FL]morning, [P1] [S]Mrs. [RL]Church.
+[S]Good [FL]morning, [H]Charles. [S]I'd [S]like some [FR]chops [P1] for the [S]children's [FL]lunch.
+[S]Chump [RH]chops [P1] or [FL]shoulder [H]chops, [P1] [RL]Mrs. [H]Church?
+[S]I'll [LV]have [P1] [S]four [RL]shoulder [H]chops, [P1] and I want a [S]small [FL]chicken.
+[S]Would you [S]like to [RL]choose a [H]chicken, [H]Mrs. [H]Church?
+
+[S]Which [S]one is [FH]cheaper?
+[FH]This [H]one's [P1] the [FL]cheapest. It's a [FH]delicious [H]chicken.
+[S]How [FH]much is [S]all [FL]that? I [SL]haven't [S]got [FL]cash. [S]Can I [S]pay by [RL]credit [H]card?
+Of [FH]course, [P1] Mrs. [FL]Church.
+
+[41]
+Sa[S]mantha [FR]Roth [P1] is [S]only [FH]thirty.
+[PRE]Is [RL]she? I [S]thought she was [S]thirty-[FH]three.
+Sa[S]mantha's [FR]birthday [P1] was [S]last [FR]Thursday.
+[FR]Was [H]it? I [SL]thought it was [S]last [FH]month.
+The [S]Roths' [FH]house [P1] is [S]worth [UP]six [S]hundred [FH]thousand.
+[FR]Is [H]it? I [S]thought it was [S]worth [UP]three [S]hundred [FL]thousand.
+
+[S]Ross [RL]Roth [P1] is the [UP]author of a [S]book a[S]bout [FH]moths.
+[PRE]Is [RH]he? I [S]thought he was a [H]mathema[FR]tician.
+I'm [S]so [FH]thirsty.
+[RL]Are [H]you? I [SL]thought you [SL]drank [SL]something at the [FH]Roths'.
+[FH]No. Sa[S]mantha [S]gave me [FH]nothing to [H]drink.
+[PRE]Shall [S]I [S]buy you a [RH]drink?
+[FH]Thank [H]you.

@@ -1,0 +1,150 @@
+{
+ "train_labelled_nuclei": 1190,
+ "individual_role_labelled": 1023,
+ "evaluated": 968,
+ "positive": 475,
+ "recordings": 33,
+ "roles": 57,
+ "exclusions_after_role_filter": {
+  "insufficient_reference": 43,
+  "no_voiced_frames": 12
+ },
+ "min_other_nuclei": 5,
+ "reference_min_voicing": 0.5,
+ "reference_min_span_semitones": 1,
+ "threshold": 0.5,
+ "speaker_changes": 94,
+ "changes_with_pause_target": 0,
+ "within_segment_boundaries": {
+  "same_role": {
+   "gap": {
+    "count": 1099,
+    "median": 0.0
+   },
+   "quiet_time": {
+    "count": 1099,
+    "median": 0.0
+   },
+   "relative_duration": {
+    "count": 1099,
+    "median": 0.0
+   },
+   "abs_f0_change": {
+    "count": 1078,
+    "median": 2.7499589163088256
+   }
+  },
+  "changed_role": {
+   "gap": {
+    "count": 71,
+    "median": 0.47000000000000064
+   },
+   "quiet_time": {
+    "count": 71,
+    "median": 0.45
+   },
+   "relative_duration": {
+    "count": 71,
+    "median": 0.04000000000000001
+   },
+   "abs_f0_change": {
+    "count": 66,
+    "median": 5.809429540957087
+   }
+  }
+ },
+ "validation_groups": [
+  [
+   6,
+   9,
+   19,
+   34,
+   37
+  ],
+  [
+   16,
+   17,
+   22,
+   24,
+   32,
+   36,
+   41
+  ],
+  [
+   3,
+   4,
+   21,
+   27,
+   29,
+   33,
+   39
+  ],
+  [
+   2,
+   8,
+   13,
+   14,
+   23,
+   26,
+   28,
+   46
+  ],
+  [
+   1,
+   7,
+   11,
+   12,
+   18,
+   31
+  ]
+ ],
+ "metrics": {
+  "fragment": {
+   "positive": 475,
+   "predicted_positive": 448,
+   "true_positive": 312,
+   "false_positive": 136,
+   "false_negative": 163,
+   "precision": 0.6964285714285714,
+   "recall": 0.6568421052631579,
+   "f1": 0.676056338028169,
+   "average_precision": 0.7287315688037801
+  },
+  "recording_range": {
+   "positive": 475,
+   "predicted_positive": 444,
+   "true_positive": 306,
+   "false_positive": 138,
+   "false_negative": 169,
+   "precision": 0.6891891891891891,
+   "recall": 0.6442105263157895,
+   "f1": 0.6659412404787813,
+   "average_precision": 0.726160091299802
+  },
+  "role_range": {
+   "positive": 475,
+   "predicted_positive": 443,
+   "true_positive": 310,
+   "false_positive": 133,
+   "false_negative": 165,
+   "precision": 0.6997742663656885,
+   "recall": 0.6526315789473685,
+   "f1": 0.6753812636165577,
+   "average_precision": 0.729845398975091
+  }
+ },
+ "role_minus_fragment": {
+  "delta_f1": -0.0006750744116112983,
+  "paired_bootstrap_95pct": [
+   -0.01523259575862696,
+   0.012702481985846335
+  ]
+ },
+ "role_minus_recording_range": {
+  "delta_f1": 0.009440023137776365,
+  "paired_bootstrap_95pct": [
+   -0.0015268468685033175,
+   0.021951163859025225
+  ]
+ }
+}

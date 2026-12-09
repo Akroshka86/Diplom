@@ -1,0 +1,1308 @@
+{
+ "id": 33,
+ "audio": "33_A Fine View.mp3",
+ "start": 5.53,
+ "end": 15.33,
+ "text": "Has the Vander family lived here for very long, Victor?\nFive and a half years,  Vivienne. We arrived  on the first of February.",
+ "words": [
+  {
+   "text": "Has",
+   "key": "has",
+   "offset": 0,
+   "marks": {
+    "0": "*"
+   },
+   "pause": false,
+   "endline": false,
+   "start": 6.47,
+   "end": 6.76,
+   "nuclei": [
+    {
+     "phone": "AE",
+     "start": 6.55,
+     "end": 6.66,
+     "char": 0,
+     "duration": 0.11,
+     "energy": -13.079673842641455,
+     "pitch": 12.805370350302445,
+     "range": 1.6500422849992216,
+     "slope": 1.6500422849992216,
+     "voicing": 1.0,
+     "relative_duration": -0.0049999999999999906,
+     "relative_energy": 0.7863361014579553,
+     "relative_pitch": 2.61083223201212,
+     "label": 1
+    }
+   ],
+   "boundary": {
+    "gap": 0.0,
+    "duration": 0.11,
+    "relative_duration": -0.0049999999999999906,
+    "energy_change": -0.678562161611465,
+    "pitch_change": -1.1944280826109743,
+    "log_gap": 0.0,
+    "between_vowels": 0.16000000000000014,
+    "quiet_time": 0.09,
+    "energy_dip": 35.54728847297901,
+    "final_pitch_movement": 1.6500422849992216,
+    "following_duration": 0.12,
+    "following_relative_energy": 0.0
+   },
+   "asr_interval": [
+    5.98,
+    6.6
+   ],
+   "issues": [],
+   "spelling_aligned": true,
+   "pause_label": 0
+  },
+  {
+   "text": "the",
+   "key": "the",
+   "offset": 4,
+   "marks": {},
+   "pause": false,
+   "endline": false,
+   "start": 6.76,
+   "end": 6.94,
+   "nuclei": [
+    {
+     "phone": "AH",
+     "start": 6.82,
+     "end": 6.94,
+     "char": 0,
+     "duration": 0.12,
+     "energy": -13.75823600425292,
+     "pitch": 11.61094226769147,
+     "range": 2.213094853649128,
+     "slope": -2.213094853649128,
+     "voicing": 1.0,
+     "relative_duration": 0.0,
+     "relative_energy": 0.0,
+     "relative_pitch": 2.832808298802293,
+     "label": 0
+    }
+   ],
+   "boundary": {
+    "gap": 0.0,
+    "duration": 0.12,
+    "relative_duration": 0.0,
+    "energy_change": -0.3085911693218897,
+    "pitch_change": -2.832808298802293,
+    "log_gap": 0.0,
+    "between_vowels": 0.11999999999999922,
+    "quiet_time": 0.04,
+    "energy_dip": 22.47914629809108,
+    "final_pitch_movement": -2.213094853649128,
+    "following_duration": 0.15,
+    "following_relative_energy": -0.20081722947539937
+   },
+   "asr_interval": [
+    6.6,
+    6.9
+   ],
+   "issues": [],
+   "spelling_aligned": true,
+   "pause_label": 0
+  },
+  {
+   "text": "Vander",
+   "key": "vander",
+   "offset": 8,
+   "marks": {
+    "0": "*"
+   },
+   "pause": false,
+   "endline": false,
+   "start": 6.94,
+   "end": 7.39,
+   "nuclei": [
+    {
+     "phone": "AE",
+     "start": 7.06,
+     "end": 7.21,
+     "char": 0,
+     "duration": 0.15,
+     "energy": -14.06682717357481,
+     "pitch": 8.778133968889177,
+     "range": 0.9895459223036749,
+     "slope": -0.9895459223036749,
+     "voicing": 1.0,
+     "relative_duration": 0.035,
+     "relative_energy": -0.20081722947539937,
+     "relative_pitch": 0.9283355687918533,
+     "label": 1
+    },
+    {
+     "phone": "ER",
+     "start": 7.34,
+     "end": 7.39,
+     "char": 3,
+     "duration": 0.05,
+     "energy": -13.9737838839459,
+     "pitch": 6.921462831305472,
+     "range": 0.5869152057713567,
+     "slope": -0.5869152057713567,
+     "voicing": 1.0,
+     "relative_duration": -0.06,
+     "relative_energy": -0.21554787969298062,
+     "relative_pitch": 0.0,
+     "label": 0
+    }
+   ],
+   "boundary": {
+    "gap": 0.0,
+    "duration": 0.05,
+    "relative_duration": -0.06,
+    "energy_change": 1.1642104697614801,
+    "pitch_change": -0.2909705549601256,
+    "log_gap": 0.0,
+    "between_vowels": 0.1200000000000001,
+    "quiet_time": 0.07,
+    "energy_dip": 23.28801205423207,
+    "final_pitch_movement": -0.5869152057713567,
+    "following_duration": 0.14,
+    "following_relative_energy": 1.1642104697614801
+   },
+   "asr_interval": [
+    6.9,
+    7.12
+   ],
+   "issues": [],
+   "spelling_aligned": true,
+   "pause_label": 0
+  },
+  {
+   "text": "family",
+   "key": "family",
+   "offset": 15,
+   "marks": {
+    "0": "*"
+   },
+   "pause": false,
+   "endline": false,
+   "start": 7.39,
+   "end": 7.89,
+   "nuclei": [
+    {
+     "phone": "AE",
+     "start": 7.51,
+     "end": 7.65,
+     "char": null,
+     "duration": 0.14,
+     "energy": -12.80957341418442,
+     "pitch": 6.630492276345346,
+     "range": 1.1741678807777385,
+     "slope": -0.8730761092237724,
+     "voicing": 1.0,
+     "relative_duration": 0.030000000000000013,
+     "relative_energy": 1.1642104697614801,
+     "relative_pitch": 0.0,
+     "label": null
+    },
+    {
+     "phone": "IY",
+     "start": 7.78,
+     "end": 7.89,
+     "char": null,
+     "duration": 0.11,
+     "energy": -15.79796834394783,
+     "pitch": 4.980449991346128,
+     "range": 0.7930702854932683,
+     "slope": -0.7930702854932683,
+     "voicing": 1.0,
+     "relative_duration": 0.0,
+     "relative_energy": -1.7311411703730197,
+     "relative_pitch": -1.3638813815468023,
+     "label": null
+    }
+   ],
+   "boundary": {
+    "gap": 0.0,
+    "duration": 0.11,
+    "relative_duration": 0.0,
+    "energy_change": 2.3815473832966525,
+    "pitch_change": 0.0,
+    "log_gap": 0.0,
+    "between_vowels": 0.10000000000000053,
+    "quiet_time": 0.0,
+    "energy_dip": 0.8735913969299851,
+    "final_pitch_movement": -0.7930702854932683,
+    "following_duration": 0.08,
+    "following_relative_energy": 0.8135265641569092
+   },
+   "asr_interval": [
+    7.12,
+    7.56
+   ],
+   "issues": [],
+   "spelling_aligned": false,
+   "pause_label": 0
+  },
+  {
+   "text": "lived",
+   "key": "lived",
+   "offset": 22,
+   "marks": {
+    "0": "*"
+   },
+   "pause": false,
+   "endline": false,
+   "start": 7.89,
+   "end": 8.19,
+   "nuclei": [
+    {
+     "phone": "IH",
+     "start": 7.99,
+     "end": 8.07,
+     "char": 0,
+     "duration": 0.08,
+     "energy": -13.416420960651177,
+     "pitch": 4.980449991346128,
+     "range": 0.2603408531918294,
+     "slope": 0.2603408531918294,
+     "voicing": 1.0,
+     "relative_duration": -0.009999999999999995,
+     "relative_energy": 0.8135265641569092,
+     "relative_pitch": -1.0823737076589373,
+     "label": 1
+    }
+   ],
+   "boundary": {
+    "gap": 0.0,
+    "duration": 0.08,
+    "relative_duration": -0.009999999999999995,
+    "energy_change": -0.8135265641569092,
+    "pitch_change": 0.2643156759599856,
+    "log_gap": 0.0,
+    "between_vowels": 0.17999999999999972,
+    "quiet_time": 0.05,
+    "energy_dip": 24.31059368958879,
+    "final_pitch_movement": 0.2603408531918294,
+    "following_duration": 0.11,
+    "following_relative_energy": 0.17603310138477823
+   },
+   "asr_interval": [
+    7.56,
+    8.12
+   ],
+   "issues": [],
+   "spelling_aligned": true,
+   "pause_label": 0
+  },
+  {
+   "text": "here",
+   "key": "here",
+   "offset": 28,
+   "marks": {
+    "0": "*"
+   },
+   "pause": false,
+   "endline": false,
+   "start": 8.19,
+   "end": 8.39,
+   "nuclei": [
+    {
+     "phone": "IY",
+     "start": 8.25,
+     "end": 8.36,
+     "char": 0,
+     "duration": 0.11,
+     "energy": -14.229947524808086,
+     "pitch": 5.244765667306114,
+     "range": 0.7811403386626186,
+     "slope": 0.5168246627026329,
+     "voicing": 1.0,
+     "relative_duration": 0.020000000000000004,
+     "relative_energy": 0.17603310138477823,
+     "relative_pitch": -0.8180580316989516,
+     "label": 1
+    }
+   ],
+   "boundary": {
+    "gap": 0.0,
+    "duration": 0.11,
+    "relative_duration": 0.020000000000000004,
+    "energy_change": -1.2199556363785007,
+    "pitch_change": 1.0995657055868167,
+    "log_gap": 0.0,
+    "between_vowels": 0.15000000000000036,
+    "quiet_time": 0.06,
+    "energy_dip": 21.787402397463563,
+    "final_pitch_movement": 0.5168246627026329,
+    "following_duration": 0.04,
+    "following_relative_energy": -1.0439225349937225
+   },
+   "asr_interval": [
+    8.12,
+    8.32
+   ],
+   "issues": [],
+   "spelling_aligned": true,
+   "pause_label": 0
+  },
+  {
+   "text": "for",
+   "key": "for",
+   "offset": 33,
+   "marks": {},
+   "pause": false,
+   "endline": false,
+   "start": 8.39,
+   "end": 8.55,
+   "nuclei": [
+    {
+     "phone": "ER",
+     "start": 8.51,
+     "end": 8.55,
+     "char": 0,
+     "duration": 0.04,
+     "energy": -15.449903161186587,
+     "pitch": 6.34433137289293,
+     "range": 0.281507673887865,
+     "slope": -0.281507673887865,
+     "voicing": 1.0,
+     "relative_duration": -0.049999999999999996,
+     "relative_energy": -1.0439225349937225,
+     "relative_pitch": 0.281507673887865,
+     "label": 0
+    }
+   ],
+   "boundary": {
+    "gap": 0.0,
+    "duration": 0.04,
+    "relative_duration": -0.049999999999999996,
+    "energy_change": 0.9294370344264511,
+    "pitch_change": -0.281507673887865,
+    "log_gap": 0.0,
+    "between_vowels": 0.06999999999999851,
+    "quiet_time": 0.02,
+    "energy_dip": 21.41843774070004,
+    "final_pitch_movement": -0.281507673887865,
+    "following_duration": 0.09,
+    "following_relative_energy": -0.11448550056727136
+   },
+   "asr_interval": [
+    8.32,
+    8.52
+   ],
+   "issues": [],
+   "spelling_aligned": true,
+   "pause_label": 0
+  },
+  {
+   "text": "very",
+   "key": "very",
+   "offset": 37,
+   "marks": {
+    "0": "*"
+   },
+   "pause": false,
+   "endline": false,
+   "start": 8.55,
+   "end": 8.82,
+   "nuclei": [
+    {
+     "phone": "EH",
+     "start": 8.62,
+     "end": 8.71,
+     "char": 0,
+     "duration": 0.09,
+     "energy": -14.520466126760136,
+     "pitch": 6.062823699005065,
+     "range": 1.4556755546656035,
+     "slope": -1.4556755546656035,
+     "voicing": 1.0,
+     "relative_duration": 0.0,
+     "relative_energy": -0.11448550056727136,
+     "relative_pitch": 0.0,
+     "label": 1
+    },
+    {
+     "phone": "IY",
+     "start": 8.77,
+     "end": 8.82,
+     "char": 3,
+     "duration": 0.05,
+     "energy": -14.405980626192864,
+     "pitch": 6.921462831305472,
+     "range": 0.2959446508112311,
+     "slope": 0.2959446508112311,
+     "voicing": 1.0,
+     "relative_duration": -0.039999999999999994,
+     "relative_energy": 0.11448550056727136,
+     "relative_pitch": 0.8586391323004063,
+     "label": 0
+    }
+   ],
+   "boundary": {
+    "gap": 0.0,
+    "duration": 0.05,
+    "relative_duration": -0.039999999999999994,
+    "energy_change": 0.6945989023685968,
+    "pitch_change": 2.522612488684149,
+    "log_gap": 0.0,
+    "between_vowels": 0.11999999999999922,
+    "quiet_time": 0.0,
+    "energy_dip": 0.0,
+    "final_pitch_movement": 0.2959446508112311,
+    "following_duration": 0.14,
+    "following_relative_energy": 0.8090844029358681
+   },
+   "asr_interval": [
+    8.52,
+    8.78
+   ],
+   "issues": [],
+   "spelling_aligned": true,
+   "pause_label": 0
+  },
+  {
+   "text": "long",
+   "key": "long",
+   "offset": 42,
+   "marks": {
+    "0": "*"
+   },
+   "pause": false,
+   "endline": false,
+   "start": 8.82,
+   "end": 9.22,
+   "nuclei": [
+    {
+     "phone": "AO",
+     "start": 8.94,
+     "end": 9.08,
+     "char": 0,
+     "duration": 0.14,
+     "energy": -13.711381723824267,
+     "pitch": 9.44407531998962,
+     "range": 1.9619847873945515,
+     "slope": -1.6191549610333,
+     "voicing": 0.7142857142857143,
+     "relative_duration": 0.05000000000000002,
+     "relative_energy": 0.8090844029358681,
+     "relative_pitch": 3.381251620984555,
+     "label": 1
+    }
+   ],
+   "boundary": {
+    "gap": 0.0,
+    "duration": 0.14,
+    "relative_duration": 0.05000000000000002,
+    "energy_change": -8.674809449480989,
+    "pitch_change": -12.828499733155814,
+    "log_gap": 0.0,
+    "between_vowels": 0.1899999999999995,
+    "quiet_time": 0.0,
+    "energy_dip": 6.286166946803352,
+    "final_pitch_movement": -1.6191549610333,
+    "following_duration": 0.09,
+    "following_relative_energy": -7.865725046545121
+   },
+   "asr_interval": [
+    8.78,
+    9.08
+   ],
+   "issues": [],
+   "spelling_aligned": true,
+   "pause_label": 0
+  },
+  {
+   "text": "Victor",
+   "key": "victor",
+   "offset": 48,
+   "marks": {
+    "0": "~"
+   },
+   "pause": false,
+   "endline": true,
+   "start": 9.22,
+   "end": 9.73,
+   "nuclei": [
+    {
+     "phone": "IH",
+     "start": 9.27,
+     "end": 9.36,
+     "char": 0,
+     "duration": 0.09,
+     "energy": -22.386191173305257,
+     "pitch": -3.3844244131661942,
+     "range": 1.2596347152185094,
+     "slope": -1.2596347152185094,
+     "voicing": 0.7777777777777778,
+     "relative_duration": 0.0,
+     "relative_energy": -7.865725046545121,
+     "relative_pitch": -7.848049741809689,
+     "label": null
+    },
+    {
+     "phone": "ER",
+     "start": 9.52,
+     "end": 9.73,
+     "char": 3,
+     "duration": 0.21,
+     "energy": -22.80846625780768,
+     "pitch": 4.463625328643495,
+     "range": 4.833110034004885,
+     "slope": 4.833110034004885,
+     "voicing": 0.6190476190476191,
+     "relative_duration": 0.12,
+     "relative_energy": -8.017147971808946,
+     "relative_pitch": 5.326770507986194,
+     "label": 0
+    }
+   ],
+   "boundary": {
+    "gap": 0.629999999999999,
+    "duration": 0.21,
+    "relative_duration": 0.12,
+    "energy_change": 8.985294687404405,
+    "pitch_change": -5.326770507986194,
+    "log_gap": 4.158883083359671,
+    "between_vowels": 0.6999999999999993,
+    "quiet_time": 0.56,
+    "energy_dip": 38.03250818170378,
+    "final_pitch_movement": 4.833110034004885,
+    "following_duration": 0.18,
+    "following_relative_energy": 0.9681467155954593
+   },
+   "asr_interval": [
+    9.48,
+    9.48
+   ],
+   "issues": [],
+   "spelling_aligned": true,
+   "pause_label": null
+  },
+  {
+   "text": "Five",
+   "key": "five",
+   "offset": 56,
+   "marks": {
+    "0": "*"
+   },
+   "pause": false,
+   "endline": false,
+   "start": 10.36,
+   "end": 10.67,
+   "nuclei": [
+    {
+     "phone": "AY",
+     "start": 10.43,
+     "end": 10.61,
+     "char": 0,
+     "duration": 0.18,
+     "energy": -13.823171570403275,
+     "pitch": -0.8631451793426989,
+     "range": 1.3107488370571032,
+     "slope": 0.5676685773402808,
+     "voicing": 1.0,
+     "relative_duration": 0.03999999999999998,
+     "relative_energy": 0.9681467155954593,
+     "relative_pitch": 0.46194269698110635,
+     "label": 1
+    }
+   ],
+   "boundary": {
+    "gap": 0.0,
+    "duration": 0.18,
+    "relative_duration": 0.03999999999999998,
+    "energy_change": -3.422354392379656,
+    "pitch_change": -0.46194269698110635,
+    "log_gap": 0.0,
+    "between_vowels": 0.0600000000000005,
+    "quiet_time": 0.0,
+    "energy_dip": 6.432235935109453,
+    "final_pitch_movement": 0.5676685773402808,
+    "following_duration": 0.03,
+    "following_relative_energy": -2.454207676784197
+   },
+   "asr_interval": [
+    10.22,
+    10.58
+   ],
+   "issues": [],
+   "spelling_aligned": true,
+   "pause_label": 0
+  },
+  {
+   "text": "and",
+   "key": "and",
+   "offset": 61,
+   "marks": {},
+   "pause": false,
+   "endline": false,
+   "start": 10.67,
+   "end": 10.77,
+   "nuclei": [
+    {
+     "phone": "AE",
+     "start": 10.67,
+     "end": 10.7,
+     "char": 0,
+     "duration": 0.03,
+     "energy": -17.24552596278293,
+     "pitch": -1.3250878763238052,
+     "range": 0.3606868062741577,
+     "slope": 0.3606868062741577,
+     "voicing": 1.0,
+     "relative_duration": -0.06,
+     "relative_energy": -2.454207676784197,
+     "relative_pitch": 0.5382508294111263,
+     "label": 0
+    }
+   ],
+   "boundary": {
+    "gap": 0.0,
+    "duration": 0.03,
+    "relative_duration": -0.06,
+    "energy_change": 2.454207676784197,
+    "pitch_change": -0.7140121409839442,
+    "log_gap": 0.0,
+    "between_vowels": 0.07000000000000028,
+    "quiet_time": 0.0,
+    "energy_dip": 0.0,
+    "final_pitch_movement": 0.3606868062741577,
+    "following_duration": 0.06,
+    "following_relative_energy": 0.0
+   },
+   "asr_interval": [
+    10.58,
+    10.76
+   ],
+   "issues": [],
+   "spelling_aligned": true,
+   "pause_label": 0
+  },
+  {
+   "text": "a",
+   "key": "a",
+   "offset": 65,
+   "marks": {},
+   "pause": false,
+   "endline": false,
+   "start": 10.77,
+   "end": 10.83,
+   "nuclei": [
+    {
+     "phone": "AH",
+     "start": 10.77,
+     "end": 10.83,
+     "char": 0,
+     "duration": 0.06,
+     "energy": -14.791318285998734,
+     "pitch": -2.0391000173077494,
+     "range": 0.5220196636390382,
+     "slope": -0.5220196636390382,
+     "voicing": 1.0,
+     "relative_duration": -0.03,
+     "relative_energy": 0.0,
+     "relative_pitch": -0.17576131157281782,
+     "label": 0
+    }
+   ],
+   "boundary": {
+    "gap": 0.0,
+    "duration": 0.06,
+    "relative_duration": -0.03,
+    "energy_change": 0.1416161161784224,
+    "pitch_change": 0.17576131157281782,
+    "log_gap": 0.0,
+    "between_vowels": 0.08000000000000007,
+    "quiet_time": 0.0,
+    "energy_dip": 5.461360072480495,
+    "final_pitch_movement": -0.5220196636390382,
+    "following_duration": 0.14,
+    "following_relative_energy": 0.1416161161784224
+   },
+   "asr_interval": [
+    10.76,
+    10.82
+   ],
+   "issues": [],
+   "spelling_aligned": true,
+   "pause_label": 0
+  },
+  {
+   "text": "half",
+   "key": "half",
+   "offset": 67,
+   "marks": {
+    "0": "*"
+   },
+   "pause": false,
+   "endline": false,
+   "start": 10.83,
+   "end": 11.13,
+   "nuclei": [
+    {
+     "phone": "AE",
+     "start": 10.91,
+     "end": 11.05,
+     "char": 0,
+     "duration": 0.14,
+     "energy": -14.649702169820312,
+     "pitch": -1.8633387057349315,
+     "range": 0.17756402313696862,
+     "slope": 0.17756402313696862,
+     "voicing": 1.0,
+     "relative_duration": 0.05000000000000002,
+     "relative_energy": 0.1416161161784224,
+     "relative_pitch": 0.17576131157281782,
+     "label": 1
+    }
+   ],
+   "boundary": {
+    "gap": 0.0,
+    "duration": 0.14,
+    "relative_duration": 0.05000000000000002,
+    "energy_change": 0.014962682345771583,
+    "pitch_change": -2.2327139262565847,
+    "log_gap": 0.0,
+    "between_vowels": 0.34999999999999964,
+    "quiet_time": 0.07,
+    "energy_dip": 20.37428482850299,
+    "final_pitch_movement": 0.17756402313696862,
+    "following_duration": 0.03,
+    "following_relative_energy": 2.5674825712997915
+   },
+   "asr_interval": [
+    10.82,
+    11.04
+   ],
+   "issues": [],
+   "spelling_aligned": true,
+   "pause_label": 0
+  },
+  {
+   "text": "years",
+   "key": "years",
+   "offset": 72,
+   "marks": {
+    "0": "*"
+   },
+   "pause": true,
+   "endline": false,
+   "start": 11.13,
+   "end": 11.51,
+   "nuclei": [
+    {
+     "phone": "ER",
+     "start": 11.4,
+     "end": 11.43,
+     "char": 0,
+     "duration": 0.03,
+     "energy": -14.63473948747454,
+     "pitch": -4.096052631991516,
+     "range": 0.46583098668633793,
+     "slope": -0.46583098668633793,
+     "voicing": 1.0,
+     "relative_duration": -0.03,
+     "relative_energy": 2.5674825712997915,
+     "relative_pitch": 0.0,
+     "label": 1
+    }
+   ],
+   "boundary": {
+    "gap": 0.0,
+    "duration": 0.03,
+    "relative_duration": -0.03,
+    "energy_change": -2.5674825712997915,
+    "pitch_change": -3.9421641477005105,
+    "log_gap": 0.0,
+    "between_vowels": 0.120000000000001,
+    "quiet_time": 0.03,
+    "energy_dip": 23.263640646273707,
+    "final_pitch_movement": -0.46583098668633793,
+    "following_duration": 0.09,
+    "following_relative_energy": -2.4109037727755975
+   },
+   "asr_interval": [
+    11.04,
+    11.44
+   ],
+   "issues": [],
+   "spelling_aligned": true,
+   "pause_label": null
+  },
+  {
+   "text": "Vivienne",
+   "key": "vivienne",
+   "offset": 80,
+   "marks": {
+    "0": "*"
+   },
+   "pause": false,
+   "endline": false,
+   "start": 11.51,
+   "end": 12.0,
+   "nuclei": [
+    {
+     "phone": "IH",
+     "start": 11.55,
+     "end": 11.64,
+     "char": 0,
+     "duration": 0.09,
+     "energy": -17.202222058774332,
+     "pitch": -8.038216779692027,
+     "range": 0.8751782694462129,
+     "slope": -0.8751782694462129,
+     "voicing": 0.7777777777777778,
+     "relative_duration": 0.0,
+     "relative_energy": -2.4109037727755975,
+     "relative_pitch": -3.9421641477005105,
+     "label": null
+    },
+    {
+     "phone": "IY",
+     "start": 11.7,
+     "end": 11.84,
+     "char": 2,
+     "duration": 0.14,
+     "energy": -18.40483164310356,
+     "pitch": -9.911647202699413,
+     "range": 3.545470602314058,
+     "slope": -3.545470602314058,
+     "voicing": 0.9285714285714286,
+     "relative_duration": 0.010000000000000009,
+     "relative_energy": -3.7551294732832474,
+     "relative_pitch": -5.815594570707897,
+     "label": null
+    },
+    {
+     "phone": "AH",
+     "start": 11.84,
+     "end": 11.88,
+     "char": 4,
+     "duration": 0.04,
+     "energy": -20.92873367145544,
+     "pitch": -10.777444631769436,
+     "range": 0.4197136589156951,
+     "slope": -0.4197136589156951,
+     "voicing": 1.0,
+     "relative_duration": -0.09,
+     "relative_energy": -5.353892769887853,
+     "relative_pitch": -6.68139199977792,
+     "label": null
+    }
+   ],
+   "boundary": {
+    "gap": 0.8100000000000005,
+    "duration": 0.04,
+    "relative_duration": -0.09,
+    "energy_change": 7.755202692506545,
+    "pitch_change": 11.175446998991829,
+    "log_gap": 4.406719247264254,
+    "between_vowels": 1.0199999999999996,
+    "quiet_time": 0.8300000000000001,
+    "energy_dip": 49.042322241442896,
+    "final_pitch_movement": -0.4197136589156951,
+    "following_duration": 0.13,
+    "following_relative_energy": 4.028691079825437
+   },
+   "issues": [
+    "ASR differs"
+   ],
+   "spelling_aligned": true,
+   "pause_label": null
+  },
+  {
+   "text": "We",
+   "key": "we",
+   "offset": 90,
+   "marks": {},
+   "pause": false,
+   "endline": false,
+   "start": 12.81,
+   "end": 13.03,
+   "nuclei": [
+    {
+     "phone": "IY",
+     "start": 12.9,
+     "end": 13.03,
+     "char": 0,
+     "duration": 0.13,
+     "energy": -13.173530978948895,
+     "pitch": 0.39800236722239246,
+     "range": 0.6075128768396191,
+     "slope": 0.0,
+     "voicing": 1.0,
+     "relative_duration": 0.0,
+     "relative_energy": 4.028691079825437,
+     "relative_pitch": 3.7824267803885867,
+     "label": 0
+    }
+   ],
+   "boundary": {
+    "gap": 0.0,
+    "duration": 0.13,
+    "relative_duration": 0.0,
+    "energy_change": -1.4503137741466379,
+    "pitch_change": -0.39800236722239246,
+    "log_gap": 0.0,
+    "between_vowels": 0.0,
+    "quiet_time": 0.0,
+    "energy_dip": 0.0,
+    "final_pitch_movement": 0.0,
+    "following_duration": 0.16,
+    "following_relative_energy": 2.2674330370944418
+   },
+   "asr_interval": [
+    12.68,
+    12.94
+   ],
+   "issues": [],
+   "spelling_aligned": true,
+   "pause_label": 0
+  },
+  {
+   "text": "arrived",
+   "key": "arrived",
+   "offset": 93,
+   "marks": {
+    "1": "*"
+   },
+   "pause": true,
+   "endline": false,
+   "start": 13.03,
+   "end": 13.77,
+   "nuclei": [
+    {
+     "phone": "ER",
+     "start": 13.03,
+     "end": 13.19,
+     "char": 0,
+     "duration": 0.16,
+     "energy": -14.623844753095533,
+     "pitch": 0.0,
+     "range": 3.6799360588086225,
+     "slope": 2.3401917888617163,
+     "voicing": 1.0,
+     "relative_duration": 0.03,
+     "relative_energy": 2.2674330370944418,
+     "relative_pitch": 3.221866031110822,
+     "label": 0
+    },
+    {
+     "phone": "AY",
+     "start": 13.19,
+     "end": 13.51,
+     "char": 1,
+     "duration": 0.32,
+     "energy": -15.574840901567587,
+     "pitch": -0.5793108906725585,
+     "range": 6.174878073957101,
+     "slope": -4.980449991346125,
+     "voicing": 1.0,
+     "relative_duration": 0.19,
+     "relative_energy": 0.0,
+     "relative_pitch": 0.0,
+     "label": 1
+    }
+   ],
+   "boundary": {
+    "gap": 0.0,
+    "duration": 0.32,
+    "relative_duration": 0.19,
+    "energy_change": -2.609051171587847,
+    "pitch_change": -2.805113522493636,
+    "log_gap": 0.0,
+    "between_vowels": 0.2599999999999998,
+    "quiet_time": 0.11,
+    "energy_dip": 33.309735117288575,
+    "final_pitch_movement": -4.980449991346125,
+    "following_duration": 0.13,
+    "following_relative_energy": -2.609051171587847
+   },
+   "asr_interval": [
+    12.94,
+    13.26
+   ],
+   "issues": [],
+   "spelling_aligned": true,
+   "pause_label": 1
+  },
+  {
+   "text": "on",
+   "key": "on",
+   "offset": 102,
+   "marks": {},
+   "pause": false,
+   "endline": false,
+   "start": 13.77,
+   "end": 13.98,
+   "nuclei": [
+    {
+     "phone": "AO",
+     "start": 13.77,
+     "end": 13.9,
+     "char": 0,
+     "duration": 0.13,
+     "energy": -18.183892073155434,
+     "pitch": -3.3844244131661942,
+     "range": 11.461749170588874,
+     "slope": 11.461749170588874,
+     "voicing": 0.7142857142857143,
+     "relative_duration": 0.0,
+     "relative_energy": -2.609051171587847,
+     "relative_pitch": -2.805113522493636,
+     "label": 0
+    }
+   ],
+   "boundary": {
+    "gap": 0.0,
+    "duration": 0.13,
+    "relative_duration": 0.0,
+    "energy_change": 1.2926142829654594,
+    "pitch_change": 0.16255838205537243,
+    "log_gap": 0.0,
+    "between_vowels": 0.11999999999999922,
+    "quiet_time": 0.0,
+    "energy_dip": 0.0,
+    "final_pitch_movement": 11.461749170588874,
+    "following_duration": 0.04,
+    "following_relative_energy": -1.3164368886223876
+   },
+   "asr_interval": [
+    13.26,
+    13.9
+   ],
+   "issues": [],
+   "spelling_aligned": true,
+   "pause_label": 0
+  },
+  {
+   "text": "the",
+   "key": "the",
+   "offset": 105,
+   "marks": {},
+   "pause": false,
+   "endline": false,
+   "start": 13.98,
+   "end": 14.06,
+   "nuclei": [
+    {
+     "phone": "AH",
+     "start": 14.02,
+     "end": 14.06,
+     "char": 0,
+     "duration": 0.04,
+     "energy": -16.891277790189974,
+     "pitch": -3.221866031110822,
+     "range": 0.6533734082685152,
+     "slope": -0.6533734082685152,
+     "voicing": 1.0,
+     "relative_duration": -0.09,
+     "relative_energy": -1.3164368886223876,
+     "relative_pitch": -2.6425551404382635,
+     "label": 0
+    }
+   ],
+   "boundary": {
+    "gap": 0.0,
+    "duration": 0.04,
+    "relative_duration": -0.09,
+    "energy_change": 1.6783571834333806,
+    "pitch_change": 3.1240551571362194,
+    "log_gap": 0.0,
+    "between_vowels": 0.129999999999999,
+    "quiet_time": 0.04,
+    "energy_dip": 18.587054776011925,
+    "final_pitch_movement": -0.6533734082685152,
+    "following_duration": 0.14,
+    "following_relative_energy": 1.6783571834333806
+   },
+   "asr_interval": [
+    13.9,
+    14.04
+   ],
+   "issues": [],
+   "spelling_aligned": true,
+   "pause_label": null
+  },
+  {
+   "text": "first",
+   "key": "first",
+   "offset": 109,
+   "marks": {
+    "0": "*"
+   },
+   "pause": false,
+   "endline": false,
+   "start": 14.06,
+   "end": 14.49,
+   "nuclei": [
+    {
+     "phone": "ER",
+     "start": 14.19,
+     "end": 14.33,
+     "char": 0,
+     "duration": 0.14,
+     "energy": -15.212920606756594,
+     "pitch": -0.09781087397460227,
+     "range": 2.3917056986808802,
+     "slope": -2.3917056986808802,
+     "voicing": 1.0,
+     "relative_duration": 0.06000000000000001,
+     "relative_energy": 1.6783571834333806,
+     "relative_pitch": 1.5879638086233607,
+     "label": null
+    }
+   ],
+   "boundary": {
+    "gap": 0.0,
+    "duration": 0.14,
+    "relative_duration": 0.06000000000000001,
+    "energy_change": -2.9928759253994492,
+    "pitch_change": -1.5879638086233607,
+    "log_gap": 0.0,
+    "between_vowels": 0.16000000000000014,
+    "quiet_time": 0.02,
+    "energy_dip": 18.345280828526363,
+    "final_pitch_movement": -2.3917056986808802,
+    "following_duration": 0.03,
+    "following_relative_energy": -1.025503285262328
+   },
+   "issues": [
+    "ASR differs"
+   ],
+   "spelling_aligned": true,
+   "pause_label": null
+  },
+  {
+   "text": "of",
+   "key": "of",
+   "offset": 115,
+   "marks": {},
+   "pause": false,
+   "endline": false,
+   "start": 14.49,
+   "end": 14.56,
+   "nuclei": [
+    {
+     "phone": "AH",
+     "start": 14.49,
+     "end": 14.52,
+     "char": 0,
+     "duration": 0.03,
+     "energy": -18.205796532156043,
+     "pitch": -1.685774682597963,
+     "range": 0.5273201710511661,
+     "slope": -0.5273201710511661,
+     "voicing": 1.0,
+     "relative_duration": -0.010000000000000002,
+     "relative_energy": -1.025503285262328,
+     "relative_pitch": 1.536091348512859,
+     "label": 0
+    }
+   ],
+   "boundary": {
+    "gap": 0.0,
+    "duration": 0.03,
+    "relative_duration": -0.010000000000000002,
+    "energy_change": 2.9126423419261815,
+    "pitch_change": 1.5879638086233607,
+    "log_gap": 0.0,
+    "between_vowels": 0.14000000000000057,
+    "quiet_time": 0.0,
+    "energy_dip": 14.447488189983169,
+    "final_pitch_movement": -0.5273201710511661,
+    "following_duration": 0.08,
+    "following_relative_energy": 1.8871390566638535
+   },
+   "asr_interval": [
+    14.44,
+    14.54
+   ],
+   "issues": [],
+   "spelling_aligned": true,
+   "pause_label": 0
+  },
+  {
+   "text": "February",
+   "key": "february",
+   "offset": 118,
+   "marks": {
+    "0": "*"
+   },
+   "pause": false,
+   "endline": false,
+   "start": 14.56,
+   "end": 15.16,
+   "nuclei": [
+    {
+     "phone": "EH",
+     "start": 14.66,
+     "end": 14.74,
+     "char": 0,
+     "duration": 0.08,
+     "energy": -15.293154190229862,
+     "pitch": -0.09781087397460227,
+     "range": 2.857916846337174,
+     "slope": -2.857916846337174,
+     "voicing": 1.0,
+     "relative_duration": 0.04,
+     "relative_energy": 1.8871390566638535,
+     "relative_pitch": 3.1240551571362194,
+     "label": 1
+    },
+    {
+     "phone": "UW",
+     "start": 14.87,
+     "end": 14.9,
+     "char": 3,
+     "duration": 0.03,
+     "energy": -17.180293246893715,
+     "pitch": -9.575474688664254,
+     "range": 1.022008599152123,
+     "slope": -1.022008599152123,
+     "voicing": 1.0,
+     "relative_duration": -0.025,
+     "relative_energy": 0.48712736904580467,
+     "relative_pitch": -3.944850003033146,
+     "label": 0
+    },
+    {
+     "phone": "EH",
+     "start": 14.9,
+     "end": 14.93,
+     "char": 5,
+     "duration": 0.03,
+     "energy": -18.154547984985328,
+     "pitch": -10.671558427125364,
+     "range": 0.4248640335743872,
+     "slope": -0.4248640335743872,
+     "voicing": 1.0,
+     "relative_duration": 0.0,
+     "relative_energy": 0.0,
+     "relative_pitch": -1.0960837384611093,
+     "label": 0
+    },
+    {
+     "phone": "IY",
+     "start": 14.98,
+     "end": 15.16,
+     "char": 7,
+     "duration": 0.18,
+     "energy": -29.041463117625632,
+     "pitch": -11.802142526537175,
+     "range": 2.173352184897251,
+     "slope": 0.844671934696775,
+     "voicing": 0.8333333333333334,
+     "relative_duration": 0.125,
+     "relative_energy": -11.374042501686112,
+     "relative_pitch": -1.6786259686423648,
+     "label": 0
+    }
+   ],
+   "asr_interval": [
+    14.54,
+    14.88
+   ],
+   "issues": [],
+   "spelling_aligned": true,
+   "pause_label": null
+  }
+ ]
+}

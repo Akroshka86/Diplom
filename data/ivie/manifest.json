@@ -1,0 +1,5276 @@
+{
+ "source": "https://www.phon.ox.ac.uk/files/apps/IViE/",
+ "conditions": "https://www.phon.ox.ac.uk/files/apps/old_IViE/search_trans.html",
+ "citation": "E. Grabe and B. Post (2002). The transcribed IViE corpus. University of Oxford Phonetics Laboratory.",
+ "manual_tier": "pms",
+ "tolerance_seconds": 0.03,
+ "files": {
+  "b-coo1-f1": {
+   "prompt": "Are you growing limes or lemons",
+   "speaker": "b-f1",
+   "wav_sha256": "993eb18dc082e0d59a4b1de73b6129a14c0fcc14ce221ceb88281e74319897e6",
+   "labels_sha256": "149c97710a7b38d1a782472895b47ffa2dbc655f856ef6beaa3614fcedef6806",
+   "seconds": 2.2379375,
+   "points": [
+    0.82379,
+    1.421184
+   ],
+   "rows": 8,
+   "exclusion": ""
+  },
+  "b-coo1-f2": {
+   "prompt": "Are you growing limes or lemons",
+   "speaker": "b-f2",
+   "wav_sha256": "d1e3c77c10ea612ed265763b00503ca594eeda9c995e31497a174dadafde17bc",
+   "labels_sha256": "9a4ee380db76ea480e44a982a903ee1e381edc4ae7efc483d48d39da0418954a",
+   "seconds": 1.94525,
+   "points": [
+    0.238115,
+    0.421841,
+    0.785467,
+    1.330905
+   ],
+   "rows": 8,
+   "exclusion": ""
+  },
+  "b-coo1-f3": {
+   "prompt": "Are you growing limes or lemons",
+   "speaker": "b-f3",
+   "wav_sha256": "aa671e83e7b9e1928114d337b8e342a7fa9ab19f3331dc3e58afe9b40f91f33f",
+   "labels_sha256": "7ce54f5a38992c87f6eb387062a8e636628ed95c05cd2b916a8094f469ece746",
+   "seconds": 1.8761875,
+   "points": [
+    0.241585,
+    0.927436,
+    1.506354
+   ],
+   "rows": 8,
+   "exclusion": ""
+  },
+  "b-coo1-m1": {
+   "prompt": "Are you growing limes or lemons",
+   "speaker": "b-m1",
+   "wav_sha256": "b8180fcfb5fb04df52f74f9f7169d491ab96d1895da8d5c598f666efa20ce978",
+   "labels_sha256": "023e8cbd69ca0cca8c8b4aef3b60e111e7eb7c1283474279d64488826cfdef8c",
+   "seconds": 1.8130625,
+   "points": [
+    0.215699,
+    0.650373,
+    1.232334
+   ],
+   "rows": 8,
+   "exclusion": ""
+  },
+  "b-coo1-m2": {
+   "prompt": "Are you growing limes or lemons",
+   "speaker": "b-m2",
+   "wav_sha256": "50802c7336b0aba0f907d5878833585a6fbc3edeb375561cdb97a65bbc3747a4",
+   "labels_sha256": "87aecdee6930523a91bff0a73611e476ca05e9d17fed3d725de0545f7fe8e497",
+   "seconds": 1.633625,
+   "points": [
+    0.381553,
+    0.736752,
+    1.242104
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "b-coo1-m3": {
+   "prompt": "Are you growing limes or lemons",
+   "speaker": "b-m3",
+   "wav_sha256": "b939cebdd0137b7a5dfb2547126f9a08ebd4fe798875c73b2948b98fd8d0c4b9",
+   "labels_sha256": "c9d36b133f10e12081fae6b25e13b13ec70c8f72199e8f386bc5e9df11c5abec",
+   "seconds": 2.2014375,
+   "points": [
+    0.818557,
+    1.55349
+   ],
+   "rows": 8,
+   "exclusion": ""
+  },
+  "b-coo2-f1": {
+   "prompt": "Is his name Miller or Mailer",
+   "speaker": "b-f1",
+   "wav_sha256": "ed67903d18e399762f74ec2992590f23a6fea5421d9a7d5e993e75f49819ba7b",
+   "labels_sha256": "80854b9f6e6fd874e294819843af3ab76d6d81542506ace1d472181d6dea7063",
+   "seconds": 2.096375,
+   "points": [
+    0.441461,
+    0.918965,
+    1.561759
+   ],
+   "rows": 8,
+   "exclusion": ""
+  },
+  "b-coo2-f2": {
+   "prompt": "Is his name Miller or Mailer",
+   "speaker": "b-f2",
+   "wav_sha256": "12954c3321054f765c733d13f6b1b34222dea4c86143dba5a01fe31b7e0925c2",
+   "labels_sha256": "1d7b82738116c1586918925c5d9993d2f8347c87f973a72667d8987e4730932f",
+   "seconds": 2.068,
+   "points": [
+    0.154568,
+    0.62512,
+    0.950887,
+    1.557175
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "b-coo2-f3": {
+   "prompt": "Is his name Miller or Mailer",
+   "speaker": "b-f3",
+   "wav_sha256": "9718204ab2e15e19e1c406abf241297312769017aa0d798254ccae5cd9f72fdb",
+   "labels_sha256": "878a4587e9c49c549324330bb5c4b97b2a16d0bd250971e737325b8dc5492d20",
+   "seconds": 2.3170625,
+   "points": [
+    0.332368,
+    1.016708,
+    1.660394
+   ],
+   "rows": 8,
+   "exclusion": ""
+  },
+  "b-coo2-m1": {
+   "prompt": "Is his name Miller or Mailer",
+   "speaker": "b-m1",
+   "wav_sha256": "488f8305fcf33a9d1b511a7a5b097e8f9a44f4062e07fa12cbf9c2c74cc88db7",
+   "labels_sha256": "f7130246486f44b75a2a25cc3f14d3e36d055dfa0aded0335595bd3fd123535b",
+   "seconds": 2.039625,
+   "points": [],
+   "rows": 0,
+   "exclusion": "hesitation or ambiguous annotation"
+  },
+  "b-coo2-m2": {
+   "prompt": "Is his name Miller or Mailer",
+   "speaker": "b-m2",
+   "wav_sha256": "28a91189dd0c547e0fe655f7fc10b644f9b1d6b044212f555efcf3a5ae5ad6e7",
+   "labels_sha256": "0c0a82bfdb8411d91472d25ca4a3cf23dc1d06811f71cd6390283775352af5be",
+   "seconds": 1.93575,
+   "points": [
+    0.200598,
+    0.799699,
+    1.404506
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "b-coo2-m3": {
+   "prompt": "Is his name Miller or Mailer",
+   "speaker": "b-m3",
+   "wav_sha256": "a85b03245ae1b1e4d21fb784859b9074587ac3c14835331a5528e75f108e0570",
+   "labels_sha256": "f664fb972bdd854a57eb01247593497298b9dea1bc34ad18f95f289820ce4c8f",
+   "seconds": 1.7445,
+   "points": [
+    0.204477,
+    0.717729,
+    1.314829
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "b-coo3-f1": {
+   "prompt": "Did you say mellow or yellow",
+   "speaker": "b-f1",
+   "wav_sha256": "17c327bd02d1a4c7f849c5f9a2d9c599f8243c4f04ada5901e096f91f51b1fd5",
+   "labels_sha256": "ae679a97d9ec6fd1eb0cd8edca17d78aef257da8c0c5e64c3c19d62110a51abc",
+   "seconds": 1.954625,
+   "points": [
+    0.334686,
+    0.78259,
+    1.370286
+   ],
+   "rows": 8,
+   "exclusion": ""
+  },
+  "b-coo3-f2": {
+   "prompt": "Did you say mellow or yellow",
+   "speaker": "b-f2",
+   "wav_sha256": "81b34716ccdafc681ea408fab79f8847530bb11f35a341348b76485191f248c4",
+   "labels_sha256": "af00a3ababb35103d9ebd4e3b1b7e8913033294799406f6aae6e39cf00d25a25",
+   "seconds": 1.9546875,
+   "points": [
+    0.208715,
+    0.876736,
+    1.43305
+   ],
+   "rows": 8,
+   "exclusion": ""
+  },
+  "b-coo3-f3": {
+   "prompt": "Did you say mellow or yellow",
+   "speaker": "b-f3",
+   "wav_sha256": "eb2692daabfb169c14f919e3100084aebbcb9fa2cccbd1c9c26f53c0ca4f9281",
+   "labels_sha256": "9747fe39bf84a2cce9196e4bb6fd91f45cf6a72e9951b5716f8eb864795718f2",
+   "seconds": 1.9043125,
+   "points": [
+    0.281609,
+    0.742855,
+    1.437502
+   ],
+   "rows": 8,
+   "exclusion": ""
+  },
+  "b-coo3-m1": {
+   "prompt": "Did you say mellow or yellow",
+   "speaker": "b-m1",
+   "wav_sha256": "d486195a80d142f278fd770191f0fd341e067c2719865bcecabc958727270c94",
+   "labels_sha256": "9dad88bc980029a444d6fe401ac91739610a2d83780084d25bbe355d33387d33",
+   "seconds": 2.4645625,
+   "points": [
+    0.193479,
+    0.638613,
+    1.605503
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "b-coo3-m2": {
+   "prompt": "Did you say mellow or yellow",
+   "speaker": "b-m2",
+   "wav_sha256": "994826cde6bef7e985b4595bc487d9fd538206407f5cdfff0e21eca9578ecbb8",
+   "labels_sha256": "4dc6a693261b272d9981903f03d78ace58c07dc5c1def86f99fd79799e887d1a",
+   "seconds": 1.8224375,
+   "points": [
+    0.132759,
+    0.632667,
+    1.086885
+   ],
+   "rows": 8,
+   "exclusion": ""
+  },
+  "b-coo3-m3": {
+   "prompt": "Did you say mellow or yellow",
+   "speaker": "b-m3",
+   "wav_sha256": "0d449110f716bbe7adb83e4a45e7582609b384144d224d5bf74b81e76f09dd03",
+   "labels_sha256": "7140fb324a6fb053b57e37fc35f08ec9d0ecfa85b2d20159e5f5d14ad85e3911",
+   "seconds": 1.889875,
+   "points": [
+    0.800975,
+    1.375978
+   ],
+   "rows": 8,
+   "exclusion": ""
+  },
+  "b-coo4-f1": {
+   "prompt": "Do you live in Ealing or Reading",
+   "speaker": "b-f1",
+   "wav_sha256": "a64319ffa201c63f2c70fc4de03bd399a71ab48ca1e78fb828903624f790cd26",
+   "labels_sha256": "8f42a883fa053b1b0959e78ccf1877c77be7b3f420f75e8f4a35b5d71d63a36a",
+   "seconds": 2.3418125,
+   "points": [
+    0.302335,
+    0.846271,
+    1.448073
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "b-coo4-f2": {
+   "prompt": "Do you live in Ealing or Reading",
+   "speaker": "b-f2",
+   "wav_sha256": "d1f2687246586e9731f06e3d8288f0f549056b47d2f4a0e3d303499b1ae1693a",
+   "labels_sha256": "033153b19f7cc03b15088be9e3bd64fd35610bae0d2008e8a7ee1efe79dc1d54",
+   "seconds": 2.4456875,
+   "points": [
+    0.312848,
+    0.943119,
+    1.549241
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "b-coo4-f3": {
+   "prompt": "Do you live in Ealing or Reading",
+   "speaker": "b-f3",
+   "wav_sha256": "44f752d4a632b5985f01623c25582cf1779421691551c5330b520f38468e8bfb",
+   "labels_sha256": "14692ddfa2a8311cf289f2653cb7470c16ece3d05d68d7067fc934d104815e2b",
+   "seconds": 1.838625,
+   "points": [
+    0.205754,
+    0.734209,
+    1.266272
+   ],
+   "rows": 9,
+   "exclusion": ""
+  },
+  "b-coo4-m1": {
+   "prompt": "Do you live in Ealing or Reading",
+   "speaker": "b-m1",
+   "wav_sha256": "0f248a2cc40930a1663b4cae12456aa288509928e42b1adc65a1dc40dc8261ec",
+   "labels_sha256": "ea824cb58ec17e9c255f1cac1100635989904239563e6afac3a9011e4c70e654",
+   "seconds": 2.256875,
+   "points": [
+    0.70492,
+    1.318725
+   ],
+   "rows": 9,
+   "exclusion": ""
+  },
+  "b-coo4-m2": {
+   "prompt": "Do you live in Ealing or Reading",
+   "speaker": "b-m2",
+   "wav_sha256": "7dddcd63e1ce5a0a727853d1ff4e10ae8e752c66efa022c48115710995ac924a",
+   "labels_sha256": "fc0ac14707ccabf54bd2296e199ced935ec8da94dbbcea334fc910decaa854f3",
+   "seconds": 1.5958125,
+   "points": [
+    0.165891,
+    0.584623,
+    1.014375
+   ],
+   "rows": 9,
+   "exclusion": ""
+  },
+  "b-coo4-m3": {
+   "prompt": "Do you live in Ealing or Reading",
+   "speaker": "b-m3",
+   "wav_sha256": "11c2ea7dd4918bf762dc4f0dc39e2a7a48bc3690f09c51819a95ebce4f416ec8",
+   "labels_sha256": "807004d956381c5691fdafbbfb99805dac4a6ea4888ef0374b145a57b29c04d9",
+   "seconds": 1.9210625,
+   "points": [
+    0.200187,
+    0.694141,
+    1.388346
+   ],
+   "rows": 9,
+   "exclusion": ""
+  },
+  "b-coo5-f1": {
+   "prompt": "Did he say lino or lilo",
+   "speaker": "b-f1",
+   "wav_sha256": "43fcaa835e0a0e45b837886fea1bfcfe7944f1326fa751da718d94cddea10023",
+   "labels_sha256": "8e08ecc18f10c43e13bdff22e590548bcd355d25e321670a65e46ad881b0553a",
+   "seconds": 1.8696875,
+   "points": [
+    0.350316,
+    0.816071,
+    1.344171
+   ],
+   "rows": 8,
+   "exclusion": ""
+  },
+  "b-coo5-f2": {
+   "prompt": "Did he say lino or lilo",
+   "speaker": "b-f2",
+   "wav_sha256": "4894dbca623ff03735a3de909fd972beccb02b923932d623b7a7f05166e27391",
+   "labels_sha256": "74671f924e1aabc1b2bc723fdd102013d2df461bb19d04e67f5fd48f904bd9d3",
+   "seconds": 2.1813125,
+   "points": [
+    0.225645,
+    0.824545,
+    1.563476
+   ],
+   "rows": 8,
+   "exclusion": ""
+  },
+  "b-coo5-f3": {
+   "prompt": "Did he say lino or lilo",
+   "speaker": "b-f3",
+   "wav_sha256": "b2bd860ee27e846dfed5de4dd41a7088313be62219cfec35718d765927413d23",
+   "labels_sha256": "2774d11d6f25ee8052d5fd8ed9119330200683cc8a8bf9e0e6feb0e2023345ed",
+   "seconds": 1.8855625,
+   "points": [
+    0.306126,
+    0.743198,
+    1.317714
+   ],
+   "rows": 8,
+   "exclusion": ""
+  },
+  "b-coo5-m1": {
+   "prompt": "Did he say lino or lilo",
+   "speaker": "b-m1",
+   "wav_sha256": "795e4c3c68896777df7e300968297ac4c610021cc0b846b10bab941497692dc4",
+   "labels_sha256": "6f6b358a473ecc6f1b386b342b5cb2dbc9d44850ac61fed4bb98eab38638cf01",
+   "seconds": 1.9451875,
+   "points": [
+    0.211904,
+    0.607011,
+    1.225692
+   ],
+   "rows": 8,
+   "exclusion": ""
+  },
+  "b-coo5-m2": {
+   "prompt": "Did he say lino or lilo",
+   "speaker": "b-m2",
+   "wav_sha256": "72a66b309b73e5c833aae123a68b949019d112f481cd2e4853911d64fea3b7a0",
+   "labels_sha256": "210d523f3d3e591713210133d85bd7a6b565d38990b9846c69c661744a12aa40",
+   "seconds": 2.26625,
+   "points": [
+    0.127514,
+    0.255779,
+    0.627072,
+    1.502424
+   ],
+   "rows": 8,
+   "exclusion": ""
+  },
+  "b-coo5-m3": {
+   "prompt": "Did he say lino or lilo",
+   "speaker": "b-m3",
+   "wav_sha256": "13e7e46eae5054e247b2293d2eac04b3bbe945706c8676b2a68ea33ce62a928c",
+   "labels_sha256": "fe394580dfcf71d8a39f84766c0e6c101c61613348a4b33056f84f91493c01bc",
+   "seconds": 1.7549375,
+   "points": [
+    0.165753,
+    0.322586,
+    0.722423,
+    1.258412
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "b-dec1-f1": {
+   "prompt": "We live in Ealing",
+   "speaker": "b-f1",
+   "wav_sha256": "f7f4ca4e91dcfeb64007140aa37ae9574e1733656ab224c52259fcebe84e71b6",
+   "labels_sha256": "dda6a6008ade9803898e2ab9bcd8d47c9a805abb6d5bb0d7810b1f723dbad3e5",
+   "seconds": 1.6146875,
+   "points": [
+    0.345716,
+    0.855498
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "b-dec1-f2": {
+   "prompt": "We live in Ealing",
+   "speaker": "b-f2",
+   "wav_sha256": "26a86e08971628d8fe96bc8a26aff39d8b0c14f1277755d84ccaf5f5fccae663",
+   "labels_sha256": "ae0011ec93ae0569a610c6ad29bda56b9075c28e269902ad75eb95a6fc065b6f",
+   "seconds": 1.5108125,
+   "points": [],
+   "rows": 0,
+   "exclusion": "hesitation or ambiguous annotation"
+  },
+  "b-dec1-f3": {
+   "prompt": "We live in Ealing",
+   "speaker": "b-f3",
+   "wav_sha256": "0977dc6412124085d27b6316ad7568d572b8314e83770cd95d1e9e585b24da09",
+   "labels_sha256": "ab17cdf45f3390638c3fe7222cb70b1fc84c4956fde64430b1c3a0bec24f052f",
+   "seconds": 1.4821875,
+   "points": [
+    0.346639,
+    0.782514
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "b-dec1-m1": {
+   "prompt": "We live in Ealing",
+   "speaker": "b-m1",
+   "wav_sha256": "4341de293453554881a8dcc8cbabbc6540ea9f49605a5d77aa2c7b7ecc9af976",
+   "labels_sha256": "1e88ea516d86b81b17c3c6ca6f414083c59966efe7f968d0d3d2f245d5f7fe0e",
+   "seconds": 1.255875,
+   "points": [
+    0.251197,
+    0.610672
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "b-dec1-m2": {
+   "prompt": "We live in Ealing",
+   "speaker": "b-m2",
+   "wav_sha256": "959a7c36ba5e5108f6913981e9ba527a427fb5636ee6818f2954f0f181c1792b",
+   "labels_sha256": "bf9f0a90a15e5df918932274f439bdb25a9e0f83d59705ba4d43f247ed9fd195",
+   "seconds": 1.237,
+   "points": [
+    0.300416,
+    0.600715
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "b-dec1-m3": {
+   "prompt": "We live in Ealing",
+   "speaker": "b-m3",
+   "wav_sha256": "356bbcced24192b3a455180727262a2b893e2345093eba3cde6af9f8f7f6a8c3",
+   "labels_sha256": "06e831df7cc25f22456a4c157c9d1aa21390b226f7881dca4117733abbf9d24d",
+   "seconds": 1.2564375,
+   "points": [
+    0.473171,
+    0.671209
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "b-dec2-f1": {
+   "prompt": "You remembered the lilies",
+   "speaker": "b-f1",
+   "wav_sha256": "4984467da1b4797baec59f66e7dc7c0f6df556218b019f8be8987e5fb4d8ed88",
+   "labels_sha256": "c5d8463c55b4e6d812a6461f7f63e2c7a2cec511eb2eb1c84e661b362e69513c",
+   "seconds": 1.879125,
+   "points": [
+    0.455453,
+    1.034371
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "b-dec2-f2": {
+   "prompt": "You remembered the lilies",
+   "speaker": "b-f2",
+   "wav_sha256": "a5307e69593e78e65f8490849d29d6d96189e2fe692027967979b2cebf90a4a7",
+   "labels_sha256": "eef8af624e10f43652c35d1cf60b2f35ead69b30dbd43da3cb3994e8acc6b850",
+   "seconds": 1.680875,
+   "points": [
+    0.412116,
+    0.9792
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "b-dec2-f3": {
+   "prompt": "You remembered the lilies",
+   "speaker": "b-f3",
+   "wav_sha256": "f96a49b69513fb73dcae67b5224cade4a6624e5ce344746520f0f88178d02be8",
+   "labels_sha256": "9b44f72544a079fe3dc42a789189086a64fc1faf9f8a815e1de4d4dfe5712ba2",
+   "seconds": 1.7354375,
+   "points": [
+    0.657852,
+    1.179091
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "b-dec2-m1": {
+   "prompt": "You remembered the lilies",
+   "speaker": "b-m1",
+   "wav_sha256": "65dcd4cc2d1324d095e19efd3462cce9bdc8fec23002a31d51aeea596189e9b6",
+   "labels_sha256": "f08d5627eaf1c7388e2e56a19421dace1e2c25789ddb2756207f7b6a3851a87c",
+   "seconds": 1.7658125,
+   "points": [
+    0.467207,
+    0.876013
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "b-dec2-m2": {
+   "prompt": "You remembered the lilies",
+   "speaker": "b-m2",
+   "wav_sha256": "b950b9cd4520b80181b38af5fa6766e4989ff547a3cc12b25cd5e921bde8fced",
+   "labels_sha256": "c73ed228e5fc2ece2ae748ddc4ab11890566e37f58a1800090030942ff29d38a",
+   "seconds": 1.255875,
+   "points": [
+    0.389078,
+    0.789178
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "b-dec2-m3": {
+   "prompt": "You remembered the lilies",
+   "speaker": "b-m3",
+   "wav_sha256": "3e2358344774e8e9a139cf33da260cc1322982d38ea75b02b4e9043da2867dae",
+   "labels_sha256": "49726392dfa4c7f965cc479abc03f8adc27398160f76541b554d40cd24d5f4e0",
+   "seconds": 1.422625,
+   "points": [
+    0.487386,
+    1.027042
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "b-dec3-f1": {
+   "prompt": "We arrived in a limo",
+   "speaker": "b-f1",
+   "wav_sha256": "71cabcc1da614b7ddaa346fdf66af143b0ca9a68b3f4ca60cd444d36944be137",
+   "labels_sha256": "b6ddf57f11247bb54b9bd7fb37bfd85c9032c143b93f625beaaf2af62cab27d6",
+   "seconds": 1.6053125,
+   "points": [
+    0.565359,
+    0.996399
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "b-dec3-f2": {
+   "prompt": "We arrived in a limo",
+   "speaker": "b-f2",
+   "wav_sha256": "ebf83819d64895f415e57f69e86b114f0b6d71905fa34c2cc800e16f64639a53",
+   "labels_sha256": "8bd63c5f089d67afcaa111c0c0e21c415b3a877f4365df3009f0a9020de9b33b",
+   "seconds": 1.5296875,
+   "points": [
+    0.22471,
+    0.497924,
+    1.042858
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "b-dec3-f3": {
+   "prompt": "We arrived in a limo",
+   "speaker": "b-f3",
+   "wav_sha256": "736195b9277e493fa42a097b61f9658458591d478b0e127ed281767498f93f28",
+   "labels_sha256": "4b5624c9f18bf9d911cf99d064e538f9fef107e5f055466c2ef3bb25fef0b6f4",
+   "seconds": 1.547875,
+   "points": [
+    0.271553,
+    0.507583,
+    1.056807
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "b-dec3-m1": {
+   "prompt": "We arrived in a limo",
+   "speaker": "b-m1",
+   "wav_sha256": "fb68d4accb4dd06a86f20a411bcd3832ed0f55dac055f63c269fb0631137be62",
+   "labels_sha256": "e488b57c756395bb92285609eb93c059d9b8f76b37c863fe4efaa1c21f1f5981",
+   "seconds": 1.5675,
+   "points": [
+    0.306352,
+    0.525585,
+    0.869872
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "b-dec3-m2": {
+   "prompt": "We arrived in a limo",
+   "speaker": "b-m2",
+   "wav_sha256": "b8975c5f5db9ec7eae6dcc64419b4b902bc8baa835326c2c0a32bf3408af2524",
+   "labels_sha256": "65c5d5e4b3b3719d29066b84e384cc5d164e8f1b9e8213dfee3d6dc1493732b8",
+   "seconds": 1.378625,
+   "points": [
+    0.414806,
+    0.920513
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "b-dec3-m3": {
+   "prompt": "We arrived in a limo",
+   "speaker": "b-m3",
+   "wav_sha256": "ce4588a2fb4092098b267ae990316da3d8309e48dc8fe7028d9e48ed7bd83fc9",
+   "labels_sha256": "5f45d3817813f8c5fe61b28b91691c8c2636936aa98ad6bbd84f68bb3e6ce285",
+   "seconds": 1.3915,
+   "points": [
+    0.452083,
+    0.964465
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "b-dec4-f1": {
+   "prompt": "They are on the railings",
+   "speaker": "b-f1",
+   "wav_sha256": "a2b03ce84e35405e7a2931ba51496a819fbcd645493fe3a309397553021fc317",
+   "labels_sha256": "bcec5c2232a17b441893876c2c7c353bbdbed1eea13fb0e1196949e829bcece9",
+   "seconds": 1.4636875,
+   "points": [
+    0.384895,
+    0.711591
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "b-dec4-f2": {
+   "prompt": "They are on the railings",
+   "speaker": "b-f2",
+   "wav_sha256": "755f57c2dbb02a964c343b8ad2a47ecfda0910aca61d02ede166cc22e3c833c3",
+   "labels_sha256": "a9f18f28036f1f3cb8162a88bb62d4a55676ef9023debf4898e44d7bc7e81a04",
+   "seconds": 1.643,
+   "points": [
+    0.174752,
+    0.473198,
+    0.807135
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "b-dec4-f3": {
+   "prompt": "They are on the railings",
+   "speaker": "b-f3",
+   "wav_sha256": "082c47e3f216d4a27e0811cbb898e43f62e67f479dcc06a61e48a15df6ebed7f",
+   "labels_sha256": "29ad32edef21cc4693b4687d636b0378ce46caa83d43d85466ae5d76cce6a88e",
+   "seconds": 1.36025,
+   "points": [
+    0.290274,
+    0.754042
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "b-dec4-m1": {
+   "prompt": "They are on the railings",
+   "speaker": "b-m1",
+   "wav_sha256": "457ebd6456b32e4c451a17d599649a7ab233774332cea9f296f156110418763b",
+   "labels_sha256": "855d30f665e97de348fc986ab8b3db114e13283aa07a2b4958a37cef00ec473b",
+   "seconds": 1.35975,
+   "points": [
+    0.459291,
+    0.692389
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "b-dec4-m2": {
+   "prompt": "They are on the railings",
+   "speaker": "b-m2",
+   "wav_sha256": "846b2fa67403d6834483360567469af22223dae5dd0687c107d4c54862a1bcdf",
+   "labels_sha256": "21a543d2e0608fcb59be352a5d3cba5bf2f32767e7c328ce5d14f4c6d8799f90",
+   "seconds": 1.3314375,
+   "points": [
+    0.258239,
+    0.491739,
+    0.726551
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "b-dec4-m3": {
+   "prompt": "They are on the railings",
+   "speaker": "b-m3",
+   "wav_sha256": "ece5193fed8e8f4dde39db8d53027642b936125e3e9d9ad855ef9670593fbe71",
+   "labels_sha256": "74bb96037630427d3bc785a43f1c3f39c668c91b7b10d31abd9374bfded29782",
+   "seconds": 1.54725,
+   "points": [
+    0.313918,
+    0.855576
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "b-dec5-f1": {
+   "prompt": "We were in yellow",
+   "speaker": "b-f1",
+   "wav_sha256": "6e0702b807d025d212a15a374d071329363a5a9d09cff0220a6baea934f89e3d",
+   "labels_sha256": "aa55692869d9151d05d33899a834c90b70cd7a7c04bb6ae0d87d2c817281181c",
+   "seconds": 1.473125,
+   "points": [
+    0.26924,
+    0.700662
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "b-dec5-f2": {
+   "prompt": "We were in yellow",
+   "speaker": "b-f2",
+   "wav_sha256": "4471df60aedc71e170067ed0e78cea96c121c4c3ebc766e65d1aa1c6504c3a0f",
+   "labels_sha256": "791bfb11229e98bbb44c774e1fe0b32750958a82a31e1c0b33926278e361e758",
+   "seconds": 1.2086875,
+   "points": [
+    0.166704,
+    0.639155
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "b-dec5-f3": {
+   "prompt": "We were in yellow",
+   "speaker": "b-f3",
+   "wav_sha256": "5e600c0155d53e0176d4a8f48be5434ef2a1b0545ba3c9ceeff9e8e5a031f4c4",
+   "labels_sha256": "0011d63f69bca1bd68acba30e36bfa9245c80b50ef359068cc638876807752a1",
+   "seconds": 1.3414375,
+   "points": [
+    0.308279,
+    0.740134
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "b-dec5-m1": {
+   "prompt": "We were in yellow",
+   "speaker": "b-m1",
+   "wav_sha256": "7f3b6c52cb00377078948d5127e74d3355f9637843fce8d05e268b1290c36569",
+   "labels_sha256": "bd8cf0033aed67c7a13372662393f089c0c9a75656b6d49208b97814578599f1",
+   "seconds": 1.5203125,
+   "points": [
+    0.227776,
+    0.606665
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "b-dec5-m2": {
+   "prompt": "We were in yellow",
+   "speaker": "b-m2",
+   "wav_sha256": "9ba2faac239adfe51f9d3274f8763a8b348773b019259d70efbdc981c650e887",
+   "labels_sha256": "b6623baf70773962bd6a2e2e2a207086725317ede5e047f55facca8dcfed798c",
+   "seconds": 1.067,
+   "points": [
+    0.235328,
+    0.624872
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "b-dec5-m3": {
+   "prompt": "We were in yellow",
+   "speaker": "b-m3",
+   "wav_sha256": "4062802c75535b8fd486314068c3fe1ff4a069c1fe15967069a8e32edfe7fa29",
+   "labels_sha256": "1441829c9e46031bfe8bc768d7d2eb846b86c7cd188d4a1fb7741686981b2cab",
+   "seconds": 1.152625,
+   "points": [
+    0.17882,
+    0.709642
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "b-dec6-f1": {
+   "prompt": "He is on the lilo",
+   "speaker": "b-f1",
+   "wav_sha256": "6a288ded9ee0abb969985e15c43485ae5a758332cdd631740dd6eaffcf1573da",
+   "labels_sha256": "9743fe6bb8bf51f20256ddf4c14f3fa5134e862ed015cd711d9f5a48231bfba5",
+   "seconds": 1.1161875,
+   "points": [
+    0.317131,
+    0.61152
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "b-dec6-f2": {
+   "prompt": "He is on the lilo",
+   "speaker": "b-f2",
+   "wav_sha256": "989fff9d87a99da269b6e81fff15ed1205758ee8007e1f49fb485a301ed6ad95",
+   "labels_sha256": "e70f635d0978d53fb8831383b4e874e4e5ac47e024a8f03765d24aafedc54418",
+   "seconds": 1.6335625,
+   "points": [
+    0.26347,
+    0.513572,
+    0.933615
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "b-dec6-f3": {
+   "prompt": "He is on the lilo",
+   "speaker": "b-f3",
+   "wav_sha256": "3c63104c71ab2b4ed1fc63081943d38d020c58ac33873e975d7d06280cadef38",
+   "labels_sha256": "2d8e6d55a269d615ae8c5ded229b01d6486c5b1a8a7f909bea386496387ea4ec",
+   "seconds": 1.172625,
+   "points": [
+    0.261907,
+    0.747379
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "b-dec6-m1": {
+   "prompt": "He is on the lilo",
+   "speaker": "b-m1",
+   "wav_sha256": "19fbfb1c639a51a15bc22e4010b36e1a790807c7471a9dd9f257c5965acb501f",
+   "labels_sha256": "dba801fe63867e64530bb17d9e9f633d5509fbff2ff8f98b5bda25571424e0ee",
+   "seconds": 1.7469375,
+   "points": [
+    0.252225,
+    0.661174
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "b-dec6-m2": {
+   "prompt": "He is on the lilo",
+   "speaker": "b-m2",
+   "wav_sha256": "7a3aa1f67688778cd098406bbd355f62e1757c7b151aea028f61e5260b84a72b",
+   "labels_sha256": "f0933cbfa11ecd3bcc8cc0e6853681abd8229ca95da994aa0348d20e569a44a0",
+   "seconds": 1.0009375,
+   "points": [
+    0.206086,
+    0.70273
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "b-dec6-m3": {
+   "prompt": "He is on the lilo",
+   "speaker": "b-m3",
+   "wav_sha256": "b506ded6d2d6a8a74d716ea01132497d9f3aa4f7fe2bc797b2c94c8af0235d94",
+   "labels_sha256": "4d717042272862d08bbdf3cbd011c3a586d5e1a7c3b1945da4cfddf87596b803",
+   "seconds": 1.2773125,
+   "points": [
+    0.208923,
+    0.558798,
+    0.815805
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "b-dec7-f1": {
+   "prompt": "You are feeling mellow",
+   "speaker": "b-f1",
+   "wav_sha256": "c634c84fdc68722f35771238bba6bb5833f83256e4def61fee9c85d8663c0936",
+   "labels_sha256": "1ae4b6db6564deb4b432fb96ba60183afb4ce2a38417852532f9429996d238bb",
+   "seconds": 1.718625,
+   "points": [
+    0.454888,
+    0.665307,
+    0.99861
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "b-dec7-f2": {
+   "prompt": "You are feeling mellow",
+   "speaker": "b-f2",
+   "wav_sha256": "719d61a79a4da500d07ddf1ef2fe08a94700070189afbc20f76ba50b2d11cc84",
+   "labels_sha256": "f73c03c02185d00f0828699158fd2b858a81e1e0b323040072f7a57fb08b9783",
+   "seconds": 1.6053125,
+   "points": [
+    0.269489,
+    0.452497,
+    0.903751
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "b-dec7-f3": {
+   "prompt": "You are feeling mellow",
+   "speaker": "b-f3",
+   "wav_sha256": "ea2f16cd859add9d316be5bd36fe07db181b66838982f16f6e1a215ed76ced3c",
+   "labels_sha256": "87726554e70fd09459f074830c9de68471e5ed140bd08c2895aeab59cc3f6fc4",
+   "seconds": 1.5290625,
+   "points": [
+    0.294879,
+    0.936857
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "b-dec7-m1": {
+   "prompt": "You are feeling mellow",
+   "speaker": "b-m1",
+   "wav_sha256": "c166b9df7de7ad4b417376952a3a0a10e0b4bc0b14acef920a3f1bed6b43fa5a",
+   "labels_sha256": "2d5329d6942a58ffd7ac15f5e3dbb88648a4651843062f3750e67b908a9c0eb2",
+   "seconds": 1.425875,
+   "points": [
+    0.192836,
+    0.381922,
+    0.773441
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "b-dec7-m2": {
+   "prompt": "You are feeling mellow",
+   "speaker": "b-m2",
+   "wav_sha256": "bdb8f4cce53e0ec73d62f2bdbc975e9d794a4e52f22a99e7e29db92ae24bff03",
+   "labels_sha256": "295d5f760e7b8d694e6f5ccf3639efbef3ff24e9c144caef9dea7888b6c68d7b",
+   "seconds": 1.152,
+   "points": [
+    0.301259,
+    0.769724
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "b-dec7-m3": {
+   "prompt": "You are feeling mellow",
+   "speaker": "b-m3",
+   "wav_sha256": "1b7d31c94907bcb046cefed3748fedf12c080a82af177000c55579ae5dc7e4e1",
+   "labels_sha256": "8527c9bf093f335e6685ab0b73a475f7b49e11609885e2abb2fcd0199e6944f7",
+   "seconds": 1.23575,
+   "points": [
+    0.174563,
+    0.397138,
+    0.870758
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "b-dec8-f1": {
+   "prompt": "We were lying",
+   "speaker": "b-f1",
+   "wav_sha256": "927aaaa7d8efb8835d85d1cd070274f3c892519a4a64015ce5194edf30fc585f",
+   "labels_sha256": "50e37e310eb1a5a6ae060011e49ccd0c1746c04d9771453f4193496b5eb9be75",
+   "seconds": 1.3125625,
+   "points": [
+    0.350759,
+    0.702105
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "b-dec8-f2": {
+   "prompt": "We were lying",
+   "speaker": "b-f2",
+   "wav_sha256": "fce7188e1d558270c48baeb28613b48d678eed5c9864ea1469d01c6f08604a5a",
+   "labels_sha256": "c099a2ed1ffbd8745f5478968d7361bebd6780e47dd20ba74d349ef29f15b2db",
+   "seconds": 1.5580625,
+   "points": [
+    0.203474,
+    0.48166
+   ],
+   "rows": 4,
+   "exclusion": ""
+  },
+  "b-dec8-f3": {
+   "prompt": "We were lying",
+   "speaker": "b-f3",
+   "wav_sha256": "70fe30b6ad5eea9842b68c96635f9e0a8e97688b87963158591dbc26fc3d2595",
+   "labels_sha256": "ff325ba63803c782520178eb1e3b5511cedc705fc5282e692fb7f7b84e55d02b",
+   "seconds": 1.153875,
+   "points": [
+    0.302266,
+    0.568238
+   ],
+   "rows": 4,
+   "exclusion": ""
+  },
+  "b-dec8-m1": {
+   "prompt": "We were lying",
+   "speaker": "b-m1",
+   "wav_sha256": "bb625fa5e7b22bd91472af7fc16181c7aebcadd781254d4b96c94dc25f335ed3",
+   "labels_sha256": "5d87335f5971edb2534cf68e5b830e52f78d4951b93d287872a7187721380022",
+   "seconds": 1.180375,
+   "points": [
+    0.315817,
+    0.562389
+   ],
+   "rows": 4,
+   "exclusion": ""
+  },
+  "b-dec8-m2": {
+   "prompt": "We were lying",
+   "speaker": "b-m2",
+   "wav_sha256": "d2227da157c769a7dcaa5a52cd1f44368e50153cafe2d29ec3d9aecfb612a44c",
+   "labels_sha256": "4cf54f46ed3e485235335cf7d6634f595151528250e0378a2791defd83b240e2",
+   "seconds": 1.2086875,
+   "points": [
+    0.150737,
+    0.439812
+   ],
+   "rows": 4,
+   "exclusion": ""
+  },
+  "b-dec8-m3": {
+   "prompt": "We were lying",
+   "speaker": "b-m3",
+   "wav_sha256": "b3ff06f1a38d6b6eb35a07ca4b2c5371691e46ae457cf821cad1d7dabd282f1b",
+   "labels_sha256": "20abf7eba2bbc65c9d494d90c903b479a396db9eaf7eb9266e960b59bde7833d",
+   "seconds": 1.163,
+   "points": [
+    0.256401,
+    0.560563
+   ],
+   "rows": 4,
+   "exclusion": ""
+  },
+  "b-dqu1-f1": {
+   "prompt": "He is on the lilo",
+   "speaker": "b-f1",
+   "wav_sha256": "dd2726fb8c61709df0bdf28300fdb94bf9f7586893df735c5868ab3b47e1359b",
+   "labels_sha256": "c14dbbe852c93266d74646d9363b279de04dc5398bba2c9fc3f08f3375f623b2",
+   "seconds": 1.5769375,
+   "points": [
+    0.475936,
+    0.7074
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "b-dqu1-f2": {
+   "prompt": "He is on the lilo",
+   "speaker": "b-f2",
+   "wav_sha256": "7c7d98f643c26ed6b7737a23ba8e3dc0b66b61b2841be76e9518b15846bd578c",
+   "labels_sha256": "6dfdc6e5cf07c4d9c9cae93f492dcefa99209004b48b829170ffe40ab2ad625e",
+   "seconds": 1.586375,
+   "points": [
+    0.317476,
+    0.562865,
+    0.842422,
+    1.208953
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "b-dqu1-f3": {
+   "prompt": "He is on the lilo",
+   "speaker": "b-f3",
+   "wav_sha256": "ecf011af2f1cd4a595a6ddbce595abf2479870df11febc4d8ebd853882058a10",
+   "labels_sha256": "ec1da6ab6cc90528d018f06f296a9c01d851ee6076eb8e2886807d2e2483909b",
+   "seconds": 1.32275,
+   "points": [
+    0.341114,
+    0.876244
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "b-dqu1-m1": {
+   "prompt": "He is on the lilo",
+   "speaker": "b-m1",
+   "wav_sha256": "1abd5e499a5eab598a7a39658d3b2b01529360b820c71e48df758b66ff6ce68b",
+   "labels_sha256": "1cbf35cc5e80897d60377ab92cf07f47dfaea9db3c4aa72ef55d499c1778227b",
+   "seconds": 1.4541875,
+   "points": [
+    0.347648,
+    0.707308
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "b-dqu1-m2": {
+   "prompt": "He is on the lilo",
+   "speaker": "b-m2",
+   "wav_sha256": "ad07499646a305562222a761f759037d4d73b8092e8178087fa11e739a2525f1",
+   "labels_sha256": "d7fb753647f8f190b2a4719191b45ee7d4084d82d93362870ba83137350be8a6",
+   "seconds": 1.388125,
+   "points": [
+    0.278926,
+    0.751628
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "b-dqu1-m3": {
+   "prompt": "He is on the lilo",
+   "speaker": "b-m3",
+   "wav_sha256": "c4a9bbad36d477a8088d2b78694996f1fe2bf41406fb992036afa4f140b5ac9a",
+   "labels_sha256": "77db6012fd25bfdaf51490aebde38c5c378bd7e5370a418e801f500a90e2e7b9",
+   "seconds": 1.2980625,
+   "points": [
+    0.250409,
+    0.714484
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "b-dqu2-f1": {
+   "prompt": "You remembered the lilies",
+   "speaker": "b-f1",
+   "wav_sha256": "1fd86704ae465ce4c6853076581125d92bd86a7550ac2a6088885a6b2f976b46",
+   "labels_sha256": "b32ce0716177b663750a3df2c89690db0e81535524cf3f573f676e5ac4d28ed6",
+   "seconds": 1.831875,
+   "points": [
+    0.501544,
+    0.95966
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "b-dqu2-f2": {
+   "prompt": "You remembered the lilies",
+   "speaker": "b-f2",
+   "wav_sha256": "0f1e7a99e5d15c2fff60855425de6edefff70c72e2c8dacef12ece9b4c1fbee6",
+   "labels_sha256": "94adf5a48be56545eeb28210ad72681a4baa34787b2a421813ad3672ec9a7042",
+   "seconds": 1.595875,
+   "points": [
+    0.405475,
+    0.927562
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "b-dqu2-f3": {
+   "prompt": "You remembered the lilies",
+   "speaker": "b-f3",
+   "wav_sha256": "4132c542ebe3a8211cf9e7bd45801aaa758cbbb01b7b6b1e47d5d331a8314d97",
+   "labels_sha256": "a1e9a803a0b5303bb15480298e82c44b5bba5b530f225aeb4c48c5e278f30b4e",
+   "seconds": 1.6416875,
+   "points": [
+    0.227988,
+    0.490943,
+    1.034599
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "b-dqu2-m1": {
+   "prompt": "You remembered the lilies",
+   "speaker": "b-m1",
+   "wav_sha256": "cc56d44fdcff01e3f2421ce50c53215e39586791e98cc74d8742c54c1a29faf6",
+   "labels_sha256": "6a39016f1ad554c3ea8baa6a0bfce910701db938ed8b316ebd69c10e8d183c0b",
+   "seconds": 1.4541875,
+   "points": [
+    0.339049,
+    0.717337
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "b-dqu2-m2": {
+   "prompt": "You remembered the lilies",
+   "speaker": "b-m2",
+   "wav_sha256": "964f2d81d641525748c3ee292fe837ca2092aba08ded3ccf762b623a99c51772",
+   "labels_sha256": "74b55acae7cb83d05cafa67b5b679e03d56a59e931696a9b472bc5897207c2cf",
+   "seconds": 1.19925,
+   "points": [
+    0.32478,
+    0.685237
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "b-dqu2-m3": {
+   "prompt": "You remembered the lilies",
+   "speaker": "b-m3",
+   "wav_sha256": "d45ffa561e1e69edb12baf1d2828d9efb23963dc6fa75fbcec262acf844e588e",
+   "labels_sha256": "834fd48867a4ef8f507bb8bf2efbb2de4d4e7acb4f8ab51e2d2275e6606badd4",
+   "seconds": 1.3188125,
+   "points": [
+    0.423531,
+    0.844603
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "b-dqu3-f1": {
+   "prompt": "You live in Ealing",
+   "speaker": "b-f1",
+   "wav_sha256": "7bc6af529e7861c3ec095c696fae95e2d549f6baa18a6bdec4228485ace57a00",
+   "labels_sha256": "8d6c1796a09bafe7d3f84245697489d1688ada92bfc2c7b635b691dd4d13e303",
+   "seconds": 1.425875,
+   "points": [
+    0.324093,
+    0.718253
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "b-dqu3-f2": {
+   "prompt": "You live in Ealing",
+   "speaker": "b-f2",
+   "wav_sha256": "ed945513dc06ad5c0636d0ee7e4e4546e107af149e695f583f15d2e37518118c",
+   "labels_sha256": "5abf26b57434ba1471cc3a4028fcaa2ead417d2ef0e199d907ece0a5cf2c1dd9",
+   "seconds": 1.5391875,
+   "points": [
+    0.178099,
+    0.350945,
+    0.81838
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "b-dqu3-f3": {
+   "prompt": "You live in Ealing",
+   "speaker": "b-f3",
+   "wav_sha256": "c8ee312dd9fb5a0d0918f063ea4fadf8e4d5787a040bc3b595bde98e923f7f91",
+   "labels_sha256": "b2fa4d2c9c02f88283bbd3c3ff01a2629892cbfc65f512b8775c00f8598c8432",
+   "seconds": 1.20075,
+   "points": [
+    0.273387,
+    0.679015
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "b-dqu3-m1": {
+   "prompt": "You live in Ealing",
+   "speaker": "b-m1",
+   "wav_sha256": "d079eb85624f0fd3d59b93421ed2da8ba58da501250caa061d68195e2b04e74d",
+   "labels_sha256": "f8b86f382e47a5928ae40071041374275089b58b223fca2d1deb656a80fb5b88",
+   "seconds": 1.265375,
+   "points": [
+    0.165103,
+    0.523803
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "b-dqu3-m2": {
+   "prompt": "You live in Ealing",
+   "speaker": "b-m2",
+   "wav_sha256": "0ab720e19495a6a6b2c28f160079a4ae221615aff15b809ebc06b6d8d09066fc",
+   "labels_sha256": "9b46d0eb67825427c3ca2ba3ea49b8b9303ea60afca4d075ce4ed50ad6da3e61",
+   "seconds": 1.1709375,
+   "points": [
+    0.248776,
+    0.561674
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "b-dqu3-m3": {
+   "prompt": "You live in Ealing",
+   "speaker": "b-m3",
+   "wav_sha256": "798db7130d6b930cda452f1f9f7bdb97e24b8c11e11fb5b012d402bba22f19c8",
+   "labels_sha256": "8402c26eac5b3e8c8b931308a4973e02e76172b03228051e437cb97f1d763edc",
+   "seconds": 1.2045625,
+   "points": [
+    0.415787,
+    0.689691
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "b-whq1-f1": {
+   "prompt": "Where is the manual",
+   "speaker": "b-f1",
+   "wav_sha256": "bd59898d33aa526a85cac21f8e34ddc00e6d9759fe026f1d67d1eb8fba52d299",
+   "labels_sha256": "e5015e31dd879bb15a459019e2f59f5a822e13a50726f3f0c3eec51de73e3ded",
+   "seconds": 1.6430625,
+   "points": [
+    0.337578,
+    0.799801
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "b-whq1-f2": {
+   "prompt": "Where is the manual",
+   "speaker": "b-f2",
+   "wav_sha256": "6bcc1c2cd6abf4269406b4112e8305a5c33c3358467ccc0cc18d5b2f7aa741c3",
+   "labels_sha256": "260aa4b10c5c159445a29457ed4c4678e7415d6ee41a64059d82e9ab534bd614",
+   "seconds": 1.1615,
+   "points": [
+    0.217106,
+    0.735256
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "b-whq1-f3": {
+   "prompt": "Where is the manual",
+   "speaker": "b-f3",
+   "wav_sha256": "28024848ee9954e72f44c85f20c3ff5a686a29d647a078624018cbbbd38dfe26",
+   "labels_sha256": "5661e6199aa7651a6620a9066051f4446445cd92f251cea25659b3202be31b52",
+   "seconds": 1.388375,
+   "points": [
+    0.412479,
+    0.869145
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "b-whq1-m1": {
+   "prompt": "Where is the manual",
+   "speaker": "b-m1",
+   "wav_sha256": "fee50229f42c166b957664e9416b355898360c74c3facbb85d80184b66c2b92c",
+   "labels_sha256": "6efd11bdec652655c16b4ff74ce72e4d6c868268b6a44b715d6f12bf3d7aa5cd",
+   "seconds": 1.0765,
+   "points": [
+    0.265061,
+    0.526372
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "b-whq1-m2": {
+   "prompt": "Where is the manual",
+   "speaker": "b-m2",
+   "wav_sha256": "be982727b791c3f522690148095509f8ab41d28fd74795030609ddfe2867d015",
+   "labels_sha256": "a0f9f1f36dc0a9f263464416808d5d775e2552e47f554b315f171aa07e635a73",
+   "seconds": 1.1520625,
+   "points": [
+    0.169884,
+    0.504413
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "b-whq1-m3": {
+   "prompt": "Where is the manual",
+   "speaker": "b-m3",
+   "wav_sha256": "36c6b5115a4866b2f5a22b53d4729981dbebd5b3035f17fd721ed7cdb4717cba",
+   "labels_sha256": "8751a5b905553fad87d182b4de3ab2d726e2b39dc9e4b1e7a62c7b13d8042389",
+   "seconds": 1.0799375,
+   "points": [
+    0.160643,
+    0.538037
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "b-whq2-f1": {
+   "prompt": "When will you be in Ealing",
+   "speaker": "b-f1",
+   "wav_sha256": "bde602afad34dcb1feecb0ceea66a1ead60c26a8170b1350fa6ebc443f748564",
+   "labels_sha256": "df427061717cafcd00635ab90c0a34a65aa2ceacf8980541247ee61cbda39b66",
+   "seconds": 1.7280625,
+   "points": [
+    0.381916,
+    1.058833
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "b-whq2-f2": {
+   "prompt": "When will you be in Ealing",
+   "speaker": "b-f2",
+   "wav_sha256": "0d4f0f5eaaa637a76f575ecbda1a8055456dbec735457c51ce2d42fc46e896fd",
+   "labels_sha256": "c622502267be341fa8b9d2bbc261c003dfd2ec2fb910bf1ace42525cd8a29708",
+   "seconds": 1.8035625,
+   "points": [
+    0.343976,
+    0.583495,
+    1.054369
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "b-whq2-f3": {
+   "prompt": "When will you be in Ealing",
+   "speaker": "b-f3",
+   "wav_sha256": "27c6abb97c9c0cfa4180b972aba38f780d1301ca93edd1cd4281c0c4e9e265ad",
+   "labels_sha256": "ac4697c6b8e6d8f929dec21993ad41671454ddc80ca25471d66d3619df3a946e",
+   "seconds": 1.4634375,
+   "points": [
+    0.355301,
+    0.968423
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "b-whq2-m1": {
+   "prompt": "When will you be in Ealing",
+   "speaker": "b-m1",
+   "wav_sha256": "318236724dad9e774f074cd8ac41734c55e94bcd0ac7237b7767a4ddbd9392a6",
+   "labels_sha256": "74a24dfc568c4a487b90e744a51e89284b4e9eb72a54759a0880fe46ccc15131",
+   "seconds": 1.558125,
+   "points": [
+    0.140031,
+    0.386217
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "b-whq2-m2": {
+   "prompt": "When will you be in Ealing",
+   "speaker": "b-m2",
+   "wav_sha256": "1ab8e5b31d69b12655ee6181e0c89d54f3f9db83499f7a419488bd7c1ad21bf6",
+   "labels_sha256": "67c179e653cad3f8b1547a2cbd0295213d3ca86f97757148322c22433a1bc38d",
+   "seconds": 1.44475,
+   "points": [
+    0.27438,
+    0.835321
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "b-whq2-m3": {
+   "prompt": "When will you be in Ealing",
+   "speaker": "b-m3",
+   "wav_sha256": "80281e2701f52cdb2fc7e72b61cd241c020aea86de223d77b517fc5b7b1dcc53",
+   "labels_sha256": "1b01bc746a5217cb68419b097741bafee8ff6ee9569857794b78272edc8054ac",
+   "seconds": 1.4641875,
+   "points": [
+    0.297956,
+    0.950621
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "b-whq3-f1": {
+   "prompt": "Why are we in a limo",
+   "speaker": "b-f1",
+   "wav_sha256": "f6b9381d4da23d3c2c1612c1f62080d6cb38e5fcd308641c36da3496bb5af354",
+   "labels_sha256": "2c1e33fe4f2bd05750d1b9c9b4f123271eb74b84d2e7d766bea08f432c2fb154",
+   "seconds": 1.407,
+   "points": [
+    0.246533,
+    0.872657
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "b-whq3-f2": {
+   "prompt": "Why are we in a limo",
+   "speaker": "b-f2",
+   "wav_sha256": "65a85b0b4985f98d232a5aacff325d198d09d8655d1bb158d615343eba58c1e0",
+   "labels_sha256": "52c35ca7d86e766308f3c8f9e16ae0216ead18483ec40f460cc021832e502f7b",
+   "seconds": 1.3125625,
+   "points": [
+    0.332615,
+    0.807854,
+    1.075889
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "b-whq3-f3": {
+   "prompt": "Why are we in a limo",
+   "speaker": "b-f3",
+   "wav_sha256": "838be6cf7bbb6d6e6405de31c6da9244f989998caa982b2edd793b172addcf84",
+   "labels_sha256": "6e6c2b5d63719a63d208175c2de6bbcd74adb7cb4e3dd3ec470d701ff560f789",
+   "seconds": 1.39775,
+   "points": [
+    0.268258,
+    0.864073
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "b-whq3-m1": {
+   "prompt": "Why are we in a limo",
+   "speaker": "b-m1",
+   "wav_sha256": "bfcc89d224235ad79c7e2d9dec39fe62a15fa1d7a807cc12cccc53ca30437b81",
+   "labels_sha256": "5b18aeac2016af78e09581370ea97c95a56a5fed55b2b50fa987334a522b2bbf",
+   "seconds": 1.3503125,
+   "points": [
+    0.250627,
+    0.709469
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "b-whq3-m2": {
+   "prompt": "Why are we in a limo",
+   "speaker": "b-m2",
+   "wav_sha256": "6bae9c09787e241d80a17ef7aa45313ad94071939cd81a7febece023b4c55eed",
+   "labels_sha256": "0c7d7fbf682ada07175b540747c8fffa762beb79386002abacb7d7e2ca1edf02",
+   "seconds": 1.1048125,
+   "points": [
+    0.210641,
+    0.751575
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "b-whq3-m3": {
+   "prompt": "Why are we in a limo",
+   "speaker": "b-m3",
+   "wav_sha256": "7a7a0eb4e1d509f1486e66330a00b4d83db0974818329cbbd95142c414ce37c2",
+   "labels_sha256": "713645e0617dc504bbb8bbf9197edcf4f02ac3d5a35e310e45f8bc0e7536bac4",
+   "seconds": 1.4226875,
+   "points": [
+    0.286529,
+    0.860092
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "b-yno1-f1": {
+   "prompt": "May I lean on the railings",
+   "speaker": "b-f1",
+   "wav_sha256": "e87307bd7d8600f8a6b0a70d40cd7d6643446dc65be3e06b3f0bb7d4128faa9d",
+   "labels_sha256": "5c1590ce915a784abcad2bf742574a5356b5ecb7144265a3f88d6cbeb2bf07c8",
+   "seconds": 1.7941875,
+   "points": [
+    0.291204,
+    0.552205,
+    1.053044
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "b-yno1-f2": {
+   "prompt": "May I lean on the railings",
+   "speaker": "b-f2",
+   "wav_sha256": "70a95f2264c7682eca18b360f0946c136ad320aa4e080eb4d797d81c5b32768f",
+   "labels_sha256": "29da5d82a318309b004bf923cd72473eae55b5f27e9de99547856dd377be7482",
+   "seconds": 1.9358125,
+   "points": [
+    0.304552,
+    0.635816,
+    0.849042,
+    1.212671
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "b-yno1-f3": {
+   "prompt": "May I lean on the railings",
+   "speaker": "b-f3",
+   "wav_sha256": "2dd7b6f9d2a839a7348e60f3d64198e4198064748047074c4ab6e900b58e6741",
+   "labels_sha256": "6708f6fb9fe2e0b65d0e778868a74335a2f62f24adf94b4eb2a3ef782ca48254",
+   "seconds": 1.425875,
+   "points": [
+    0.268381,
+    0.492621,
+    0.88121
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "b-yno1-m1": {
+   "prompt": "May I lean on the railings",
+   "speaker": "b-m1",
+   "wav_sha256": "88775fc6ffd097293dfdee2f6d261ec5dda7b252cbf92a283cf43ed0da077025",
+   "labels_sha256": "771a2187f5cf67c4bcba7a7683bcf709748bef99dfb037a442c94e8963222a4d",
+   "seconds": 1.4636875,
+   "points": [
+    0.223082,
+    0.813259
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "b-yno1-m2": {
+   "prompt": "May I lean on the railings",
+   "speaker": "b-m2",
+   "wav_sha256": "c4123c7b95416ab7f3c9d4b7df02309219784be16ef3b6c13f346219b4674e28",
+   "labels_sha256": "81858bc1f325e0553a010b76c2f15e04886f69943b5179a33641715db7776838",
+   "seconds": 1.4825625,
+   "points": [
+    0.255414,
+    0.404658,
+    0.716313
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "b-yno1-m3": {
+   "prompt": "May I lean on the railings",
+   "speaker": "b-m3",
+   "wav_sha256": "8f864b3cbcc8c326a276ece786af7b86247bd09a83559874c00f9b3c77e818e2",
+   "labels_sha256": "4e27382a27f5d2f6e3d92fe09a3e90a7aae8248e1276b3b0a7bc93655a9695ec",
+   "seconds": 1.4953125,
+   "points": [
+    0.282198,
+    0.565065,
+    0.959901
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "b-yno2-f1": {
+   "prompt": "May I leave the meal early",
+   "speaker": "b-f1",
+   "wav_sha256": "e3679bef5b5e289f768e7193714b9f255f24c8750eaad4fe49ec7b0c1ac9fbf8",
+   "labels_sha256": "d0d48bedb6932732901c20d5170f002156376ef914c878d5dcadcd3dbcdfe67e",
+   "seconds": 1.9169375,
+   "points": [
+    0.280664,
+    0.582067,
+    0.900425,
+    1.179223
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "b-yno2-f2": {
+   "prompt": "May I leave the meal early",
+   "speaker": "b-f2",
+   "wav_sha256": "a9be34f7546e7bd917c779b5edc48c4771ca47dd64a40776de12b09b0f462efb",
+   "labels_sha256": "bbaf3eb06f4e65f835c55bf9df1d4e075bbecf646389cfb64987b92f715fc7db",
+   "seconds": 1.9074375,
+   "points": [
+    0.170473,
+    0.522124,
+    1.015527,
+    1.279723
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "b-yno2-f3": {
+   "prompt": "May I leave the meal early",
+   "speaker": "b-f3",
+   "wav_sha256": "94217b98dddd511c8f7b46c66b8d300cd41b2f80c46070d5ba6cb4a618c49fff",
+   "labels_sha256": "cc1efafbf650e28f2b735a2ffd1edfafe5876a6cc43835b53abdeb4963bbfa8c",
+   "seconds": 1.7260625,
+   "points": [
+    0.355975,
+    0.657398,
+    1.104453
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "b-yno2-m1": {
+   "prompt": "May I leave the meal early",
+   "speaker": "b-m1",
+   "wav_sha256": "5dc11245f8044fa1d20be29e801f7f5c9958836af4130801e44e0851d0b61557",
+   "labels_sha256": "0b45d20e5a6f11e59bd2c8fa2308bed8b011c83fda551e8854002947a37c6e81",
+   "seconds": 1.61475,
+   "points": [
+    0.2716,
+    0.569743,
+    0.958764
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "b-yno2-m2": {
+   "prompt": "May I leave the meal early",
+   "speaker": "b-m2",
+   "wav_sha256": "acb83c0640d2014b338e667338849b8c4a209182cf72e8bef4b671708fdcb76e",
+   "labels_sha256": "866585469d91a7ac267f56280e95e212f5d6effafce93b940ec840a886f28660",
+   "seconds": 1.407,
+   "points": [
+    0.193146,
+    0.443369,
+    0.837368
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "b-yno2-m3": {
+   "prompt": "May I leave the meal early",
+   "speaker": "b-m3",
+   "wav_sha256": "90f7fb21fb01516126994d5f1196227f9cb245fb6f41871a05afc9beab4b3aa3",
+   "labels_sha256": "60f174c49b8a69ca0bc95d1ec7b672ad6666e8e2a279b94736840503f7fe71fd",
+   "seconds": 1.671875,
+   "points": [
+    0.33142,
+    0.700464,
+    0.910636,
+    1.241616
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "b-yno3-f1": {
+   "prompt": "Will you live in Ealing",
+   "speaker": "b-f1",
+   "wav_sha256": "0e9d9f7ceebb89bac91ac5ddeafec9ae448ba3c4b218389c5ee34ef73f6411c5",
+   "labels_sha256": "f76d4cade591dd8f32183a10ade8827577942a15f235394ded04a75caae4d23d",
+   "seconds": 1.5675,
+   "points": [
+    0.324159,
+    0.92205
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "b-yno3-f2": {
+   "prompt": "Will you live in Ealing",
+   "speaker": "b-f2",
+   "wav_sha256": "0afcbb2dfa77949b4988395fa1f83d51a1d80dad6b79dc5b831c8f95857c25f2",
+   "labels_sha256": "0b7e8552b7907475a04ac2e14127a349aaff58cd5a8f8e6bb9036eb2dbd7f7b1",
+   "seconds": 1.5675625,
+   "points": [
+    0.272035,
+    0.603175,
+    0.937381
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "b-yno3-f3": {
+   "prompt": "Will you live in Ealing",
+   "speaker": "b-f3",
+   "wav_sha256": "3083ee3d345a224537d08ac26447517800628057e4748845b3593233e3cf52a4",
+   "labels_sha256": "e168a33c329d8a66924dfea76ef01e8c2fca26ef3bb34ff20aad37254ee15b88",
+   "seconds": 1.3415,
+   "points": [
+    0.215083,
+    0.572117
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "b-yno3-m1": {
+   "prompt": "Will you live in Ealing",
+   "speaker": "b-m1",
+   "wav_sha256": "d7bdbaa8ef64b117e270a374e77b39c1454d8d01959f905ccee97ad881d6662e",
+   "labels_sha256": "b9f5a8320bb792e8ae1395d8ab1430c36121dd5b82caa7f2b1826d7111d8b89f",
+   "seconds": 1.4825625,
+   "points": [
+    0.253952,
+    0.490986
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "b-yno3-m2": {
+   "prompt": "Will you live in Ealing",
+   "speaker": "b-m2",
+   "wav_sha256": "a6a33f8b1eb8fae9af0d447aa47655386862b3e0e100c50b7fb4943013624e76",
+   "labels_sha256": "749c86a8e97f4cfd90d3cdbf5a34aec86e95031a5a4c206e6bd97b87a1e269d4",
+   "seconds": 1.2086875,
+   "points": [
+    0.172579,
+    0.46065
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "b-yno3-m3": {
+   "prompt": "Will you live in Ealing",
+   "speaker": "b-m3",
+   "wav_sha256": "a2398952bba1d05f559f16dd49bf55d0199b0ebe9ac80d419cdd21b6f9b8ed87",
+   "labels_sha256": "14a91c40404b139332c780f1c923722b05f2da80111672763f5ee11d4365d5a8",
+   "seconds": 1.2980625,
+   "points": [
+    0.209723,
+    0.444939,
+    0.798399
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "c-coo1-f1": {
+   "prompt": "Are you growing limes or lemons",
+   "speaker": "c-f1",
+   "wav_sha256": "d2a5da702b61892c7cb8b132414271d622dafab4bdaf7083cd466f7d1d251128",
+   "labels_sha256": "e0796bafaf08c3ce7d9be805547c2316a67547ef00fe765e61882e6a1cc35ec1",
+   "seconds": 1.7658125,
+   "points": [
+    0.100823,
+    0.743942,
+    1.178509
+   ],
+   "rows": 8,
+   "exclusion": ""
+  },
+  "c-coo1-f2": {
+   "prompt": "Are you growing limes or lemons",
+   "speaker": "c-f2",
+   "wav_sha256": "b442a2b3c9b9eaf0c13784d3114c25239059add58011bb47bb16fb0303f5ebb5",
+   "labels_sha256": "b58692a76c959173f21ba77505d4abca04a3824461e92ebe8d4f1e4596c45c96",
+   "seconds": 2.0774375,
+   "points": [
+    0.726635,
+    1.498529
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "c-coo1-f3": {
+   "prompt": "Are you growing limes or lemons",
+   "speaker": "c-f3",
+   "wav_sha256": "701187510d0a0afba81d7504f85c56f04617f2a635c5f2c9a6e970cf71218004",
+   "labels_sha256": "a1e553047da3223ef970c6dabad291c7563d8d7e4313d555dbe464880a429aab",
+   "seconds": 1.8885625,
+   "points": [
+    0.172435,
+    0.813813,
+    1.184551
+   ],
+   "rows": 8,
+   "exclusion": ""
+  },
+  "c-coo1-m1": {
+   "prompt": "Are you growing limes or lemons",
+   "speaker": "c-m1",
+   "wav_sha256": "6adb70a3c9551499d05022f81b03eeeaf54a56d1bbe99a3abe66049da16df7bd",
+   "labels_sha256": "48e5e76d5399d2950d73c427fc0ac8a30ddbc051f3f560d0a7e2f9913248704e",
+   "seconds": 1.863125,
+   "points": [
+    0.197646,
+    0.74425,
+    1.189288
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "c-coo1-m2": {
+   "prompt": "Are you growing limes or lemons",
+   "speaker": "c-m2",
+   "wav_sha256": "c98d628bb83c120d93fc0d524160c9847a6873a5a3703ae37a3c814d1374693e",
+   "labels_sha256": "1dde436d90037cd12445c7ed8a22b904241e2615d386e4eeb40f2d086e47cdbf",
+   "seconds": 1.8224375,
+   "points": [
+    0.12392,
+    0.466497,
+    0.911309,
+    1.271823
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "c-coo1-m3": {
+   "prompt": "Are you growing limes or lemons",
+   "speaker": "c-m3",
+   "wav_sha256": "5c07404a047fa4fe2948c7316aca1528fd607dbf73d1ff2224699f180ccf8849",
+   "labels_sha256": "ac920032562e3f43b51709b341eb3696f392c027489a877d59efedb11fde995a",
+   "seconds": 2.10575,
+   "points": [
+    0.200794,
+    0.8583,
+    1.488842
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "c-coo2-f1": {
+   "prompt": "Is his name Miller or Mailer",
+   "speaker": "c-f1",
+   "wav_sha256": "970be4e9d8952b0d755b3b170f38bca9ee8a326ff81b952d6cec9fe53513fc25",
+   "labels_sha256": "838d197a0be9d0456b679cdca9564faba1b9adf34828228a812bd26477261f17",
+   "seconds": 1.69025,
+   "points": [
+    0.123511,
+    0.712334,
+    1.217989
+   ],
+   "rows": 8,
+   "exclusion": ""
+  },
+  "c-coo2-f2": {
+   "prompt": "Is his name Miller or Mailer",
+   "speaker": "c-f2",
+   "wav_sha256": "7838d78afc5a91c7fa9c801aa558268d70236a1fc74c7d726318dc9f8df25268",
+   "labels_sha256": "b949c184a97cfdc9a0e47b71d837dc85c9d9304875ccc07a323771bd803df6a6",
+   "seconds": 1.9546875,
+   "points": [
+    0.62567,
+    1.307653
+   ],
+   "rows": 8,
+   "exclusion": ""
+  },
+  "c-coo2-f3": {
+   "prompt": "Is his name Miller or Mailer",
+   "speaker": "c-f3",
+   "wav_sha256": "831dd6cdcf3a36e6d0e23cbb96e6abaee2c50909b8c05cfdc91587b6a9bd2a76",
+   "labels_sha256": "7ade58abb3f94a66e1420c6d13252d44896434e3099c08f694baf91b04101751",
+   "seconds": 1.7658125,
+   "points": [
+    0.178831,
+    0.674604,
+    1.208513
+   ],
+   "rows": 8,
+   "exclusion": ""
+  },
+  "c-coo2-m1": {
+   "prompt": "Is his name Miller or Mailer",
+   "speaker": "c-m1",
+   "wav_sha256": "b793ce63b438a2e28a4c02b681c32de98e2bb93f495ccd5bf846225559b5c740",
+   "labels_sha256": "198490a630dc96f9d46731aece0dbd2b51fcae5f497b88659efa16863d1c0ca3",
+   "seconds": 1.9581875,
+   "points": [
+    0.317617,
+    0.755481,
+    1.427776
+   ],
+   "rows": 8,
+   "exclusion": ""
+  },
+  "c-coo2-m2": {
+   "prompt": "Is his name Miller or Mailer",
+   "speaker": "c-m2",
+   "wav_sha256": "3fc3e33551d96edbcd0628ea2ccf4136ae4528bc615bf8eba55fcc43cadc1726",
+   "labels_sha256": "245603e109f6f968bfd3ed723847e3028aa076fd4c755637b6a214178e238864",
+   "seconds": 1.9263125,
+   "points": [
+    0.151464,
+    0.552944,
+    0.799135,
+    1.367268
+   ],
+   "rows": 8,
+   "exclusion": ""
+  },
+  "c-coo2-m3": {
+   "prompt": "Is his name Miller or Mailer",
+   "speaker": "c-m3",
+   "wav_sha256": "efaf30822dcd4004b2ad0fbbbf287fb09413a700ea8a9d6d3cc3bfad43b9bdeb",
+   "labels_sha256": "4be0627867fdd99098799f322ec9189eeb458413094c8b40ebef11e6f8b8f87d",
+   "seconds": 2.0113125,
+   "points": [
+    0.216036,
+    0.706079,
+    1.467926
+   ],
+   "rows": 8,
+   "exclusion": ""
+  },
+  "c-coo3-f1": {
+   "prompt": "Did you say mellow or yellow",
+   "speaker": "c-f1",
+   "wav_sha256": "6baae0e6c9df4097f7b9c7b9564a7d3aa8eba2c97ca381cd1735ac4bee31f561",
+   "labels_sha256": "3844c38e6bc190252bcd7042711d029ea0f2fc056f5c38e0184257abd6a9b961",
+   "seconds": 1.671375,
+   "points": [
+    0.199303,
+    0.697223,
+    1.228008
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "c-coo3-f2": {
+   "prompt": "Did you say mellow or yellow",
+   "speaker": "c-f2",
+   "wav_sha256": "4d68ad3fab5af789c18b27e7f95b07c56edd9fc2e95da75e88ce8f4c8bde99bc",
+   "labels_sha256": "ed2c95bcee4dd012b9f338e9fa9524e243971dceda1756d45bb61876c1461fe5",
+   "seconds": 1.7658125,
+   "points": [
+    0.579837,
+    1.361919
+   ],
+   "rows": 8,
+   "exclusion": ""
+  },
+  "c-coo3-f3": {
+   "prompt": "Did you say mellow or yellow",
+   "speaker": "c-f3",
+   "wav_sha256": "a363bced6cd22df2ae4ecf9f5a079f9762eb8d518decb37085420bfec937f337",
+   "labels_sha256": "ac6264e5e686336dec28038bc98e3f5b5de7c0d2773299b6dd9e695d1e0aed42",
+   "seconds": 1.6619375,
+   "points": [
+    0.167075,
+    0.624389,
+    1.158466
+   ],
+   "rows": 8,
+   "exclusion": ""
+  },
+  "c-coo3-m1": {
+   "prompt": "Did you say mellow or yellow",
+   "speaker": "c-m1",
+   "wav_sha256": "1257ac61f46114c81f7d3df3570111c0ba7ced1113ef0f1f783944054fd5ede9",
+   "labels_sha256": "9501033259f4eedbffdb6ce0579b09e996cf605057d06a6be006ed0a70681e98",
+   "seconds": 1.7680625,
+   "points": [
+    0.150389,
+    0.57809
+   ],
+   "rows": 8,
+   "exclusion": ""
+  },
+  "c-coo3-m2": {
+   "prompt": "Did you say mellow or yellow",
+   "speaker": "c-m2",
+   "wav_sha256": "065fe7d577566b2448fcd155d29bb82535ceb22599675ed1f896dbcf7a3f1d39",
+   "labels_sha256": "7d63d5773a1c0aeb4e74745c4b4feca728baa385e1643dee4eb2fd8dadbe2e7a",
+   "seconds": 1.9074375,
+   "points": [
+    0.181755,
+    0.646441,
+    1.315364
+   ],
+   "rows": 8,
+   "exclusion": ""
+  },
+  "c-coo3-m3": {
+   "prompt": "Did you say mellow or yellow",
+   "speaker": "c-m3",
+   "wav_sha256": "e7fa8287f035e406ad84d8cb8eae33f4c47d3c1dc68993b249a3a3a2b2f2a014",
+   "labels_sha256": "591f8c84b91a831764ffe935a302135fc977690fcc3157e2ba749f32530591fb",
+   "seconds": 1.86025,
+   "points": [
+    0.269633,
+    0.649205,
+    1.384511
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "c-coo4-f1": {
+   "prompt": "Do you live in Ealing or Reading",
+   "speaker": "c-f1",
+   "wav_sha256": "dc43f60e5bcd728b45a7050a17f15bb8be81dd0f0b18fc29cd520e2630d14ec0",
+   "labels_sha256": "17ca662d8e0734881a871442ce1b21f46ccb07d79341640bad0f39e0a0c4eab6",
+   "seconds": 1.6053125,
+   "points": [
+    0.271184,
+    0.76043,
+    1.262261
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "c-coo4-f2": {
+   "prompt": "Do you live in Ealing or Reading",
+   "speaker": "c-f2",
+   "wav_sha256": "0db7b097e5a5b649fde3d03ec5db12e4725cf24ee610489026a531f207814fb2",
+   "labels_sha256": "d73b222b1827f43d1e77393173df873dc56e5be8c01567ff87b16f085f9f3246",
+   "seconds": 1.7091875,
+   "points": [
+    0.500872,
+    1.232233
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "c-coo4-f3": {
+   "prompt": "Do you live in Ealing or Reading",
+   "speaker": "c-f3",
+   "wav_sha256": "16d9a2dffa0e3d6a1982d3b593fe0cb5a8f6a8878f46c6b2f5907a6f8619dd7c",
+   "labels_sha256": "d8df824d711bab084fecc78340d6c2a656fa5dd8d00ed0086a3e4d109af8f7f4",
+   "seconds": 1.6241875,
+   "points": [
+    0.167403,
+    0.578141,
+    1.062683
+   ],
+   "rows": 9,
+   "exclusion": ""
+  },
+  "c-coo4-m1": {
+   "prompt": "Do you live in Ealing or Reading",
+   "speaker": "c-m1",
+   "wav_sha256": "c888a3c2344f9696afc2d6d0f6371469082969deb8f39ac0c38219b64613d792",
+   "labels_sha256": "3a5e8feae69acdc7d5dce31867a349033da1a719b00e41988006352be129ebf2",
+   "seconds": 1.5779375,
+   "points": [
+    0.156041,
+    0.69372,
+    1.214306
+   ],
+   "rows": 9,
+   "exclusion": ""
+  },
+  "c-coo4-m2": {
+   "prompt": "Do you live in Ealing or Reading",
+   "speaker": "c-m2",
+   "wav_sha256": "84c0aa53e7108d371011e06e418a68e69318ae1e3365fc821b3a3d4532e41ec1",
+   "labels_sha256": "1d3f370a3c079942f658c386257fd882675bef30ca46150ec20d82832bbb7532",
+   "seconds": 1.8696875,
+   "points": [
+    0.154111,
+    0.764727,
+    1.318498
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "c-coo4-m3": {
+   "prompt": "Do you live in Ealing or Reading",
+   "speaker": "c-m3",
+   "wav_sha256": "d9bd1070b1a5a76bdf6d528f58b6d0ea2b6de43fe694d602f5598f77beeb1e6f",
+   "labels_sha256": "6d40169ffbee3236407511e74100c145657ecad24bbe7ed4a3548cfcf32aa5ac",
+   "seconds": 1.9924375,
+   "points": [
+    0.235494,
+    0.748081,
+    1.445279,
+    1.771292
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "c-coo5-f1": {
+   "prompt": "Did he say lino or lilo",
+   "speaker": "c-f1",
+   "wav_sha256": "4b752597ddf6dc1c5d918ce254d8a5094c3317e05b2cd67781495e26c76e32c3",
+   "labels_sha256": "fedd21c2f7bd16940f96b04183b35d95c89bb0bd83022865df0dda59c2e4efb0",
+   "seconds": 1.8035625,
+   "points": [
+    0.170463,
+    0.690115,
+    1.243465
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "c-coo5-f2": {
+   "prompt": "Did he say lino or lilo",
+   "speaker": "c-f2",
+   "wav_sha256": "f3015b92a0b83446bc34b2147247fa3b5653ff78984412f295cfebea7dc3dcb7",
+   "labels_sha256": "322b53807fbf36ef19e959a5411a1bc77d97892c4381c9ae375eb34c4e6659be",
+   "seconds": 2.256875,
+   "points": [
+    0.162802,
+    0.630996,
+    1.480018
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "c-coo5-f3": {
+   "prompt": "Did he say lino or lilo",
+   "speaker": "c-f3",
+   "wav_sha256": "db04103273f5f3a55dd1e9a25aa2bbb87832ebf95c006fe827615cac7cfcb4a3",
+   "labels_sha256": "ab60aba5310205fbe94f576db40049ad1aae2bf97074e0bdcab4395b1e285f0c",
+   "seconds": 1.7658125,
+   "points": [
+    0.140694,
+    0.646868,
+    1.224115
+   ],
+   "rows": 8,
+   "exclusion": ""
+  },
+  "c-coo5-m1": {
+   "prompt": "Did he say lino or lilo",
+   "speaker": "c-m1",
+   "wav_sha256": "a3bd6963036fc2d3357cf83c637aa94e84342cda750cf23a7e11a0aa5dc579d1",
+   "labels_sha256": "d810dfd90909f481d149c0ca3f2d2dd363a50942aa8874c3cbcebf2eb9b6e74c",
+   "seconds": 1.929625,
+   "points": [
+    0.167766,
+    0.615948,
+    1.420768
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "c-coo5-m2": {
+   "prompt": "Did he say lino or lilo",
+   "speaker": "c-m2",
+   "wav_sha256": "8a11aca7860898a79ece42b0e1faeab7c5d0a36103a22700e7473b71d17c2cfc",
+   "labels_sha256": "57dc7df11859b40cbd0a56fd286ca11deed068326ce2cef179e22123dda7b8ba",
+   "seconds": 2.0585625,
+   "points": [
+    0.210204,
+    0.797182,
+    1.542037
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "c-coo5-m3": {
+   "prompt": "Did he say lino or lilo",
+   "speaker": "c-m3",
+   "wav_sha256": "444258fb20b7c283b8a975e9114be1663af94bf6ede0ae9b70cada3e698d5838",
+   "labels_sha256": "5a20bddce2fed4f3143ba646fcb43e104bd01bccf96a56a090ed444c810a3837",
+   "seconds": 1.879125,
+   "points": [
+    0.173368,
+    0.663789,
+    1.46948
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "c-dec1-f1": {
+   "prompt": "We live in Ealing",
+   "speaker": "c-f1",
+   "wav_sha256": "56cbb0cbca8c833555c802303b1d1d9674aed9b2343da9ba062e0e5e142e05fe",
+   "labels_sha256": "4c8216dd1e6814b365ad5ac85c5e00f951155aff942fc7f7f15dba44a610b2f7",
+   "seconds": 0.9443125,
+   "points": [
+    0.257237,
+    0.5089
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "c-dec1-f2": {
+   "prompt": "We live in Ealing",
+   "speaker": "c-f2",
+   "wav_sha256": "ae0be360ef4f403fbcef614e87cc2ddf208ca119797e68d8ac24c3d5b7c2fbc9",
+   "labels_sha256": "28cce205fe45750a47842eab7dd96f66ce08b38e29c1023e88052204129f2dfc",
+   "seconds": 1.1048125,
+   "points": [
+    0.100924,
+    0.51769
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "c-dec1-f3": {
+   "prompt": "We live in Ealing",
+   "speaker": "c-f3",
+   "wav_sha256": "78a333e4804e02654a18bcd3f2487de4b6e487361835c2a9d6a4ffba52477c79",
+   "labels_sha256": "98fea3040c66cd7b510731e8d07a5e05d22e21cf220897328fe941bea4f570ac",
+   "seconds": 1.0765,
+   "points": [
+    0.28511,
+    0.586271
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "c-dec1-m1": {
+   "prompt": "We live in Ealing",
+   "speaker": "c-m1",
+   "wav_sha256": "7d8b5e8c8a95c08347a1115d254c062edb1a11d205251da5555e78f661c07c27",
+   "labels_sha256": "83d38914c285b4240134fbeb2f9ffb8b2588e962245489677353dd0a840a3698",
+   "seconds": 1.102625,
+   "points": [
+    0.212132,
+    0.538204
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "c-dec1-m2": {
+   "prompt": "We live in Ealing",
+   "speaker": "c-m2",
+   "wav_sha256": "3bc19c9cbcbb35a8075c75f97a2489bccc63a29456db1382fa1a54594ed8e830",
+   "labels_sha256": "1cf4ecc3e3298728cece33801df23759519f741aa9e195b5f4b935d5d7189b36",
+   "seconds": 1.133125,
+   "points": [
+    0.346535,
+    0.648539
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "c-dec1-m3": {
+   "prompt": "We live in Ealing",
+   "speaker": "c-m3",
+   "wav_sha256": "c837bc1a3dd5b8d3eccdb18750714eeb59dcc617c99c254e751c76f595ad8f40",
+   "labels_sha256": "b762fb1e77fe7ef5e83649c4d760e104fa7ca26ccbb14fede49f798cc1768c55",
+   "seconds": 1.19925,
+   "points": [
+    0.202508,
+    0.660466
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "c-dec2-f1": {
+   "prompt": "You remembered the lilies",
+   "speaker": "c-f1",
+   "wav_sha256": "029634c485aea30c4e3115a3a80c98a88e51a659ec8336c3a09b64fa91f3543a",
+   "labels_sha256": "f43fe5fc054eeb20ebc7bc698a3470f5382c4e7e39ac146ec41dd656c44b8d4f",
+   "seconds": 1.3598125,
+   "points": [
+    0.404508,
+    0.839654
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "c-dec2-f2": {
+   "prompt": "You remembered the lilies",
+   "speaker": "c-f2",
+   "wav_sha256": "7417b42b83c48d5ff7c9b59940fea6cd2943251e0bde1dba9323a98607598e5c",
+   "labels_sha256": "d2bc0a1324c5156f71ec62a7c0d14398dbaaf32de1c61fceccabef3039e33430",
+   "seconds": 1.4825,
+   "points": [
+    0.476353,
+    0.847998
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "c-dec2-f3": {
+   "prompt": "You remembered the lilies",
+   "speaker": "c-f3",
+   "wav_sha256": "0e23c247ef8d4cfcf92393d1749f0fdedacdbcaa8df879ea1fdc2ecaa1dfc5ba",
+   "labels_sha256": "6314e429f89b4eb899224a7415e6f45ba347429a69e2e1bcd5999bf369b8b26b",
+   "seconds": 1.3691875,
+   "points": [
+    0.38356,
+    0.766036
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "c-dec2-m1": {
+   "prompt": "You remembered the lilies",
+   "speaker": "c-m1",
+   "wav_sha256": "127bcd2f14f35c27474b1026b29f209bb8c1e17d8dbeaad9a3f3c049a3c9dffc",
+   "labels_sha256": "c7c5691e7b05ee9711ed0104551ec18bfdd94977a474374123bf61a3ceb04e46",
+   "seconds": 1.5969375,
+   "points": [
+    0.512211,
+    0.997059
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "c-dec2-m2": {
+   "prompt": "You remembered the lilies",
+   "speaker": "c-m2",
+   "wav_sha256": "072d29b6815c769f624dba7b1ebd3d44ad73009d72e68cf43e38e56a21beccf9",
+   "labels_sha256": "9402edeae0fbe838d573d11bedbecc69403f1b5efad6e524f5fdb9d215b0454a",
+   "seconds": 1.510875,
+   "points": [
+    0.362628,
+    0.737818
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "c-dec2-m3": {
+   "prompt": "You remembered the lilies",
+   "speaker": "c-m3",
+   "wav_sha256": "8d256d0761029cabc367b3a14a0e690207da57b40a2c816c5ff959005246342c",
+   "labels_sha256": "b806beb6bddd6145ed950b38be540b5da10bac31b0c99068fef1f18cc4876879",
+   "seconds": 1.5864375,
+   "points": [
+    0.482104,
+    0.857953
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "c-dec3-f1": {
+   "prompt": "We arrived in a limo",
+   "speaker": "c-f1",
+   "wav_sha256": "96487ceeb438de36f178fe9df43c82e7cba36c693dfa53e5ae7298e8c3894f20",
+   "labels_sha256": "72892786ef6b7fb8b3dcee147252e2d25456fa8460bb2d5af699dc52310c1543",
+   "seconds": 1.28425,
+   "points": [
+    0.392025,
+    0.894278
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "c-dec3-f2": {
+   "prompt": "We arrived in a limo",
+   "speaker": "c-f2",
+   "wav_sha256": "a3644d9d7217c3727887b2d6a1f0b8977d52dfde648d139b55409976a4d0bb46",
+   "labels_sha256": "17836a93beb2b42ecf79b72602707e1a02df384d3f8f1fd01a358c1429be272d",
+   "seconds": 1.4448125,
+   "points": [
+    0.451935,
+    0.831826
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "c-dec3-f3": {
+   "prompt": "We arrived in a limo",
+   "speaker": "c-f3",
+   "wav_sha256": "4c53f03aa323dd614aba63e4ca98553928f3588e4a1b56cb45d420f5eb931e79",
+   "labels_sha256": "b2d30f7b668edf317f1b90431b1eef1c711d24a55ad957964c4e2b131955dc17",
+   "seconds": 1.510875,
+   "points": [
+    0.195053,
+    0.500544,
+    0.929121
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "c-dec3-m1": {
+   "prompt": "We arrived in a limo",
+   "speaker": "c-m1",
+   "wav_sha256": "364996c5eeb47dfa848822ec6240a999ef780dae336e83f71feb2d899ae30299",
+   "labels_sha256": "5096d5026803cf5f40a5355e63c5e4add78b0c94c91a8765a86ee7af3442d811",
+   "seconds": 1.5494375,
+   "points": [
+    0.273449,
+    0.567528,
+    0.975886
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "c-dec3-m2": {
+   "prompt": "We arrived in a limo",
+   "speaker": "c-m2",
+   "wav_sha256": "ab660afbd390c6d844846f539e5de27424771920555cc946073f1d78f93792c2",
+   "labels_sha256": "d77dd3a61871c9e33a933eefe14af8ec7478315e108c133a6d810a343d2322a7",
+   "seconds": 1.548625,
+   "points": [
+    0.542383,
+    1.04319
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "c-dec3-m3": {
+   "prompt": "We arrived in a limo",
+   "speaker": "c-m3",
+   "wav_sha256": "841d112d87cec8ad9192e465d68aa2c695bd8f8b7c6e86ddf119e134b9d469ec",
+   "labels_sha256": "efb69d2604bae8feb81ea004bdd81dc8045827eba7dac4f9723efc522acb947f",
+   "seconds": 1.5769375,
+   "points": [
+    0.312368,
+    0.620987,
+    0.991328
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "c-dec4-f1": {
+   "prompt": "They are on the railings",
+   "speaker": "c-f1",
+   "wav_sha256": "fbfdfefd9d9b9928388811d119ec0b6f92a1aed8ce296d065be688290244d836",
+   "labels_sha256": "d61abfd887fc701a2ee896803b797f3f05295863c8cd5fcd24f910d395f8d817",
+   "seconds": 1.425875,
+   "points": [
+    0.448051,
+    0.732181
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "c-dec4-f2": {
+   "prompt": "They are on the railings",
+   "speaker": "c-f2",
+   "wav_sha256": "ecb0c539c4bb081d67fe0f905b7c284e136f2bd28b3e2d95794ddb6a322e4235",
+   "labels_sha256": "425891d5cb0c76b68a63e1f775b9930ee5689202ea3f58905e289c7f347c90ac",
+   "seconds": 1.3314375,
+   "points": [
+    0.458944,
+    0.657025
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "c-dec4-f3": {
+   "prompt": "They are on the railings",
+   "speaker": "c-f3",
+   "wav_sha256": "dfef6352528b8d2257d0eb768d1553aa362e565cdb76c7b699dcaffd6a3fde16",
+   "labels_sha256": "bdd160eaf5956cc62c23e7a9fec157f7caf9f655f2d5931db6f0f2ff66207699",
+   "seconds": 1.3314375,
+   "points": [
+    0.204349,
+    0.625086
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "c-dec4-m1": {
+   "prompt": "They are on the railings",
+   "speaker": "c-m1",
+   "wav_sha256": "29bdf7c40757df36e9c7b2d54e3c7640630095f88bff3a9e9042937b3b7f4fbc",
+   "labels_sha256": "2cdb3107c1dc139fad9817ebdfbf9b50fbaede857b23031937fc0a531416ed9e",
+   "seconds": 1.25475,
+   "points": [
+    0.16379,
+    0.668532
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "c-dec4-m2": {
+   "prompt": "They are on the railings",
+   "speaker": "c-m2",
+   "wav_sha256": "188339e21d06d46da360d02abf178ee48b7b4b0324692fdc823c7220bbd5d069",
+   "labels_sha256": "3b19c486d843c7e07bc9c9fbb8b11196a98b24f84acaa650edd4ffde16321679",
+   "seconds": 1.36925,
+   "points": [
+    0.190324,
+    0.656757
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "c-dec4-m3": {
+   "prompt": "They are on the railings",
+   "speaker": "c-m3",
+   "wav_sha256": "90e3f9279d74059fed5891ca02e6130427f1b221810db9d95bc2b2b23aacb335",
+   "labels_sha256": "6319a98dbe46efe6e7d9f86ee2ee7ffb9c53be3119d4e85b687acd52471c92e0",
+   "seconds": 1.586375,
+   "points": [
+    0.235161,
+    0.494529,
+    0.847082
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "c-dec5-f1": {
+   "prompt": "We were in yellow",
+   "speaker": "c-f1",
+   "wav_sha256": "e81420b4f80ca7b251156145403d4c7abfa1cc8cf80f0d1bc77e6da57b4429a0",
+   "labels_sha256": "187377cf6cbe37d6d14f8514d3b867dbf1c581aaad8571835690d8a15c52d39e",
+   "seconds": 1.1236875,
+   "points": [
+    0.207991,
+    0.653608
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "c-dec5-f2": {
+   "prompt": "We were in yellow",
+   "speaker": "c-f2",
+   "wav_sha256": "26d76a9948d7155dcfd9ce45021407efc34e8b1b777571ef1e1c02fb6f1599a5",
+   "labels_sha256": "a544514ca72fa547b76041e6a3e90ec886afc8411fada7659ac546a81d3c84cf",
+   "seconds": 1.680875,
+   "points": [
+    0.211875,
+    0.63312
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "c-dec5-f3": {
+   "prompt": "We were in yellow",
+   "speaker": "c-f3",
+   "wav_sha256": "ab1ea1bcf399663e60985da10d1a8898d011d1d1466dee737d54e78308d85682",
+   "labels_sha256": "1c3fbbdcd58aa458de7900002e48261512b67744e3828c443cbf05ac43202fcc",
+   "seconds": 1.1898125,
+   "points": [
+    0.208858,
+    0.623683
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "c-dec5-m1": {
+   "prompt": "We were in yellow",
+   "speaker": "c-m1",
+   "wav_sha256": "60586ec00f549763854bfc9e31e1a94fa984d981711a780384c9582e80a86c34",
+   "labels_sha256": "89937fdbed02001f184b04aa6428132f2a6a328a1b373339e9468f8e0c4934b6",
+   "seconds": 1.1311875,
+   "points": [
+    0.35673,
+    0.61647
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "c-dec5-m2": {
+   "prompt": "We were in yellow",
+   "speaker": "c-m2",
+   "wav_sha256": "4f74e80003fc89287cfce4b6512ca942d8455b285001dd8064c0f0061862ffbc",
+   "labels_sha256": "8be2552d5e4e8552a08ac3422541ffe771da3699a05d0cb873b273b971bb30e5",
+   "seconds": 1.27475,
+   "points": [
+    0.150364,
+    0.607602
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "c-dec5-m3": {
+   "prompt": "We were in yellow",
+   "speaker": "c-m3",
+   "wav_sha256": "e19928e3e9bd3119cdc2c148531aa2c406c3b4c88f75dce1f5c1a67a2d9864d7",
+   "labels_sha256": "81a7d7477bc6238164ff1632f0f8a66db379fa01433e7870813035432075e01b",
+   "seconds": 1.2936875,
+   "points": [
+    0.246157,
+    0.734759
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "c-dec6-f1": {
+   "prompt": "He is on the lilo",
+   "speaker": "c-f1",
+   "wav_sha256": "fdddc1adf856ad99a2bfc104f1210186e900683e16d0ae9f433bbe16a05dde97",
+   "labels_sha256": "09125048823c56a9fb37df65424c6b0e59904b56b4f245d099d1ae0f532b2bb3",
+   "seconds": 1.0670625,
+   "points": [
+    0.137919,
+    0.578615
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "c-dec6-f2": {
+   "prompt": "He is on the lilo",
+   "speaker": "c-f2",
+   "wav_sha256": "14fdea0c5a622874b063dba21ce9b3f47a23d8fb64284c5cd29a59d93b610c83",
+   "labels_sha256": "982f5a69c019e1f23488cd14ae3a826c0f34e4923a7228331776d47cc97ee58a",
+   "seconds": 1.057625,
+   "points": [
+    0.151962,
+    0.62027
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "c-dec6-f3": {
+   "prompt": "He is on the lilo",
+   "speaker": "c-f3",
+   "wav_sha256": "2dd53d99171322688dbea82122ed9ca232356506d03b4ae7e003d6071cbdb04c",
+   "labels_sha256": "8a41755784df543c0b8a11c35d9c0754575922c962a5ebe2010da731d7088248",
+   "seconds": 1.2559375,
+   "points": [
+    0.248241,
+    0.6761
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "c-dec6-m1": {
+   "prompt": "He is on the lilo",
+   "speaker": "c-m1",
+   "wav_sha256": "a607b9838ea2556174c92c4526268faa14ab255778691081d3d406747e62685c",
+   "labels_sha256": "cbead5d9dc0b946a50021582a0eaeffe6a92975798ebd831f0fcf97115aec463",
+   "seconds": 1.1216875,
+   "points": [
+    0.200632,
+    0.67029
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "c-dec6-m2": {
+   "prompt": "He is on the lilo",
+   "speaker": "c-m2",
+   "wav_sha256": "5737d1d5d6654d5f0e6436115f61fe94f435662bc567731fd1fae3ca72cc33b6",
+   "labels_sha256": "1a2f384ce021a87c20d0f53bba0a628fd5219f3f30a12ee8fdf1e5cde522fb7f",
+   "seconds": 1.255875,
+   "points": [
+    0.405937,
+    0.704216
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "c-dec6-m3": {
+   "prompt": "He is on the lilo",
+   "speaker": "c-m3",
+   "wav_sha256": "5b936e0dc5498148fed7b1ef2c01c0098a0daa5b0120eca01f40d9ebd0575c1e",
+   "labels_sha256": "75468dab6acfd83bdcb8d9e67a8cf2a8b30b1ab260622ef60c7168088958cf08",
+   "seconds": 1.019875,
+   "points": [
+    0.180501,
+    0.624343
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "c-dec7-f1": {
+   "prompt": "You are feeling mellow",
+   "speaker": "c-f1",
+   "wav_sha256": "82eb8de6a342a8c1fe6bbb6affd8aa88a012b222f9bb93a752646ad0a13513ae",
+   "labels_sha256": "7f6737d9003a1283d521a87b56019858ed207f9ab52340fe85f52ee86ec22473",
+   "seconds": 1.1709375,
+   "points": [
+    0.417258,
+    0.670846
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "c-dec7-f2": {
+   "prompt": "You are feeling mellow",
+   "speaker": "c-f2",
+   "wav_sha256": "4bc0c73d0092fef09d427cc80619495056b6e572daae172f8a185a532901e8e9",
+   "labels_sha256": "6bbde6883735fb1ca9ae13c8fdf9809a6f5a1d530e723f3dcdfbb06bb92d07df",
+   "seconds": 1.322,
+   "points": [
+    0.432009,
+    0.675427
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "c-dec7-f3": {
+   "prompt": "You are feeling mellow",
+   "speaker": "c-f3",
+   "wav_sha256": "9371855a7c589452be9bd7bb00336a193af9506134ed27d33786be7287292e28",
+   "labels_sha256": "9d00ec081ab3c39ec28bf71de42b28acfa0a3838568152b224357bb8013ff1bf",
+   "seconds": 1.388125,
+   "points": [
+    0.226947,
+    0.831609
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "c-dec7-m1": {
+   "prompt": "You are feeling mellow",
+   "speaker": "c-m1",
+   "wav_sha256": "aef361bd5aca83d64aceaae401f74f9c74de48c56090cf2d930b88a4def10dc0",
+   "labels_sha256": "1dddb25e3b38041b492f79a845625ef224c2f11379cac5e5b7182f98a9321921",
+   "seconds": 1.22625,
+   "points": [
+    0.21149,
+    0.426436,
+    0.71103
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "c-dec7-m2": {
+   "prompt": "You are feeling mellow",
+   "speaker": "c-m2",
+   "wav_sha256": "badee0db063e2e4780b33aa920f95d7d9aec07e921fd91e146a7696738636029",
+   "labels_sha256": "52f5ff721926037a1a81f432eb273a0e9642d71df55dbc7205be4115dca62487",
+   "seconds": 1.4069375,
+   "points": [
+    0.471857,
+    0.727189
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "c-dec7-m3": {
+   "prompt": "You are feeling mellow",
+   "speaker": "c-m3",
+   "wav_sha256": "ffa36b985dcdce174f00fde8d63d461a4d4f30421944e865b8acdbbb9ef5999c",
+   "labels_sha256": "832d4fd1d5554299096c93b4619203518813911cbabc7d603162287995f2764d",
+   "seconds": 1.5108125,
+   "points": [
+    0.671085,
+    0.897979
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "c-dec8-f1": {
+   "prompt": "We were lying",
+   "speaker": "c-f1",
+   "wav_sha256": "510e18a88c423bc97dd4a07057f0546b391c9ae1668f3498b70a55cdbc564a01",
+   "labels_sha256": "bfb5f61030aa94d645e62c2423361a434086c36cb27344daed65e2569940a30d",
+   "seconds": 0.972625,
+   "points": [
+    0.206252,
+    0.49729
+   ],
+   "rows": 4,
+   "exclusion": ""
+  },
+  "c-dec8-f2": {
+   "prompt": "We were lying",
+   "speaker": "c-f2",
+   "wav_sha256": "b0971ff3c8b266acd601f9830949fdf4eec7382e74b2bbfe93d7fb8540aafe5f",
+   "labels_sha256": "dfe19367d8cc263c21f1d4e7e5ed782d18f93d205414838a2e437c1e9905c0cb",
+   "seconds": 1.03875,
+   "points": [
+    0.156122,
+    0.431602
+   ],
+   "rows": 4,
+   "exclusion": ""
+  },
+  "c-dec8-f3": {
+   "prompt": "We were lying",
+   "speaker": "c-f3",
+   "wav_sha256": "60f4d6d887092c8061d56eff9fba57bceae86f0935e4386174b47e42ca82a094",
+   "labels_sha256": "c0eeb5e0879f4b2b642294778cd95960a750c63083a171b872fda977f745e160",
+   "seconds": 1.02925,
+   "points": [
+    0.134692,
+    0.48784
+   ],
+   "rows": 4,
+   "exclusion": ""
+  },
+  "c-dec8-m1": {
+   "prompt": "We were lying",
+   "speaker": "c-m1",
+   "wav_sha256": "9fe244ff56d3a8208f983283fba64f0c91d0acea2feea3f44ae48e30c27ffda2",
+   "labels_sha256": "acc21945995185745718c930821a97e217baf85c1942d4ce3110b40adcccb24a",
+   "seconds": 1.131125,
+   "points": [
+    0.16248,
+    0.41889
+   ],
+   "rows": 4,
+   "exclusion": ""
+  },
+  "c-dec8-m2": {
+   "prompt": "We were lying",
+   "speaker": "c-m2",
+   "wav_sha256": "060047376c16f0198297b0aedafc9bf087355e7c2c49f5a558bf075be35fcefe",
+   "labels_sha256": "c2ccef68b379a2a2d622009ca0d702f7b09a7811ab32fd4678b00a91a5c20e82",
+   "seconds": 1.2653125,
+   "points": [
+    0.22929,
+    0.526313
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "c-dec8-m3": {
+   "prompt": "We were lying",
+   "speaker": "c-m3",
+   "wav_sha256": "507e5da2391a0bde4ec2fb38747f45324c907fde3239640aed3f7cf2c1a0b895",
+   "labels_sha256": "919917db0cda62d858bd63e28c15c8be776f6e75555a7dedbbca6528da44284f",
+   "seconds": 1.1236875,
+   "points": [
+    0.236388,
+    0.5007
+   ],
+   "rows": 4,
+   "exclusion": ""
+  },
+  "c-dqu1-f1": {
+   "prompt": "He is on the lilo",
+   "speaker": "c-f1",
+   "wav_sha256": "df765c852ad8344919531fa448628dd5653004ec4876ffb5c089273cfafa71b7",
+   "labels_sha256": "4b223fd25bc1ae578fc09c84e2921522ba9e4a15e938f1565c5275ad394f031b",
+   "seconds": 1.18975,
+   "points": [
+    0.241122,
+    0.68245
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "c-dqu1-f2": {
+   "prompt": "He is on the lilo",
+   "speaker": "c-f2",
+   "wav_sha256": "e80c2d84096ed18a21dfba07f8c538ac7bd1e5931c0ac63d73bac62247196eff",
+   "labels_sha256": "aed493a622ded1cde7ced56f5e369179e820f23676bffb2011698387305656db",
+   "seconds": 1.1520625,
+   "points": [
+    0.217351,
+    0.582394
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "c-dqu1-f3": {
+   "prompt": "He is on the lilo",
+   "speaker": "c-f3",
+   "wav_sha256": "47177659d8aca33a1a6c48a1818cc8c150ee454eb02f85b8fe3af63c7fa17c54",
+   "labels_sha256": "3bf860c36bff6f28f279ccc251b73b74a265f859c6bf518a4cfd379dd63402ba",
+   "seconds": 1.3314375,
+   "points": [
+    0.231685,
+    0.658579
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "c-dqu1-m1": {
+   "prompt": "He is on the lilo",
+   "speaker": "c-m1",
+   "wav_sha256": "0e7a03019ae4ee3273479bf63e3b9f3ec3284871550a04521bf11d1995f151c0",
+   "labels_sha256": "e300b78167910a898ff339964afa2d836946f288f4a2a53a29f18c6c7fa35cbd",
+   "seconds": 1.121625,
+   "points": [
+    0.161036,
+    0.608696
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "c-dqu1-m2": {
+   "prompt": "He is on the lilo",
+   "speaker": "c-m2",
+   "wav_sha256": "34b033e708e96c347b7ba2a3ab4a11d7ac7ad51989c6e1ba20093fa3aff584b2",
+   "labels_sha256": "345a964240c7bc149602b92a67a664495212337e1da5eee84ba248d3c1288c8b",
+   "seconds": 1.4919375,
+   "points": [
+    0.174912,
+    0.369481,
+    0.768859
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "c-dqu1-m3": {
+   "prompt": "He is on the lilo",
+   "speaker": "c-m3",
+   "wav_sha256": "21acb1be5933ac0e2b8145866c4d423ea1314d4d10ecee0d5fa7a98ed79f21fb",
+   "labels_sha256": "81624e6a54eebdb2a18f02bf77fb0e1ca55364e58e587175542367f93c42d824",
+   "seconds": 1.0481875,
+   "points": [
+    0.14847,
+    0.565427
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "c-dqu2-f1": {
+   "prompt": "You remembered the lilies",
+   "speaker": "c-f1",
+   "wav_sha256": "235db54e4641d4a25f7105bce2a1e533b781001ebc5c762231fed0bd9f3e194e",
+   "labels_sha256": "c29572e723515a57ec9bed2c0eef22afa8e577a846f0aecdaca784bf2da32641",
+   "seconds": 1.3314375,
+   "points": [
+    0.338516,
+    0.703241
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "c-dqu2-f2": {
+   "prompt": "You remembered the lilies",
+   "speaker": "c-f2",
+   "wav_sha256": "e7005ad3b256afb41ac4a555e1608b83bb37d17b4a75b5a4be2137d081e1ca38",
+   "labels_sha256": "3fd31108eec0f2f46d6982a1fbb91ca0582e8bc777000ac40ea839a3f7c3fc5a",
+   "seconds": 1.303125,
+   "points": [
+    0.275436,
+    0.609916
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "c-dqu2-f3": {
+   "prompt": "You remembered the lilies",
+   "speaker": "c-f3",
+   "wav_sha256": "4969f0b38d116df99353ecaa5598842356e543caf9325c1c808fabc0b0dabd59",
+   "labels_sha256": "4366e1b3ff36adb24be2970cc310b77d36c739e9dae5715268df2c89a0494b30",
+   "seconds": 1.19925,
+   "points": [
+    0.316416,
+    0.651167
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "c-dqu2-m1": {
+   "prompt": "You remembered the lilies",
+   "speaker": "c-m1",
+   "wav_sha256": "2c6b644e1841f8cd3b296ec79668eca250620e35e2a792f6387c4ca35b2f63f2",
+   "labels_sha256": "2dc7171106e48ee1941981bd39289939edb21ada401c3c6537e59b674e6b3583",
+   "seconds": 1.473375,
+   "points": [
+    0.429499,
+    0.856702
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "c-dqu2-m2": {
+   "prompt": "You remembered the lilies",
+   "speaker": "c-m2",
+   "wav_sha256": "736d2e2985f1dc7891cc1b42eb57919933c8027f656c6ee8da00b5309c9dc5dd",
+   "labels_sha256": "37d3323afbf5f14c1ca14136c7ae7c7bf2173fecd528c069a908d1e6045d5954",
+   "seconds": 1.4636875,
+   "points": [
+    0.418169,
+    0.857159
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "c-dqu2-m3": {
+   "prompt": "You remembered the lilies",
+   "speaker": "c-m3",
+   "wav_sha256": "e40a8241b86ebc30b69c54940a406bce064f5bd6d1f93510aa4b4349c91f1390",
+   "labels_sha256": "33f87987d0fd021aa4ab40b179b49b7cd4a4287ebb8cf524bc6c9af4a0629f5b",
+   "seconds": 1.340875,
+   "points": [
+    0.464481,
+    0.784762
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "c-dqu3-f1": {
+   "prompt": "You live in Ealing",
+   "speaker": "c-f1",
+   "wav_sha256": "419d44c1bb3c289ada85cda0660b608af06d8c53d9cb7930dcb35d7c0631634d",
+   "labels_sha256": "799de58b1f6f7a74c5803b731624fda5cac4bab1f21a0be1356b51519287b177",
+   "seconds": 0.9631875,
+   "points": [
+    0.29356,
+    0.532117
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "c-dqu3-f2": {
+   "prompt": "You live in Ealing",
+   "speaker": "c-f2",
+   "wav_sha256": "a3847110b442558f0ad782b7222aa425f7eefd7ed056d6ad393f7cf321464835",
+   "labels_sha256": "56469587d7ede947cb55fce72b49e5d83a9d7b3ba0714492e04f694c66220ab2",
+   "seconds": 1.010375,
+   "points": [
+    0.242072,
+    0.52885
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "c-dqu3-f3": {
+   "prompt": "You live in Ealing",
+   "speaker": "c-f3",
+   "wav_sha256": "038e36fd5b196932470d7aa4be1354de14940372ce5f8e02ad437115c1bf74de",
+   "labels_sha256": "fec0231216c01fa6deb7dc733a9f7847f7b551984eb73e3df10b330d3633d687",
+   "seconds": 1.255875,
+   "points": [
+    0.237239,
+    0.633314
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "c-dqu3-m1": {
+   "prompt": "You live in Ealing",
+   "speaker": "c-m1",
+   "wav_sha256": "7a7b9d1c868db9796dbc6f2611d39d860de9307fb711171f72f0723c5c6f2449",
+   "labels_sha256": "2e6feb1be1f6263b6435432abd38dde711186e93068e00a5fdf6051422d0e079",
+   "seconds": 1.1311875,
+   "points": [
+    0.34563,
+    0.57651
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "c-dqu3-m2": {
+   "prompt": "You live in Ealing",
+   "speaker": "c-m2",
+   "wav_sha256": "9d3e0b925d34a3911f968195acc2d5bed4bf855e622f2b64f6a031dcb0f890c6",
+   "labels_sha256": "8aca4eba0ce56beaeff7df0135afa2f0aac08b48f12e5968edd5f1c7d4ac11fb",
+   "seconds": 1.2370625,
+   "points": [
+    0.262269
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "c-dqu3-m3": {
+   "prompt": "You live in Ealing",
+   "speaker": "c-m3",
+   "wav_sha256": "d1353436ec2dae73dafa0d23d25bc7558bf3436dbe8aba7d8389fe82d2b8108e",
+   "labels_sha256": "3e2106dba520bce7313bab1ba7b9b414d35f5d6f8d67e8c0b87daa251c9f2aed",
+   "seconds": 1.218125,
+   "points": [
+    0.402294,
+    0.671875
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "c-whq1-f1": {
+   "prompt": "Where is the manual",
+   "speaker": "c-f1",
+   "wav_sha256": "d9853db288a7a5a91e866268d51a30f668574e56bf1cf16f47bdecb3dfd07d66",
+   "labels_sha256": "5672f12f95ab585a310bb5334dd16f5538a40be0d80fdb9f62cea7bee8dd24c8",
+   "seconds": 1.0481875,
+   "points": [
+    0.283071,
+    0.598824
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "c-whq1-f2": {
+   "prompt": "Where is the manual",
+   "speaker": "c-f2",
+   "wav_sha256": "e380194765d96b66bfd5290804aede32c632ac3cd2c6dc653851cf98a3e57ebe",
+   "labels_sha256": "f2907e3e765443e013e9a59b05bd22ecde2f7f9bdf187b74d4caec9a148c8a4a",
+   "seconds": 1.048125,
+   "points": [
+    0.239181,
+    0.598953
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "c-whq1-f3": {
+   "prompt": "Where is the manual",
+   "speaker": "c-f3",
+   "wav_sha256": "2e30b301235f1c8163069070685a605a871994bbfab51b9a2ad990844a043320",
+   "labels_sha256": "815227eec36e31e9c54e18b3dac5ac9a1f8718301d3a71ecde99283f1156ba12",
+   "seconds": 1.1425625,
+   "points": [
+    0.171693,
+    0.483111
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "c-whq1-m1": {
+   "prompt": "Where is the manual",
+   "speaker": "c-m1",
+   "wav_sha256": "b5159839c83e71833a99cb51ae2c2efb0c88c2de611a0955b3e476e5ad280e71",
+   "labels_sha256": "cce481fd23409f66c162c9ea76eb563d6f6e53f75233c87836cb91453b7c852e",
+   "seconds": 1.1881875,
+   "points": [
+    0.240482,
+    0.628075
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "c-whq1-m2": {
+   "prompt": "Where is the manual",
+   "speaker": "c-m2",
+   "wav_sha256": "3f488b5b24756aeae949077a1c01ea3ec6d9ceb39bbd59a905cb4da3cb5f010b",
+   "labels_sha256": "29e0147d878b6bd6f5b7b8c5a299843455951e0d4daf733e58c19332e1fb5f7e",
+   "seconds": 1.2841875,
+   "points": [
+    0.214169,
+    0.637515
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "c-whq1-m3": {
+   "prompt": "Where is the manual",
+   "speaker": "c-m3",
+   "wav_sha256": "2839b5bd1120b4c0ba357f3b795c689b868e7d03455604446fbf39c1b38a528c",
+   "labels_sha256": "7a2475560dd49b157d2d7385cefe96a8a4d9c9f3cfc916e088dc51ce466cecaa",
+   "seconds": 1.057625,
+   "points": [
+    0.214289,
+    0.583244
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "c-whq2-f1": {
+   "prompt": "When will you be in Ealing",
+   "speaker": "c-f1",
+   "wav_sha256": "7302b4f75090abe2a0d44747e8e545d6df4d1c26a12d6cfd4790b88a78ed6446",
+   "labels_sha256": "94651ea9765455d0d86368a164d8e49a18a276ce11c45c0505d4211ee710684a",
+   "seconds": 1.322,
+   "points": [
+    0.156275,
+    0.811616
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "c-whq2-f2": {
+   "prompt": "When will you be in Ealing",
+   "speaker": "c-f2",
+   "wav_sha256": "ef641da5fcb00abcec7cf8e1ed0d46ab4099fb69c86b04a1bec2f366e17ded98",
+   "labels_sha256": "977e441c5bfda4fb4d28b61509dee0f0eaccbdbdbadde1c88c4d1b90ef3c4ca6",
+   "seconds": 1.35975,
+   "points": [
+    0.200884,
+    0.824257
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "c-whq2-f3": {
+   "prompt": "When will you be in Ealing",
+   "speaker": "c-f3",
+   "wav_sha256": "4b60a90634f88dd3f4c899a88cc9ec3f85b47da4870fe29c0e179e81a9e3dd7b",
+   "labels_sha256": "d7936dd2ac49b9a5889b952a6481a42d329eb192b1e0592c1afa261f22cc0945",
+   "seconds": 1.3409375,
+   "points": [
+    0.237397
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "c-whq2-m1": {
+   "prompt": "When will you be in Ealing",
+   "speaker": "c-m1",
+   "wav_sha256": "4184b7f88302b30a67950ed7fd816ac15e983fc3e04a230a84c4d7f7f5e109c4",
+   "labels_sha256": "6534ce8d744d9b8322578423b35db114cf5110eec51ea7e1e70895449759ec26",
+   "seconds": 1.29275,
+   "points": [
+    0.20718,
+    0.814928
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "c-whq2-m2": {
+   "prompt": "When will you be in Ealing",
+   "speaker": "c-m2",
+   "wav_sha256": "3d587d934cf41e3f808d2e94a87b4c01b935ef0cd719a9099373b6b4197b17b7",
+   "labels_sha256": "51263adce5911b2bedbb8a61576237ee04976ad10cdffbb657db56eb89d2f3a0",
+   "seconds": 1.5203125,
+   "points": [
+    0.196343,
+    0.914463
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "c-whq2-m3": {
+   "prompt": "When will you be in Ealing",
+   "speaker": "c-m3",
+   "wav_sha256": "6126db88494a4cdfed3c4d36e68eb4a7ae651512d230d6fd7bf3e033eecf5401",
+   "labels_sha256": "e519b5b8de7a10afb0838b5840c43455efaac8d539da874082b6ad3c2409bd20",
+   "seconds": 1.6241875,
+   "points": [
+    0.247507,
+    0.508788,
+    0.902304
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "c-whq3-f1": {
+   "prompt": "Why are we in a limo",
+   "speaker": "c-f1",
+   "wav_sha256": "409aafef48ff666148da05a1d24eb9e851ca3bbaee0224fb6218ca4492b0202a",
+   "labels_sha256": "8e9fab674d99e8b496791b435d5e7e6ce4223fa463c832bf690903b9a78e6f5b",
+   "seconds": 1.2465,
+   "points": [
+    0.220772,
+    0.829406
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "c-whq3-f2": {
+   "prompt": "Why are we in a limo",
+   "speaker": "c-f2",
+   "wav_sha256": "d3067a52d852797afae08be64c6e9226bfe15e35e27d22a602f9c488c52a1a46",
+   "labels_sha256": "2a31d89b2759383a14b1412456a239dfb879ea88a03d51d10637ae93d25c66c5",
+   "seconds": 1.237,
+   "points": [
+    0.173273,
+    0.74602
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "c-whq3-f3": {
+   "prompt": "Why are we in a limo",
+   "speaker": "c-f3",
+   "wav_sha256": "da5de2f6718452ed83c3ae19f73bdaf45a3483a053031dbf06e25dda38e86b58",
+   "labels_sha256": "22a0d38ff3849dd167cd7fc0ea1f4111f115792ed208fd4c9c1cb49a60c41ea0",
+   "seconds": 1.3314375,
+   "points": [
+    0.245121,
+    0.862978
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "c-whq3-m1": {
+   "prompt": "Why are we in a limo",
+   "speaker": "c-m1",
+   "wav_sha256": "1e67b625fa2babaf8d79cf63878560ce153dcc82c5be76b98f10eda23ff0ba43",
+   "labels_sha256": "b49960b6c9cb1ac1886b8918a22db41d62c0523160da57fd095687f2ac2b1ef0",
+   "seconds": 1.435375,
+   "points": [
+    0.290531,
+    0.825949
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "c-whq3-m2": {
+   "prompt": "Why are we in a limo",
+   "speaker": "c-m2",
+   "wav_sha256": "debd638d0ff7fa1930cac4786006d453598cb3889763fba1bf71e7f493b9f9ea",
+   "labels_sha256": "5e14c34a0c67552a99429ac76eb91423dc5580db17403dfa59ec08cdbd4beb49",
+   "seconds": 1.2559375,
+   "points": [
+    0.223791,
+    0.78612
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "c-whq3-m3": {
+   "prompt": "Why are we in a limo",
+   "speaker": "c-m3",
+   "wav_sha256": "02839ddf3ae3a6b8412dbb8fc5788990f514fa7d74125c4063a763368d764d75",
+   "labels_sha256": "d526232bfac3746a50da15552fb8ace50921e5273893ded7fe339a7c1e561626",
+   "seconds": 1.4164375,
+   "points": [
+    0.292746,
+    0.509839,
+    0.82096
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "c-yno1-f1": {
+   "prompt": "May I lean on the railings",
+   "speaker": "c-f1",
+   "wav_sha256": "6e2142b1095d4987c4d79366bdd012182e5637272d47c57140da6943e01dd924",
+   "labels_sha256": "c674e8e0f901f577d1be7583f1a3ebfba6f720fb84d60d886ef431d4814ee2b9",
+   "seconds": 1.4730625,
+   "points": [
+    0.205754,
+    0.908437
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "c-yno1-f2": {
+   "prompt": "May I lean on the railings",
+   "speaker": "c-f2",
+   "wav_sha256": "2e96edfce4f4682c1157bbc43a3b493276e9d76b02675b6e0e8fb137b6ee4647",
+   "labels_sha256": "67bc722cfd23af612eb7efe2d9197bb603c2cea55d68fe749f48da0482d08ba9",
+   "seconds": 1.5580625,
+   "points": [
+    0.430144,
+    0.842734
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "c-yno1-f3": {
+   "prompt": "May I lean on the railings",
+   "speaker": "c-f3",
+   "wav_sha256": "c68fce1a63bc1d7b1912ca549a3f93602dc81dc58ec666c482692c3b610540b7",
+   "labels_sha256": "33c7c2e2deda718c187d77405b93c94c1c9cd36cbe27a3478bbaec6f48b6ac70",
+   "seconds": 1.5014375,
+   "points": [
+    0.488354
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "c-yno1-m1": {
+   "prompt": "May I lean on the railings",
+   "speaker": "c-m1",
+   "wav_sha256": "b3b9c86aa3464cac63c8ac5b7d9b369a44539bf3c83918767ce476775435fb4d",
+   "labels_sha256": "3bff85e45bda884c05ec3d59881942dbd0180667e88aa4dbc08773f50911726d",
+   "seconds": 1.7490625,
+   "points": [
+    0.322971,
+    1.035612
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "c-yno1-m2": {
+   "prompt": "May I lean on the railings",
+   "speaker": "c-m2",
+   "wav_sha256": "d7d76d771b3f9a45947c5e748d4530467dc4a865208be978ec7d183b75a867c7",
+   "labels_sha256": "2022e3a76d9440acdfa2a964e9b4c1d6c027af4dd9949233b872827939c937b1",
+   "seconds": 1.5580625,
+   "points": [
+    0.300745,
+    0.871888
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "c-yno1-m3": {
+   "prompt": "May I lean on the railings",
+   "speaker": "c-m3",
+   "wav_sha256": "5bbb24cb1611addb2232c5715174695cbdc23b4e046cc30b55b4cf6ba0de0219",
+   "labels_sha256": "7fbb9afea27a46e00c1115adf1d861fd77816651a5019acd7115d8b26afbaea2",
+   "seconds": 1.52975,
+   "points": [
+    0.54122,
+    0.936857
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "c-yno2-f1": {
+   "prompt": "May I leave the meal early",
+   "speaker": "c-f1",
+   "wav_sha256": "b4e64969c1470ddb6fdd98ec16c001ec90c9762b667efb252e984895ceca08b4",
+   "labels_sha256": "309052d399ffa0ffef79d9a0e3abb3ccf127c3c11769c4ee279d36e67a8ee31a",
+   "seconds": 1.463625,
+   "points": [
+    0.465136,
+    0.776071
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "c-yno2-f2": {
+   "prompt": "May I leave the meal early",
+   "speaker": "c-f2",
+   "wav_sha256": "da9288fc31c22b451728f9afb0278a16de385048d5e26c32ad205b961c30d541",
+   "labels_sha256": "7cd11460f27bb827a424370a851e1be4f6f2c77bee43174a129720f6011a2e50",
+   "seconds": 1.4164375,
+   "points": [
+    0.161108,
+    0.900551
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "c-yno2-f3": {
+   "prompt": "May I leave the meal early",
+   "speaker": "c-f3",
+   "wav_sha256": "0de8694680984e49a09371e29b280f6869ca3f1f85fa763c0185487cec360f30",
+   "labels_sha256": "9677c16fa65cf3ab4f5f87a7de8477a1c8b42a41116a8178b5e2206f662214ea",
+   "seconds": 1.501375,
+   "points": [
+    0.408813,
+    0.787364
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "c-yno2-m1": {
+   "prompt": "May I leave the meal early",
+   "speaker": "c-m1",
+   "wav_sha256": "0bdf8ee51b5c39a8a12e8f67bda4ae727742f80d2b697e6f05b031be798798ef",
+   "labels_sha256": "84f1be27e85c5d755ceafa8557d96cc695d38267df2c7ec6cfc2e08e87d99fc9",
+   "seconds": 1.3688125,
+   "points": [
+    0.205064,
+    0.917714
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "c-yno2-m2": {
+   "prompt": "May I leave the meal early",
+   "speaker": "c-m2",
+   "wav_sha256": "a6778612c6bf46e40996fefa5cea9df021d2632b8503df8fdf9089724cdf8789",
+   "labels_sha256": "1f62dc59f1e9c866b1da99100b8cb14b9ba927970f892c8f94cbf2c2536cd284",
+   "seconds": 1.6619375,
+   "points": [
+    0.165443,
+    0.86448,
+    1.01964
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "c-yno2-m3": {
+   "prompt": "May I leave the meal early",
+   "speaker": "c-m3",
+   "wav_sha256": "28e5857e5c4dec3bb80fdf4ee6e02f8de24c62c5ffbbbc4f2f66c5df01f0b8ad",
+   "labels_sha256": "65f3f31063533e8f8f5e6831bd5652f903b208ab5fccfcb60fbd256313738009",
+   "seconds": 1.680875,
+   "points": [
+    0.57414,
+    0.855202,
+    1.075092
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "c-yno3-f1": {
+   "prompt": "Will you live in Ealing",
+   "speaker": "c-f1",
+   "wav_sha256": "6f45df7be4bbe1647647dfd11f863d0e47815e77be4c132ee237a547e84852d1",
+   "labels_sha256": "5cc4a369718e4cf60bab904e728396973efe54c7fe19a6a39e998dbd7f992862",
+   "seconds": 1.1048125,
+   "points": [
+    0.435828,
+    0.693146
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "c-yno3-f2": {
+   "prompt": "Will you live in Ealing",
+   "speaker": "c-f2",
+   "wav_sha256": "2c6d488ab2d48c1b5ddeb3869bf02ec693f366a818f04732d4aa2f0b68c16cfb",
+   "labels_sha256": "2afbc663e32c97ac1d3a0cac4759a19949d5d20248a1f734f40a6cf0b0ecc7fa",
+   "seconds": 1.28425,
+   "points": [
+    0.66217
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "c-yno3-f3": {
+   "prompt": "Will you live in Ealing",
+   "speaker": "c-f3",
+   "wav_sha256": "2e2a026e629b7efe0a5054a91b9b692fd9b7b255a50efb2a952c992cc3b9aa87",
+   "labels_sha256": "23b069c4df0b62f552ad23a3b68e3e9a5b8764a351924b825ce79822aa34ba10",
+   "seconds": 1.27475,
+   "points": [
+    0.74055
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "c-yno3-m1": {
+   "prompt": "Will you live in Ealing",
+   "speaker": "c-m1",
+   "wav_sha256": "b8fb5f3c3859549720643cc78610dfcd37d45ac2818960fd765a45786668e004",
+   "labels_sha256": "17f5813e6830c0444375d263b3c54ce25ac10f94fe6d7baf98975129c7c63679",
+   "seconds": 1.20725,
+   "points": [
+    0.509056
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "c-yno3-m2": {
+   "prompt": "Will you live in Ealing",
+   "speaker": "c-m2",
+   "wav_sha256": "33970e122e7b114c50cd31125bbf33ecc25484a2fe541b0768923cf525711368",
+   "labels_sha256": "25f954bbd2ca13b5e4d3d60d9ab3104c51ae266874863f171398c056d9283bf6",
+   "seconds": 1.425875,
+   "points": [
+    0.234953,
+    0.793463
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "c-yno3-m3": {
+   "prompt": "Will you live in Ealing",
+   "speaker": "c-m3",
+   "wav_sha256": "73f3538f581a3d2ec3381b0d2f3960756a2184cbcc1e7ea6abe7c98a67206db2",
+   "labels_sha256": "1abbdd122d77bb7d055258ab5f7adca821f9c96c2ef362b7582c94051008daee",
+   "seconds": 1.407,
+   "points": [
+    0.548732,
+    0.84662
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "l-coo1-f1": {
+   "prompt": "Are you growing limes or lemons",
+   "speaker": "l-f1",
+   "wav_sha256": "36ca70b46f316b3db017959ee9384544838cfdcdd16ec08f53276d8ecaa6d4c4",
+   "labels_sha256": "c7f734790f5395e2903ecd476c39b1f573fd057f1af271b43c88fdfc23a7453a",
+   "seconds": 1.7030625,
+   "points": [
+    0.229651,
+    0.723288,
+    1.128238
+   ],
+   "rows": 8,
+   "exclusion": ""
+  },
+  "l-coo1-f2": {
+   "prompt": "Are you growing limes or lemons",
+   "speaker": "l-f2",
+   "wav_sha256": "490520b94ecbcea847d8ea77cfbee763bfdef6bcc4b2a263a0ecf1530462e029",
+   "labels_sha256": "0fef4a68c74495d742396f3cd4054b07d22a96a05dcf93fd6469efbc881d282a",
+   "seconds": 2.3260625,
+   "points": [
+    0.315705,
+    0.990454,
+    1.718352
+   ],
+   "rows": 8,
+   "exclusion": ""
+  },
+  "l-coo1-f3": {
+   "prompt": "Are you growing limes or lemons",
+   "speaker": "l-f3",
+   "wav_sha256": "2e2746774ad97a75f8fdbc3f6678d82d20ef210aaeae4bbb635104140f53dbf3",
+   "labels_sha256": "eac8bee39759c3dfd1a3ca9a35abda90e8f5a48a35d5a23d589d988370f2218c",
+   "seconds": 1.9314375,
+   "points": [
+    0.249341,
+    0.816677,
+    1.246938
+   ],
+   "rows": 8,
+   "exclusion": ""
+  },
+  "l-coo1-m1": {
+   "prompt": "Are you growing limes or lemons",
+   "speaker": "l-m1",
+   "wav_sha256": "8eb26c59f5a0fd3c923c69004e848f25480925f420722ca4dd92fe5d981ee189",
+   "labels_sha256": "ff26484f89c1063451b1d3aac43321fe6d61013ef4e36415ae807ddcad9bf591",
+   "seconds": 2.0456875,
+   "points": [
+    0.321673,
+    0.915955,
+    1.420994
+   ],
+   "rows": 8,
+   "exclusion": ""
+  },
+  "l-coo1-m2": {
+   "prompt": "Are you growing limes or lemons",
+   "speaker": "l-m2",
+   "wav_sha256": "ca5355020b93b93fb387db7ad134a43bf27dab0bcb1224f64b5c2dc3f5d2b3e7",
+   "labels_sha256": "bba946b94ac0693b9f739b958b54890195d1b3bb23fbb04828d13212c14742c0",
+   "seconds": 1.9210625,
+   "points": [
+    0.498025,
+    0.77641,
+    1.266898
+   ],
+   "rows": 8,
+   "exclusion": ""
+  },
+  "l-coo1-m3": {
+   "prompt": "Are you growing limes or lemons",
+   "speaker": "l-m3",
+   "wav_sha256": "83065b0b6c8f5dab99cf63d8e20241511ea352dda79b602555dd10e4bb5ed988",
+   "labels_sha256": "872dd5541f05657ca33560eb99ff67c255e050cb32d8e8dbe174b2eaf85c2f13",
+   "seconds": 1.81725,
+   "points": [
+    0.358679,
+    0.660101,
+    1.073887
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "l-coo2-f1": {
+   "prompt": "Is his name Miller or Mailer",
+   "speaker": "l-f1",
+   "wav_sha256": "1ed8eae8ba7b45074381bdf54b68d805fffa5d81fae02b52e4eb73f643d49983",
+   "labels_sha256": "7a8b51685a735cf26a7928f9f1053a9bcd312d10e62ff6868946008deaf29ba8",
+   "seconds": 1.91075,
+   "points": [
+    0.229802,
+    0.742188,
+    1.275295
+   ],
+   "rows": 8,
+   "exclusion": ""
+  },
+  "l-coo2-f2": {
+   "prompt": "Is his name Miller or Mailer",
+   "speaker": "l-f2",
+   "wav_sha256": "5303946a7ab9d5a1c813b00f94dc255855f95d05859030b152a2ebe18fcfeaf8",
+   "labels_sha256": "fef3c75d6a46aa2490abbb97d884c416c36e1c6f5e26b03354db17c83b7d24c2",
+   "seconds": 2.2949375,
+   "points": [
+    0.375133,
+    0.932208,
+    1.647801
+   ],
+   "rows": 8,
+   "exclusion": ""
+  },
+  "l-coo2-f3": {
+   "prompt": "Is his name Miller or Mailer",
+   "speaker": "l-f3",
+   "wav_sha256": "465e7de780f707b0d2018a90f84d3aafcd544c623c7e6b1d1f4515de3e9baa01",
+   "labels_sha256": "d97ffd5422f38cd5604810c9b84b28a5fce15d55783c9efcaab99500ad0b1298",
+   "seconds": 1.81725,
+   "points": [
+    0.212426,
+    0.804568,
+    1.325368
+   ],
+   "rows": 8,
+   "exclusion": ""
+  },
+  "l-coo2-m1": {
+   "prompt": "Is his name Miller or Mailer",
+   "speaker": "l-m1",
+   "wav_sha256": "1ce6310e89b41f9a02a0743ca0013043d309136d714333af27d9cfec85e92dc6",
+   "labels_sha256": "899be7ec95a501c7e2e05356015009954072a683761f9731fd52c0d25795bc66",
+   "seconds": 2.26375,
+   "points": [
+    0.287283,
+    0.827345,
+    1.684695
+   ],
+   "rows": 8,
+   "exclusion": ""
+  },
+  "l-coo2-m2": {
+   "prompt": "Is his name Miller or Mailer",
+   "speaker": "l-m2",
+   "wav_sha256": "31d24b3e78f5818c9f3011c224a79024e30bc6e73d5771089508b40f1d46d967",
+   "labels_sha256": "10aed3538041f7bc0aafd66a8d57acc162d0a3480ad80c9ac374eeb414640aab",
+   "seconds": 1.827625,
+   "points": [
+    0.129595,
+    0.771105,
+    1.311324
+   ],
+   "rows": 8,
+   "exclusion": ""
+  },
+  "l-coo2-m3": {
+   "prompt": "Is his name Miller or Mailer",
+   "speaker": "l-m3",
+   "wav_sha256": "74aa8e5718999a55487045e130406cd67d6c45699a14dae8757f15927205dc11",
+   "labels_sha256": "25c999b6c936a26add5a56f70af424ba6fb289146ae9b594829fc7a91733ac03",
+   "seconds": 1.72375,
+   "points": [
+    0.211804,
+    0.704652,
+    1.233314
+   ],
+   "rows": 8,
+   "exclusion": ""
+  },
+  "l-coo3-f1": {
+   "prompt": "Did you say mellow or yellow",
+   "speaker": "l-f1",
+   "wav_sha256": "07673377d46acc3ebea95c15465476e46adc768787cc275f0a181fdd2ebe84e0",
+   "labels_sha256": "51ef4140d0ae51eaee393d82d848af07089d9d06daf8a51c44bc44674360c0a8",
+   "seconds": 1.6614375,
+   "points": [
+    0.689038,
+    1.183424
+   ],
+   "rows": 8,
+   "exclusion": ""
+  },
+  "l-coo3-f2": {
+   "prompt": "Did you say mellow or yellow",
+   "speaker": "l-f2",
+   "wav_sha256": "d976e479417c122d80b901abf125bde173d2b53aedfa269a02abd25dd039be63",
+   "labels_sha256": "6f3940fe18253ef2fe915a4e82580f7ed4c25425940be8c73c0f1bbb0fd22fbf",
+   "seconds": 2.0456875,
+   "points": [
+    0.801177,
+    1.491086
+   ],
+   "rows": 8,
+   "exclusion": ""
+  },
+  "l-coo3-f3": {
+   "prompt": "Did you say mellow or yellow",
+   "speaker": "l-f3",
+   "wav_sha256": "5475b9eea96f4b1876d8f99bcacdcffdabc056c7ccae8117fb5fe0b8c7df1850",
+   "labels_sha256": "21cc7ec4f478d6f7100a252a2c7a8d0472fff9784f2bf02d8eb59c825f0ce4ca",
+   "seconds": 1.848375,
+   "points": [
+    0.759488,
+    1.286623
+   ],
+   "rows": 8,
+   "exclusion": ""
+  },
+  "l-coo3-m1": {
+   "prompt": "Did you say mellow or yellow",
+   "speaker": "l-m1",
+   "wav_sha256": "8ce8ca85fceeb2a4ce063ebf03723db8388d26338e65529f6adf3ccb256b1349",
+   "labels_sha256": "44b3419eceb26d62b11cb2326f8c930c77b119d0d7d2705a7d5c0f41bb2affc5",
+   "seconds": 1.81725,
+   "points": [
+    0.706664,
+    1.271299
+   ],
+   "rows": 8,
+   "exclusion": ""
+  },
+  "l-coo3-m2": {
+   "prompt": "Did you say mellow or yellow",
+   "speaker": "l-m2",
+   "wav_sha256": "42e75a68b96d6005bcf6b272d7622d07ac80a1e2125ae4ac62a664c4a3d64ef8",
+   "labels_sha256": "15fc17279a3714be0651a55f1cd5f50918b2088058b9ca84bba1d32cdede0f42",
+   "seconds": 1.838,
+   "points": [
+    0.215043,
+    0.814154,
+    1.413266
+   ],
+   "rows": 8,
+   "exclusion": ""
+  },
+  "l-coo3-m3": {
+   "prompt": "Did you say mellow or yellow",
+   "speaker": "l-m3",
+   "wav_sha256": "4b9fda6817c473c8cf0eef2390ca4e0b1de330049e8556999f9471785004657e",
+   "labels_sha256": "4cc84bd1bf445ed2ec0d9527a4b3a5c575638a81a80551a463c9c8b58d85c9ca",
+   "seconds": 1.7965,
+   "points": [
+    0.778047,
+    1.296008
+   ],
+   "rows": 8,
+   "exclusion": ""
+  },
+  "l-coo4-f1": {
+   "prompt": "Do you live in Ealing or Reading",
+   "speaker": "l-f1",
+   "wav_sha256": "4f47ef1562b9968bc4c2ff6aadb71baec76a8bc7aaaf548adc8346e923711cc4",
+   "labels_sha256": "b3476ff45e3d3fe3c765603643724d79cf7620d4065803de2cc2c6200c1e900a",
+   "seconds": 1.6615,
+   "points": [
+    0.216884,
+    0.747298,
+    1.212319
+   ],
+   "rows": 9,
+   "exclusion": ""
+  },
+  "l-coo4-f2": {
+   "prompt": "Do you live in Ealing or Reading",
+   "speaker": "l-f2",
+   "wav_sha256": "f076e3898f21a685e90f1161f69cfa3206c9e91996a46f539480b975d9d201c7",
+   "labels_sha256": "e3b58a817b6ae92dc0e30f50ee16fdff89c0945f1909ab198ec7369e25318a56",
+   "seconds": 2.2845625,
+   "points": [
+    0.124106,
+    1.053523,
+    1.852554
+   ],
+   "rows": 9,
+   "exclusion": ""
+  },
+  "l-coo4-f3": {
+   "prompt": "Do you live in Ealing or Reading",
+   "speaker": "l-f3",
+   "wav_sha256": "0052507068002af3670dd09596e11db4572088fb11832680ac16831b42cac574",
+   "labels_sha256": "670978a4f10c27ff0c3f6f6fb333bd56cf52272e4bb6a1a445e8b317dbaece41",
+   "seconds": 2.1599375,
+   "points": [
+    0.170704,
+    1.021227,
+    1.626043
+   ],
+   "rows": 9,
+   "exclusion": ""
+  },
+  "l-coo4-m1": {
+   "prompt": "Do you live in Ealing or Reading",
+   "speaker": "l-m1",
+   "wav_sha256": "824224c5b12751ea1044739c431dbbaa87391250d1cb8349c9213e521b441071",
+   "labels_sha256": "d00f405128727e869a522003dc969b4acf6e01b43b1e507cfcdff2d10c57cd15",
+   "seconds": 2.0456875,
+   "points": [
+    0.728074,
+    1.349785
+   ],
+   "rows": 9,
+   "exclusion": ""
+  },
+  "l-coo4-m2": {
+   "prompt": "Do you live in Ealing or Reading",
+   "speaker": "l-m2",
+   "wav_sha256": "be6f907ef4fd8e033db696aa28b0bf4d62b1e4e7604e51dc47ee02c970e85729",
+   "labels_sha256": "8fc29b101500db2c6922d38fc0d511b1cb78f1608b25383d0d62b5cf47564c4a",
+   "seconds": 1.692625,
+   "points": [
+    0.154211,
+    0.709191,
+    1.18524
+   ],
+   "rows": 9,
+   "exclusion": ""
+  },
+  "l-coo4-m3": {
+   "prompt": "Do you live in Ealing or Reading",
+   "speaker": "l-m3",
+   "wav_sha256": "7216c87f4808546bc014ab7f53e4262f0f9dba509a6787c3f35850cff3dc3a27",
+   "labels_sha256": "2f209ebe0527ffa6655aaf6b89bdb539cebe840084d5cace3b7b15cea83430da",
+   "seconds": 1.848375,
+   "points": [
+    0.226603,
+    0.764713,
+    1.308258
+   ],
+   "rows": 9,
+   "exclusion": ""
+  },
+  "l-coo5-f1": {
+   "prompt": "Did he say lino or lilo",
+   "speaker": "l-f1",
+   "wav_sha256": "60c6c13e44931d0b39094dc96c9e19fbcedd319a31df7bd1024e99475e2e811b",
+   "labels_sha256": "fc22e7608f88afda0c3af52c5a636b929ef81ee0f5f61186a9e272f4994f3062",
+   "seconds": 1.9210625,
+   "points": [
+    0.335133,
+    0.705832,
+    1.38264
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "l-coo5-f2": {
+   "prompt": "Did he say lino or lilo",
+   "speaker": "l-f2",
+   "wav_sha256": "dc45e4f87e40c0ac35721413ef18b8950ad50cfb889a510314dcbc1a5c2b1857",
+   "labels_sha256": "d079d6acb2bc556aab801afaf306f6051265ebf5d7938f273dd60812414e0280",
+   "seconds": 3.1568125,
+   "points": [
+    0.50907,
+    1.487259,
+    2.493263
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "l-coo5-f3": {
+   "prompt": "Did he say lino or lilo",
+   "speaker": "l-f3",
+   "wav_sha256": "a5bd40d66febaeb454a853be57f3466f786a29db18bd8e48d36f7f6b6669538a",
+   "labels_sha256": "b0d4ea6aa26b69127bbe2c5cbf1d60a00c33aef53e731cfd1ec81d30ca123454",
+   "seconds": 2.0664375,
+   "points": [
+    0.389844,
+    0.854363,
+    1.523995
+   ],
+   "rows": 8,
+   "exclusion": ""
+  },
+  "l-coo5-m1": {
+   "prompt": "Did he say lino or lilo",
+   "speaker": "l-m1",
+   "wav_sha256": "333559ae7e4d5a97140e23a3f531de4c9d859161f7edbaf502b5da17afc7f70c",
+   "labels_sha256": "6b633ce89bae65f073a9522831a39c2a06a7d49240b80a150f450ac9b1a0e1b4",
+   "seconds": 1.9314375,
+   "points": [
+    0.739788,
+    1.447298
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "l-coo5-m2": {
+   "prompt": "Did he say lino or lilo",
+   "speaker": "l-m2",
+   "wav_sha256": "04e5e5e81897d6fab653ed5ff06cb12309124f49dd6eb04cbe8e5c5c428c1775",
+   "labels_sha256": "01ba999e97198ac159e9323f959c57d4d0800a1738ff0aee8d7e83cd63cbfbfd",
+   "seconds": 2.108,
+   "points": [
+    0.139501,
+    1.077613,
+    1.631253
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "l-coo5-m3": {
+   "prompt": "Did he say lino or lilo",
+   "speaker": "l-m3",
+   "wav_sha256": "77fae19919b2beaf99072241cb7360365413f0d695095ac48c9439b989158e90",
+   "labels_sha256": "7ca3a126d61c1094dade2ec88d3d1e653324231008d5c26ed3afcc004605bda3",
+   "seconds": 1.95225,
+   "points": [
+    0.5458,
+    0.799707,
+    1.415933
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "l-dec1-f1": {
+   "prompt": "We live in Ealing",
+   "speaker": "l-f1",
+   "wav_sha256": "102f34b3d01cf12982497f2ecafc335a4567269855d0140fd50ec4052390f6f7",
+   "labels_sha256": "1594772a779fb03181d5f3ad94ab6fb079f7b17e45ac3eb17299c6cd6f40c999",
+   "seconds": 1.173375,
+   "points": [
+    0.249367,
+    0.620334
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "l-dec1-f2": {
+   "prompt": "We live in Ealing",
+   "speaker": "l-f2",
+   "wav_sha256": "4c89cbc4effd38c75034acad2e8d9ba133ee7038d5bd30d3d596849778a9a1e3",
+   "labels_sha256": "e50edeb50f9177984315e186902b52b8f0aa170f2f75cf03edfefd46ab2d2cb7",
+   "seconds": 1.2876875,
+   "points": [
+    0.209915,
+    0.735544
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "l-dec1-f3": {
+   "prompt": "We live in Ealing",
+   "speaker": "l-f3",
+   "wav_sha256": "9481f5e057a568ddb77ee90759d45edc09b2eede16f5e2cb75827f0fbdc7f885",
+   "labels_sha256": "77a3cc6149aa08459b3fc892f0c6f62db1415b862bd1b8a51108bda875b059b4",
+   "seconds": 1.31875,
+   "points": [
+    0.264316,
+    0.850113
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "l-dec1-m1": {
+   "prompt": "We live in Ealing",
+   "speaker": "l-m1",
+   "wav_sha256": "5fc5ae5f6b2e62bb1e93785ab6ae536681afc5e6d91ca23c451c22f52134cd6f",
+   "labels_sha256": "362fcfd194d9ed96b8e2fd1dba5b4758a3148074adfea4f0128363a6ead81dd9",
+   "seconds": 1.3915,
+   "points": [
+    0.32435,
+    0.765433
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "l-dec1-m2": {
+   "prompt": "We live in Ealing",
+   "speaker": "l-m2",
+   "wav_sha256": "c4351397e3b61fe69863d20855ca133c48b14fc886bee10d4df4a25422509151",
+   "labels_sha256": "8dff6ffb84b5165b1828683c94327ccbb53aee71e0c498973baee22b8408a0e7",
+   "seconds": 1.10075,
+   "points": [
+    0.170689,
+    0.673096
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "l-dec1-m3": {
+   "prompt": "We live in Ealing",
+   "speaker": "l-m3",
+   "wav_sha256": "68f03e6f523c8ccf7adc55f73f75ec752c00ae7b615301762b1bbf99c0c5afaa",
+   "labels_sha256": "4acabd73c06ced37d8c16216c5413f7da0349e78cd394188247ef9791ce81915",
+   "seconds": 1.0591875,
+   "points": [
+    0.262577,
+    0.542845
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "l-dec2-f1": {
+   "prompt": "You remembered the lilies",
+   "speaker": "l-f1",
+   "wav_sha256": "42290aba9d5f63faadaaf4747dceb2ed047870257be576e3a0499184a3e1d9ac",
+   "labels_sha256": "e9a39b847075cd00fdd159146c4b9c0600655f8de202ddb99e3d2dd19b4f9952",
+   "seconds": 1.5784375,
+   "points": [
+    0.441328,
+    0.933602
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "l-dec2-f2": {
+   "prompt": "You remembered the lilies",
+   "speaker": "l-f2",
+   "wav_sha256": "dcb5b2f1b71edc7243f13fcda882124bb2c034bbf3d472c5b788c53d796bc7dd",
+   "labels_sha256": "b356e0c9bdd264faad6d7faa70d8d32439faf0bba1d980155f662708d3f04a78",
+   "seconds": 1.3499375,
+   "points": [
+    0.339517,
+    0.835469
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "l-dec2-f3": {
+   "prompt": "You remembered the lilies",
+   "speaker": "l-f3",
+   "wav_sha256": "ec7179f28fcbe6d01e57d034451381137bae570e096953aff503a4ec485ea1ce",
+   "labels_sha256": "48ad7aaba8f0dfd9ba24cbfbbffd3defcf436072a02d68ba525cb1ffe61eafa7",
+   "seconds": 1.7860625,
+   "points": [
+    0.430199,
+    0.890453
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "l-dec2-m1": {
+   "prompt": "You remembered the lilies",
+   "speaker": "l-m1",
+   "wav_sha256": "73f73ca449dc36973d532090027c9385780d189f469d5a9e13e9f0d3c1a5f146",
+   "labels_sha256": "f350493af4ea674a0b735befe4a9f9a8f9ce8636de1f77f1bd3b342017e61c34",
+   "seconds": 1.7445,
+   "points": [
+    0.550032,
+    0.989599
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "l-dec2-m2": {
+   "prompt": "You remembered the lilies",
+   "speaker": "l-m2",
+   "wav_sha256": "140071dacf5e6da9d22c6eb16bcdc4ca99df7aa3502132acb7489f213bf393d4",
+   "labels_sha256": "b76788546edc0942e0c2d88cff110994d9c73af8f930e0e9f32f313c48e8a622",
+   "seconds": 1.381125,
+   "points": [
+    0.430137,
+    0.824706
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "l-dec2-m3": {
+   "prompt": "You remembered the lilies",
+   "speaker": "l-m3",
+   "wav_sha256": "3567002537795045199e967542bc63e40cf00aa89e48579cff6c2521c9561a81",
+   "labels_sha256": "088ffa12036b0ecea6e65cdb9e77a2a13053bdeeda93a7822cb4482bb84d2029",
+   "seconds": 1.3188125,
+   "points": [
+    0.364379,
+    0.776938
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "l-dec3-f1": {
+   "prompt": "We arrived in a limo",
+   "speaker": "l-f1",
+   "wav_sha256": "a9e3d7637e58d0f3be2b15cc7b43df9e39a82935765b16e37537b871dd17318f",
+   "labels_sha256": "ef81339069d990a05b411939e2da8c750bd7b43f4d3961a7cdd5530e75c1363a",
+   "seconds": 1.3395625,
+   "points": [
+    0.440532,
+    0.909273
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "l-dec3-f2": {
+   "prompt": "We arrived in a limo",
+   "speaker": "l-f2",
+   "wav_sha256": "b1435b1e74a12d41e37530f28f1d158523273c6d1bfa818c9b6861cc10637ff0",
+   "labels_sha256": "2a14d57295da6332081ad1c7feecdcab2b7a5dad9c310777ce28efb8fce9caeb",
+   "seconds": 1.54725,
+   "points": [
+    0.12463,
+    0.425564,
+    1.002193
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "l-dec3-f3": {
+   "prompt": "We arrived in a limo",
+   "speaker": "l-f3",
+   "wav_sha256": "a3c4a6b0410a0dc2642848e94f99a2a3d6a485b3b90df812a209f70548ba5e2b",
+   "labels_sha256": "ac75e5853280f08ea9484de71af63da2345060a7b6badc10242c78d0dbd08f20",
+   "seconds": 1.58875,
+   "points": [
+    0.524556,
+    1.007919
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "l-dec3-m1": {
+   "prompt": "We arrived in a limo",
+   "speaker": "l-m1",
+   "wav_sha256": "daafe7d0455f2759c3bd70132c9a39ceb4c74e57a830d55eef96f116dee7ebbe",
+   "labels_sha256": "436f9a8ddaadcf7c7fb3c8ab4c452977e1828692a2c3e86315f812b79c9a6425",
+   "seconds": 1.5056875,
+   "points": [
+    0.502576,
+    0.961674
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "l-dec3-m2": {
+   "prompt": "We arrived in a limo",
+   "speaker": "l-m2",
+   "wav_sha256": "3f38be3b67713fbf9c10f0672aa871a409e4f6e2ad8b91837552930a48385c33",
+   "labels_sha256": "5eabacce4e662900bdf82800d63330ffcf77ff72c792c145ec91ec1f94e1751d",
+   "seconds": 1.3499375,
+   "points": [
+    0.457285,
+    0.908874
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "l-dec3-m3": {
+   "prompt": "We arrived in a limo",
+   "speaker": "l-m3",
+   "wav_sha256": "58b34b18870acc8c0c2fef39783c91959e5f970b85f447e739d428113add893c",
+   "labels_sha256": "b98e3f8298299d205d662b019171ecdc048fcac9fb62c93022269e2ff6213d0f",
+   "seconds": 1.4745,
+   "points": [
+    0.472942,
+    0.959432
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "l-dec4-f1": {
+   "prompt": "They are on the railings",
+   "speaker": "l-f1",
+   "wav_sha256": "1987238e8b0aa1cbd473b379b03dc95462a59a6f8a6eec37cac6d5a130189d1e",
+   "labels_sha256": "3a4445f27de40605d3d21ad7b5e2d70cdf2420d3131978a7e3e553fe5edb1a00",
+   "seconds": 1.2980625,
+   "points": [
+    0.164759,
+    0.614087
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "l-dec4-f2": {
+   "prompt": "They are on the railings",
+   "speaker": "l-f2",
+   "wav_sha256": "35933f8d3c7109e49085fcbbfeb3af6e2a67b1c4953f58a5267faf72268922db",
+   "labels_sha256": "20b743a73ca9dd628d041df96def9d0d2966e18082867ddccec037f1475e9cb4",
+   "seconds": 1.7756875,
+   "points": [
+    0.588061,
+    0.955194
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "l-dec4-f3": {
+   "prompt": "They are on the railings",
+   "speaker": "l-f3",
+   "wav_sha256": "33dd5b136653f4eec50ae8c314e5a7dc86756f5ef4c5c4806eff128a669e4770",
+   "labels_sha256": "d1c570cef3288ae251d7d4e266acbe357fde4896a4cb8253c1a2e3cb40b6e0bf",
+   "seconds": 1.599125,
+   "points": [
+    0.28886,
+    0.787223
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "l-dec4-m1": {
+   "prompt": "They are on the railings",
+   "speaker": "l-m1",
+   "wav_sha256": "425a501e91762df7f54e6485dfa0112787ba1d8acee05e3fb59c1cc570d19888",
+   "labels_sha256": "be6ddf0065ed34e20f16f915c8ab057214a766f9f968fe086d1d0a0029292a38",
+   "seconds": 1.401875,
+   "points": [
+    0.284672,
+    0.787481
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "l-dec4-m2": {
+   "prompt": "They are on the railings",
+   "speaker": "l-m2",
+   "wav_sha256": "7771250fe81bd0727ee0c0daa6ebbbd94a04a285034ec30dc0f3efe5fe88d844",
+   "labels_sha256": "36fd75cc27745d7b29ffabfde6e1562a2b61376faa8d5d279c4537d9914a830d",
+   "seconds": 1.3810625,
+   "points": [
+    0.215889,
+    0.66577
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "l-dec4-m3": {
+   "prompt": "They are on the railings",
+   "speaker": "l-m3",
+   "wav_sha256": "a610bd30c8cbe682244f8601c5c2972a3768e91bca41a74ea7d6b654d28f4765",
+   "labels_sha256": "1e1f0a26bcdeb2f5eec5cc6fd255bd52cd89085a27af22c39da458391f9dba8f",
+   "seconds": 1.2253125,
+   "points": [
+    0.192948,
+    0.622624
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "l-dec5-f1": {
+   "prompt": "We were in yellow",
+   "speaker": "l-f1",
+   "wav_sha256": "bf8e7b425a58a7cc1d06b5609dcecfc5991e1c480fa4c98c750e33ddac3b5e31",
+   "labels_sha256": "3aeba00774bc4efcd068115077bfabaad9ccf64d9f186345a6b94756b9ccfef8",
+   "seconds": 1.4641875,
+   "points": [
+    0.328848,
+    0.747438
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "l-dec5-f2": {
+   "prompt": "We were in yellow",
+   "speaker": "l-f2",
+   "wav_sha256": "2b532d2a9ac2d848eab05cb7dbf09f3608ae0e2d0ecc6c989346f959cef6359d",
+   "labels_sha256": "2e70d4c042e09052a2b745ee2c289ab1a5a496268a5dd19dd0d7b2fa8c34ff21",
+   "seconds": 1.4849375,
+   "points": [
+    0.889567
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "l-dec5-f3": {
+   "prompt": "We were in yellow",
+   "speaker": "l-f3",
+   "wav_sha256": "eb5393e83042296015eef41a52562eccf2249e44ea759437e68747f28fd1ae77",
+   "labels_sha256": "37ad2065b3b8f79875a7f9af76fc1f744c0ecf69b210c82e8a2b01a80d75d821",
+   "seconds": 1.152625,
+   "points": [
+    0.208447,
+    0.687737
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "l-dec5-m1": {
+   "prompt": "We were in yellow",
+   "speaker": "l-m1",
+   "wav_sha256": "8678eeaef750c1d18f1382fdf63492797f5f30d313aaf1115500e8e07ff4bc42",
+   "labels_sha256": "4d4325a09afd429bd640d00e4178cf9fc832ee4b9f083ad0ad9c73f6f81f6c65",
+   "seconds": 1.266875,
+   "points": [
+    0.25803,
+    0.686123
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "l-dec5-m2": {
+   "prompt": "We were in yellow",
+   "speaker": "l-m2",
+   "wav_sha256": "5016954ebee6c2f5f12f27a421ecccf1b76d575bd8a2413f2bcc9311ed616c03",
+   "labels_sha256": "d9a7cd3dc9c211009cd523fc5ff6f1e36ddfe8157c658c09c0bf7927de67260c",
+   "seconds": 1.287625,
+   "points": [
+    0.274324,
+    0.788142
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "l-dec5-m3": {
+   "prompt": "We were in yellow",
+   "speaker": "l-m3",
+   "wav_sha256": "72c40f0dc131eb54c6bd2e52552621ba99fa413da6aee92418c32a06e6d1d809",
+   "labels_sha256": "7c626c6f313129e680999ecbe51a761bae0f90676c8c91c19dc38e6a7f586c41",
+   "seconds": 1.090375,
+   "points": [
+    0.208994,
+    0.601103
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "l-dec6-f1": {
+   "prompt": "He is on the lilo",
+   "speaker": "l-f1",
+   "wav_sha256": "f908957d1b3f7532b89c3c2cd7a86953b6d3b349899402fcaf4d7156b1357bb0",
+   "labels_sha256": "ecb31ba4ae64aaad853a6e8dac7d974d6f7f9eafd454c068f433cf51966c5b00",
+   "seconds": 1.246125,
+   "points": [
+    0.314133,
+    0.770924
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "l-dec6-f2": {
+   "prompt": "He is on the lilo",
+   "speaker": "l-f2",
+   "wav_sha256": "ed8b207807bf7c86f2c379e21c02a6104d106723a6eb7b7453d43b12cd649e25",
+   "labels_sha256": "ed22ec03d22663d91dc27c72c08043d2136b22fe2d02fbed572ab714bddbff58",
+   "seconds": 1.6718125,
+   "points": [
+    0.3817,
+    0.998356
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "l-dec6-f3": {
+   "prompt": "He is on the lilo",
+   "speaker": "l-f3",
+   "wav_sha256": "4e9af14c33bf825e9f049cfb348f82950b1190d8ff22103d8977b1620f08d625",
+   "labels_sha256": "806bb292cef5340d31bb422c18842ed59712086a11ca8742743744fbc5f54ab6",
+   "seconds": 1.50575,
+   "points": [
+    0.390896,
+    0.861002
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "l-dec6-m1": {
+   "prompt": "He is on the lilo",
+   "speaker": "l-m1",
+   "wav_sha256": "c9afc6ce5980134edd44cd43466affb21c0f277e82aacc2a9b16af85e6294358",
+   "labels_sha256": "5c030c1f668ac896071a61f5d715300f672d18ca1b336538a42c0aec1ee88b4f",
+   "seconds": 1.2045625,
+   "points": [
+    0.35682,
+    0.652712
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "l-dec6-m2": {
+   "prompt": "He is on the lilo",
+   "speaker": "l-m2",
+   "wav_sha256": "b6ffd242adc4dd0ddbcb3df7fff4ba83bc25f67b072aa0412308db6511510ef4",
+   "labels_sha256": "edf860f208eacca521bd9ac8714d2ce0f1c3d5b0d1b240c01f2ba8e2eabcb59c",
+   "seconds": 1.287625,
+   "points": [
+    0.260779,
+    0.718051
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "l-dec6-m3": {
+   "prompt": "He is on the lilo",
+   "speaker": "l-m3",
+   "wav_sha256": "dcdaba70553f0e75d1bec5ab806fc83101243e21aad7e0aee33a4c278f500da7",
+   "labels_sha256": "526e511bb42bf4b5a2bfee468a10ea91edd5836978c5daeeb65c09e4cf4c1b6a",
+   "seconds": 1.0695625,
+   "points": [
+    0.354522,
+    0.582986
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "l-dec7-f1": {
+   "prompt": "You are feeling mellow",
+   "speaker": "l-f1",
+   "wav_sha256": "e4d9833ce2d179a305ba46900289448ace415ff6308efd93de2270bbe54ff235",
+   "labels_sha256": "10911e86e5efe7dbd2665320c29ce1c1e000221723a777bac23cbb6232dbdde0",
+   "seconds": 1.3395625,
+   "points": [
+    0.210435,
+    0.492456,
+    0.840153
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "l-dec7-f2": {
+   "prompt": "You are feeling mellow",
+   "speaker": "l-f2",
+   "wav_sha256": "c207ac64bb8f09da2b41da701cc6a2d569475ba4bebea33c9a0b050c0f7e7092",
+   "labels_sha256": "96ccc1096eb19eaca4a82cc73b11f0435cc67408b6703eb40c965f7c2a0cc1fb",
+   "seconds": 1.4226875,
+   "points": [
+    0.579989,
+    0.997195
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "l-dec7-f3": {
+   "prompt": "You are feeling mellow",
+   "speaker": "l-f3",
+   "wav_sha256": "d2e2063668ffa9e7b8065ccb542813b5f3fc79fb1f81bc19d51eb55d51cc0c7e",
+   "labels_sha256": "c7e7a93b21d9dfe1cd432ac55e8ba70a75e49650b0d6ea5d905757cfe68621d4",
+   "seconds": 1.433,
+   "points": [
+    0.272098,
+    0.590373,
+    0.908648
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "l-dec7-m1": {
+   "prompt": "You are feeling mellow",
+   "speaker": "l-m1",
+   "wav_sha256": "ca66d6135728218b79f90d2697148f8dfb2840e6f44a484440c796361b33592a",
+   "labels_sha256": "0c2e9df5bb443cdc547552b8eb303f009542058f112c7251227c4a708f364cd3",
+   "seconds": 1.41225,
+   "points": [
+    0.253913,
+    0.846513
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "l-dec7-m2": {
+   "prompt": "You are feeling mellow",
+   "speaker": "l-m2",
+   "wav_sha256": "1410b0b66c9f4704cf1d1c339dcd40b0c610943aa2b046d983869b6fc6df3653",
+   "labels_sha256": "db403b75fc4935e2840574eac8d1a051bb01d258579d7aa6f7ce20fd90d40d0c",
+   "seconds": 1.3915,
+   "points": [
+    0.213829,
+    0.86953
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "l-dec7-m3": {
+   "prompt": "You are feeling mellow",
+   "speaker": "l-m3",
+   "wav_sha256": "750defad62eb17d176905d42737e264a8b851e1c43844c49cf50f47cd5aa6ff0",
+   "labels_sha256": "7ecef6d51b027f26bab093670d53a383e8777a9cce958965a1564984e811b759",
+   "seconds": 1.3188125,
+   "points": [
+    0.166803,
+    0.724944
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "l-dec8-f1": {
+   "prompt": "We were lying",
+   "speaker": "l-f1",
+   "wav_sha256": "88bd42903f03e60c42eae1e1281d42db9b8b17e548997f1c4a6fe8776fa60c41",
+   "labels_sha256": "59cf585e85f58aa33d7c39b400460907829d840bac3c27743681e11a1be9075c",
+   "seconds": 0.996875,
+   "points": [
+    0.231983,
+    0.538672
+   ],
+   "rows": 4,
+   "exclusion": ""
+  },
+  "l-dec8-f2": {
+   "prompt": "We were lying",
+   "speaker": "l-f2",
+   "wav_sha256": "c931431e6b4af67125330812f18c1f4753a58b405f0e6ab95edf818aae931219",
+   "labels_sha256": "62c042b103ef740d44758e40d102f97a018e0a46a64956f3d3c801f6515ab10e",
+   "seconds": 1.2356875,
+   "points": [
+    0.282051,
+    0.627977
+   ],
+   "rows": 4,
+   "exclusion": ""
+  },
+  "l-dec8-f3": {
+   "prompt": "We were lying",
+   "speaker": "l-f3",
+   "wav_sha256": "8d9e4cda3eb11aaa5a6b28a253ea3afbbc96736c570a03a4847d496983e4d9cd",
+   "labels_sha256": "db23f66c30b3925578ac4e6e95865c6216480fd8d15f57acea63eba0e63804ce",
+   "seconds": 1.1215,
+   "points": [
+    0.274224,
+    0.646734
+   ],
+   "rows": 4,
+   "exclusion": ""
+  },
+  "l-dec8-m1": {
+   "prompt": "We were lying",
+   "speaker": "l-m1",
+   "wav_sha256": "2e71e8482ed33d7854fe77a94131b08d097e027969edffcec8203ffab1a31bb7",
+   "labels_sha256": "0c886178267b405d3b6e785a9cd2c69a349b6333257f75893c031bb50894e723",
+   "seconds": 1.14225,
+   "points": [
+    0.643131
+   ],
+   "rows": 4,
+   "exclusion": ""
+  },
+  "l-dec8-m2": {
+   "prompt": "We were lying",
+   "speaker": "l-m2",
+   "wav_sha256": "a5678a03f6cf5f3aa64b4944dcc84f74e477cc2530a8a722978a0e33592d15bd",
+   "labels_sha256": "6fefcb812bbf42ded6c2af299511c202e6567246b978e3e8eceeb2f157dc8384",
+   "seconds": 1.0176875,
+   "points": [
+    0.239775,
+    0.551937
+   ],
+   "rows": 4,
+   "exclusion": ""
+  },
+  "l-dec8-m3": {
+   "prompt": "We were lying",
+   "speaker": "l-m3",
+   "wav_sha256": "27c041c70e045a9098a130aa1c5342ecf9cbc3cf2672cc3ff8e1ed73b53e8958",
+   "labels_sha256": "ceb13b806aad2aadfe2c1fccae9de327dcd76ce608b06bc65fe986be47a138ef",
+   "seconds": 1.0280625,
+   "points": [
+    0.205281,
+    0.439174
+   ],
+   "rows": 4,
+   "exclusion": ""
+  },
+  "l-dqu1-f1": {
+   "prompt": "He is on the lilo",
+   "speaker": "l-f1",
+   "wav_sha256": "3e326249969303970d65ffda1dade16f276c1ca6d81666bc8334195b22e5d3cc",
+   "labels_sha256": "a43d48bc393214276d5bd66f832b053380fec017a6925d4e710dc548a1326439",
+   "seconds": 1.23575,
+   "points": [
+    0.244465,
+    0.686666
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "l-dqu1-f2": {
+   "prompt": "He is on the lilo",
+   "speaker": "l-f2",
+   "wav_sha256": "0772315cca6c1d6d36f18db1ad05040cd09e379c42243b1877614fb0836bc238",
+   "labels_sha256": "44a13fe9748c278ce83cd0531d2e5c2f6d7df6df0bf0d32c82bf7520188798a5",
+   "seconds": 1.6095625,
+   "points": [
+    0.304918,
+    0.888664
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "l-dqu1-f3": {
+   "prompt": "He is on the lilo",
+   "speaker": "l-f3",
+   "wav_sha256": "fbe36feb41b5b8f9a4d730e9780d6d70f6828af5fd9a66b242eca9b0b66a343e",
+   "labels_sha256": "6fe2fbba8e9e0942b3a5c57a123f95abc6d6b29bebd6d1d5a11f1bc0b92e311d",
+   "seconds": 1.3395625,
+   "points": [
+    0.345651,
+    0.768682
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "l-dqu1-m1": {
+   "prompt": "He is on the lilo",
+   "speaker": "l-m1",
+   "wav_sha256": "26bab1f5c68f77f77465bf9e578e33807e7be1d1c89a54caeadf045c22051d81",
+   "labels_sha256": "43c62a6a3a4aa70e1272285e661c6e9e1f0055bf2d481324f3c91327ef8c43f9",
+   "seconds": 1.3188125,
+   "points": [
+    0.335228,
+    0.782724
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "l-dqu1-m2": {
+   "prompt": "He is on the lilo",
+   "speaker": "l-m2",
+   "wav_sha256": "7186c0ee4d87bb8bafdbb4069fc9b9292e8324a1b7fc346c44c0585096e3aeb3",
+   "labels_sha256": "6617eb43345f6cfbdd37ede280a6f450613a34941d46615d943bc8e2bcaedefa",
+   "seconds": 1.2565,
+   "points": [
+    0.261165,
+    0.725236
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "l-dqu1-m3": {
+   "prompt": "He is on the lilo",
+   "speaker": "l-m3",
+   "wav_sha256": "751b25abc3b561ff9f9841a08e900975e836e18dc081d2fbb38d61ceedd9e0e6",
+   "labels_sha256": "1d6bbad4806bd288d8d5145f4877f2721a7c9417bd0e28d0af5d9f93ae5472b6",
+   "seconds": 1.225375,
+   "points": [
+    0.581956
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "l-dqu2-f1": {
+   "prompt": "You remembered the lilies",
+   "speaker": "l-f1",
+   "wav_sha256": "2d98c6f93d266200f87cbd864983d916f70ae65d056dc69dff767b1cdfbcf643",
+   "labels_sha256": "98447ac3828b29a16b8f978e4c28d9a81c47f6cb4b04cc39eb6c43d152a4d2e6",
+   "seconds": 1.5680625,
+   "points": [
+    0.830035
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "l-dqu2-f2": {
+   "prompt": "You remembered the lilies",
+   "speaker": "l-f2",
+   "wav_sha256": "73ad8160dd4dbd904e1a376254fbc0b98b464471a6c757fb9c50b8d8e0a57a76",
+   "labels_sha256": "7218a117c5e527f89ccf5b7630bb789eb345df35b3be3de9ac843fe5fca3d4f3",
+   "seconds": 1.6406875,
+   "points": [
+    0.503453,
+    1.030538
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "l-dqu2-f3": {
+   "prompt": "You remembered the lilies",
+   "speaker": "l-f3",
+   "wav_sha256": "f6ec0bc345ef078072d33cd5f22cd681ab08ea08d34fbc47f8dbdbbe6e8f9d1f",
+   "labels_sha256": "1df69d7c2a0081e29f2bd5073c1c11bfc220943444084f32a9397aa5c8c1fc8c",
+   "seconds": 1.516125,
+   "points": [
+    0.380622,
+    0.841567
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "l-dqu2-m1": {
+   "prompt": "You remembered the lilies",
+   "speaker": "l-m1",
+   "wav_sha256": "75de3d02bd6a97177d5281b5623944b85da626e8d9fb0e2753a38bfff9038c38",
+   "labels_sha256": "5fcdf97bb4b36e2bbcf5192ab27736687dd0482061a29213c2ee44cf0d257281",
+   "seconds": 1.3706875,
+   "points": [
+    0.355849,
+    0.794465
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "l-dqu2-m2": {
+   "prompt": "You remembered the lilies",
+   "speaker": "l-m2",
+   "wav_sha256": "61fcda9b39fd44a44003371cd8f2de33c2dcdcf9974e2e1251dc5453b6bb21a1",
+   "labels_sha256": "2ba52bb27a34fbc5d3f50a75869446e6c89de98e0426846d9d1010f3c29ff8bb",
+   "seconds": 1.3915,
+   "points": [
+    0.397519,
+    0.813517
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "l-dqu2-m3": {
+   "prompt": "You remembered the lilies",
+   "speaker": "l-m3",
+   "wav_sha256": "38a7ce2e1b07465fe16c8b8aa67a5be06c444c52b8aba6358e584750f889f587",
+   "labels_sha256": "f59cbede9e8cfb1834c64ee8ba46ea28706f434cf5f202986de2b499016d0d9f",
+   "seconds": 1.1734375,
+   "points": [
+    0.375192,
+    0.688435
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "l-dqu3-f1": {
+   "prompt": "You live in Ealing",
+   "speaker": "l-f1",
+   "wav_sha256": "e6bbf7f472857e69cecd53f35cd3b56d4e7d3f516dfa87258b678bec0e32f43d",
+   "labels_sha256": "38a80bbb6b7172057b4dde075ab15af89bda6f6d445da2805ac5725390227c18",
+   "seconds": 1.0591875,
+   "points": [
+    0.322024,
+    0.569066
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "l-dqu3-f2": {
+   "prompt": "You live in Ealing",
+   "speaker": "l-f2",
+   "wav_sha256": "0151cf8fea6e9cb3711a99bcea6b5ba56c382ac8980b4fdcc5f9d5b1829a9c3d",
+   "labels_sha256": "013dfc0e6e3a3d065e404f3b4b5f67fbea4a18727a6da0fc061388b8553d6975",
+   "seconds": 1.54725,
+   "points": [
+    0.382934,
+    0.721732
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "l-dqu3-f3": {
+   "prompt": "You live in Ealing",
+   "speaker": "l-f3",
+   "wav_sha256": "ddc477ec1fb7da5a4047d747b92e5dc930a2f9d36296ff56bedc99478ea77a80",
+   "labels_sha256": "e74ddd7a8f4614b975e5dfc663d6001f6f2ce746000fadd3b8153e08c80b866f",
+   "seconds": 1.308375,
+   "points": [
+    0.418909,
+    0.760471
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "l-dqu3-m1": {
+   "prompt": "You live in Ealing",
+   "speaker": "l-m1",
+   "wav_sha256": "1822e261b3c99a457e061a3b0729d0bbf79bbf40bc7e9b95c220bd46e34eabed",
+   "labels_sha256": "f5227f56f5e051792ab3355b5cae1ac2d0ae2c8cb81cc5d52299c7d00425857f",
+   "seconds": 1.3706875,
+   "points": [
+    0.34821,
+    0.718555
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "l-dqu3-m2": {
+   "prompt": "You live in Ealing",
+   "speaker": "l-m2",
+   "wav_sha256": "9d07b79813d07d55be24ffc5d20bc05e3b30ed6d6ffdedb7058b571198ce12e9",
+   "labels_sha256": "f2bdc1102f3e085985c10e2184333e9c240afc1bf4c2bea63555df7c0ee7b67e",
+   "seconds": 1.3499375,
+   "points": [
+    0.412516,
+    0.735636
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "l-dqu3-m3": {
+   "prompt": "You live in Ealing",
+   "speaker": "l-m3",
+   "wav_sha256": "e22a32f7d25b512438ab14dc85cd126bd80d6dd293b69b96c58c61603230727a",
+   "labels_sha256": "be578ff7c112a96234d8882298f33817e3fc5b8ed4601453e9d6e85e11d2dee3",
+   "seconds": 1.173375,
+   "points": [
+    0.567822
+   ],
+   "rows": 5,
+   "exclusion": ""
+  },
+  "l-whq1-f1": {
+   "prompt": "Where is the manual",
+   "speaker": "l-f1",
+   "wav_sha256": "57dce4371367aca242cbfce82bc4a2c1bff10ef63d05e04502966759763d70d0",
+   "labels_sha256": "f79cfd2f5017e6d27bbccaccf9dd1f013b4e36e40d40c7d776d762241868adfb",
+   "seconds": 1.266875,
+   "points": [
+    0.248652,
+    0.652559
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "l-whq1-f2": {
+   "prompt": "Where is the manual",
+   "speaker": "l-f2",
+   "wav_sha256": "34dd73561f00c67419cf6b88f35c3cee9e3af6e31f9c572c140f32a5a8fe23e3",
+   "labels_sha256": "edcbbe2e69d1111d89563a1ffee8ba15e6a0f097071a2b89998e60bae7b81c81",
+   "seconds": 1.54725,
+   "points": [
+    0.45509,
+    0.78018
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "l-whq1-f3": {
+   "prompt": "Where is the manual",
+   "speaker": "l-f3",
+   "wav_sha256": "066f9eb62a7de9bbf873bc16f3ab371e41ef1e2fb08b622739662fd5ac7f3462",
+   "labels_sha256": "e3b69e8e5dcec6e534f0eb82ddb0ff64fcee3011e7d8d5e4003cae61515f822c",
+   "seconds": 1.381125,
+   "points": [
+    0.24647,
+    0.693798
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "l-whq1-m1": {
+   "prompt": "Where is the manual",
+   "speaker": "l-m1",
+   "wav_sha256": "8bf26ad96234bea3f46b20cd49c9494a2171920dd5d531aa796d48a061f63f98",
+   "labels_sha256": "2ee768956250dff3ccc985b98da9ad99962a9c62a57c9037978f1a734c23f4e0",
+   "seconds": 1.266875,
+   "points": [
+    0.284471,
+    0.688931
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "l-whq1-m2": {
+   "prompt": "Where is the manual",
+   "speaker": "l-m2",
+   "wav_sha256": "e37dd7dd166d0e465233008752906d18c04b115d709f55540fcfbd8dc6fae9cc",
+   "labels_sha256": "7eb000feeb37c9d3df21e524a30e37153164688a6e3805da0345e306208f4830",
+   "seconds": 1.131875,
+   "points": [
+    0.280276,
+    0.6646
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "l-whq1-m3": {
+   "prompt": "Where is the manual",
+   "speaker": "l-m3",
+   "wav_sha256": "ff3c581e5e60feab26b828aa1804d628622c412ad689fddc5957ecc1d53cc718",
+   "labels_sha256": "0846bdb0e768be409680dde48e095fbeb82b948ab4d886deb6665ba0e59715ef",
+   "seconds": 1.0488125,
+   "points": [
+    0.209995,
+    0.493582
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "l-whq2-f1": {
+   "prompt": "When will you be in Ealing",
+   "speaker": "l-f1",
+   "wav_sha256": "9114495d80cfe64bef7e7483682f464b3f6e14484bd5ee2b3edf441423632f67",
+   "labels_sha256": "eada2c84ad1f65538197b35a1c3d14cf55f3406591a52698ba21cb34448b12e6",
+   "seconds": 1.536875,
+   "points": [
+    0.164738,
+    0.919924
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "l-whq2-f2": {
+   "prompt": "When will you be in Ealing",
+   "speaker": "l-f2",
+   "wav_sha256": "6b779e5abb93cd38c86b8540b3e8d5cfe5be8607c2ded55c29d363a30f64da75",
+   "labels_sha256": "19742d8f0503146f2fbc2577c311d6bd43ec1813c784648400a47e7549d4c008",
+   "seconds": 2.5545,
+   "points": [
+    0.269603,
+    1.954597
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "l-whq2-f3": {
+   "prompt": "When will you be in Ealing",
+   "speaker": "l-f3",
+   "wav_sha256": "9ed5eeed96333cdc989350e0e8b8becf0d4ce128194831181bae3bce8f776c27",
+   "labels_sha256": "87b296bc6a17ece94c1aacf5fa230dba3fa7bde107dff41288b771fde0f48f30",
+   "seconds": 1.4641875,
+   "points": [
+    0.205608,
+    0.932298
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "l-whq2-m1": {
+   "prompt": "When will you be in Ealing",
+   "speaker": "l-m1",
+   "wav_sha256": "afe4a71c554332a4a537de35437e24f1b63dabe862332d46242aff47b8417c28",
+   "labels_sha256": "49e8350d0b1e7d00b670433dcd9fc63dbe011d00973ff9d5cf172a8d64e7ce8a",
+   "seconds": 1.422625,
+   "points": [
+    0.261921,
+    0.918709
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "l-whq2-m2": {
+   "prompt": "When will you be in Ealing",
+   "speaker": "l-m2",
+   "wav_sha256": "0ccd9968f087ce7f575fb0d8b8fe097e4c0d181968613892542bed4c8afe3427",
+   "labels_sha256": "a53f53b45811099d15ec41f67740630a491e77ab660568a657140ddfe6595db0",
+   "seconds": 1.41225,
+   "points": [
+    0.2302,
+    0.906685
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "l-whq2-m3": {
+   "prompt": "When will you be in Ealing",
+   "speaker": "l-m3",
+   "wav_sha256": "8520a451b196ed93d22e28485f39e89072b9c1391209be5df2768511d568bc95",
+   "labels_sha256": "d48bead3da02936fe02115d3809f83f86db779eb5c435eb74e8f5a1f1c79fa36",
+   "seconds": 1.37075,
+   "points": [
+    0.248296,
+    0.896438
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "l-whq3-f1": {
+   "prompt": "Why are we in a limo",
+   "speaker": "l-f1",
+   "wav_sha256": "93c60edbe78e82cd8fed4dd494daae0adebc84b208b1f23ade78bc6b61fdbba7",
+   "labels_sha256": "f944e29b5b231589283d0de07ecb9d59730b6ace0ac2b962bb9e1951ff6bce58",
+   "seconds": 1.568,
+   "points": [
+    0.249561,
+    0.837673
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "l-whq3-f2": {
+   "prompt": "Why are we in a limo",
+   "speaker": "l-f2",
+   "wav_sha256": "4d58f5945b1e87446247af0467ceec8db78c5d993514864f2b4214a7a22d2670",
+   "labels_sha256": "904fa4039fad94d583a4635b98d921d7b7a6990ae5efaf50fc11bfc4027d431b",
+   "seconds": 1.5888125,
+   "points": [
+    0.243274,
+    1.067788
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "l-whq3-f3": {
+   "prompt": "Why are we in a limo",
+   "speaker": "l-f3",
+   "wav_sha256": "89463e15fa5e7354f4c12db774af45be587cfcff3875a1ba12717108c74308c8",
+   "labels_sha256": "ea52984e980844585e877e6aaba0ddb72d8183ddf6e849f5f218c8fc64213cc0",
+   "seconds": 1.422625,
+   "points": [
+    0.297033,
+    0.908384
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "l-whq3-m1": {
+   "prompt": "Why are we in a limo",
+   "speaker": "l-m1",
+   "wav_sha256": "47fe83a73f7a9a245ede16483eb9db038566db4f2190b6cdf49e750ae1eb9c84",
+   "labels_sha256": "952a8c745215daff64f8a2f3d3b627b418f9e9162f609ac2218d35010593ae66",
+   "seconds": 1.401875,
+   "points": [
+    0.277337,
+    0.859484
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "l-whq3-m2": {
+   "prompt": "Why are we in a limo",
+   "speaker": "l-m2",
+   "wav_sha256": "6f1157ad6027c79fe8914a06849324405d0b765d5f3fed38c3257e4db13e65e4",
+   "labels_sha256": "60c938b4d92c9cbc128d9ff77b981d590e7345416a822bfa16e9feebd9d7b0be",
+   "seconds": 1.516125,
+   "points": [
+    0.235988,
+    1.039889
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "l-whq3-m3": {
+   "prompt": "Why are we in a limo",
+   "speaker": "l-m3",
+   "wav_sha256": "e8061fb9550edd28176c3af44c0bd64ffcbbe308bc34b50625acbdb1ee806ea4",
+   "labels_sha256": "ea4e29f7b8eb16720d91e1b10776121fb4f1b22a6b65003023a7c5db85e44385",
+   "seconds": 1.287625,
+   "points": [
+    0.204342,
+    0.672393
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "l-yno1-f1": {
+   "prompt": "May I lean on the railings",
+   "speaker": "l-f1",
+   "wav_sha256": "9099d33d7ecd10f2d1838d3d07e205e3868c04e363aa30ed885b2d775fc070d7",
+   "labels_sha256": "6715c6eea71bcfd55da27af69e2e7eebd3f3d88a2effc65bd1312ebea1ee9fc7",
+   "seconds": 1.72375,
+   "points": [
+    0.22473,
+    0.965517
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "l-yno1-f2": {
+   "prompt": "May I lean on the railings",
+   "speaker": "l-f2",
+   "wav_sha256": "b67b57cc05f6304790ad0885682ef7a7de21dcc86eccaad665acee168ed030ac",
+   "labels_sha256": "738e46be16b7c68d192d58b2300af68fb1d3e3792b8d09bb286301ccc9d10321",
+   "seconds": 2.0871875,
+   "points": [
+    0.347955,
+    0.798773,
+    1.362295
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "l-yno1-f3": {
+   "prompt": "May I lean on the railings",
+   "speaker": "l-f3",
+   "wav_sha256": "010f87780a26f3b3fca3e2b643dd183b1d747639bf9f8b2dd22ffe98ac3dfdeb",
+   "labels_sha256": "2e35fa36ba288f6b4ffea18d1dcba9f491e80e45e9d331dde93b46b09c3e6f69",
+   "seconds": 1.72375,
+   "points": [
+    0.204641,
+    0.669202,
+    0.957984
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "l-yno1-m1": {
+   "prompt": "May I lean on the railings",
+   "speaker": "l-m1",
+   "wav_sha256": "dbc550edbe68b14b01da2d5c4b8d263d1b757980a8ff1d4251804f6a5cb019b1",
+   "labels_sha256": "61d4d07114f3347c98956be7b40279a3266d7e4d58f9929b4f669ac9216a404a",
+   "seconds": 1.5991875,
+   "points": [
+    0.226272,
+    0.97582
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "l-yno1-m2": {
+   "prompt": "May I lean on the railings",
+   "speaker": "l-m2",
+   "wav_sha256": "5d82b926e852b73717c10a664fc0e9376e0a9a7854a1d3bd28bd5f7a770f8328",
+   "labels_sha256": "086ebdcd95c5823282d3a9a1500409a78d27059ec3b51acadeb3941a3fec49dd",
+   "seconds": 1.6303125,
+   "points": [
+    0.208904,
+    0.538669,
+    0.941091
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "l-yno1-m3": {
+   "prompt": "May I lean on the railings",
+   "speaker": "l-m3",
+   "wav_sha256": "3dc4a95a86dd4b072cd8418ff836c7d64b41936bd2d617f0f3ee5dc871c8be09",
+   "labels_sha256": "63130aca7a94c8c42aa1d7c02269e81aa8b3abf4ba586680ef6ebb08d26e4265",
+   "seconds": 1.3291875,
+   "points": [
+    0.402442,
+    0.758966
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "l-yno2-f1": {
+   "prompt": "May I leave the meal early",
+   "speaker": "l-f1",
+   "wav_sha256": "77d887fc097066630902d6b220062c6edc3ea14738c0113aa3818f42fe4da64d",
+   "labels_sha256": "58821ffde2b090967e3149fd68f2aaeb4ca0728237ad6d1d4310087de7dc036a",
+   "seconds": 1.4953125,
+   "points": [
+    0.175131,
+    0.888859
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "l-yno2-f2": {
+   "prompt": "May I leave the meal early",
+   "speaker": "l-f2",
+   "wav_sha256": "d3438202c6c7d653b927a478078ac2854a8bbe0c959cd7b9ef77e20c3dcf4578",
+   "labels_sha256": "8807165760b8f03c382c0d2fe7699458212ffaa314480ae151518250d70951e0",
+   "seconds": 1.7860625,
+   "points": [
+    0.136364,
+    1.025667,
+    1.301299
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "l-yno2-f3": {
+   "prompt": "May I leave the meal early",
+   "speaker": "l-f3",
+   "wav_sha256": "e771fd8407e5f6fd1b90ade950443eb2e3651835f98b4340f29800ee6bd560a6",
+   "labels_sha256": "bd9862007311e606e8ae8192ea4f7d5bb13f8ff0a68c8aee8dcb23406d2da966",
+   "seconds": 1.754875,
+   "points": [
+    0.287432,
+    0.94936,
+    1.204931
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "l-yno2-m1": {
+   "prompt": "May I leave the meal early",
+   "speaker": "l-m1",
+   "wav_sha256": "72e859ef11765fd896c8a89f34c7b3b3e100bbde8ab6461ab9dfbe8cac85ba29",
+   "labels_sha256": "d490fa6ae84857fe26eff14068a3fea0ac61c5377aabb804d930a21ea389fbfa",
+   "seconds": 1.692625,
+   "points": [
+    0.37513,
+    0.893566,
+    1.162753
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "l-yno2-m2": {
+   "prompt": "May I leave the meal early",
+   "speaker": "l-m2",
+   "wav_sha256": "2b4c39cae36452ca0140233c2d444dfa9bf7432e0413231f49f05ac8b8afe924",
+   "labels_sha256": "f4978d6472d1ecdb71289ddc9847699cea490b4eee006a825c220ffc9da74bfb",
+   "seconds": 1.6615,
+   "points": [
+    0.218213,
+    0.847306,
+    1.071301
+   ],
+   "rows": 0,
+   "exclusion": "prominence outside a unique aligned vowel"
+  },
+  "l-yno2-m3": {
+   "prompt": "May I leave the meal early",
+   "speaker": "l-m3",
+   "wav_sha256": "ddbfc5b8b1a10214f89d2534ce91e3e6bd410d915146026bec43aef07bf59ea5",
+   "labels_sha256": "bf57f56b39501ba758309eda5d8ea6c4fcaf6ddebe84965a9cb8ed8feeb43233",
+   "seconds": 1.495375,
+   "points": [
+    0.185702,
+    0.492609,
+    0.819245
+   ],
+   "rows": 7,
+   "exclusion": ""
+  },
+  "l-yno3-f1": {
+   "prompt": "Will you live in Ealing",
+   "speaker": "l-f1",
+   "wav_sha256": "25c343bf2ba0b518325d3da7c8d8445374d5e71fc565da337e503fa4ac0af750",
+   "labels_sha256": "97f094f75d652389dfdbe7c9d2980a0b30f1658c86cad48c1224daf35a2d7a6e",
+   "seconds": 1.173375,
+   "points": [
+    0.183305,
+    0.447555,
+    0.733826
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "l-yno3-f2": {
+   "prompt": "Will you live in Ealing",
+   "speaker": "l-f2",
+   "wav_sha256": "01d6328213ba08354e66ecddc4839f59fd86d44dc6bd355570f2271794adbb87",
+   "labels_sha256": "40be10239399cfb7ccc5a1542a929e4710eed2d6de845455f0beb2b07d8a3da1",
+   "seconds": 1.6406875,
+   "points": [
+    0.537227,
+    1.015681
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "l-yno3-f3": {
+   "prompt": "Will you live in Ealing",
+   "speaker": "l-f3",
+   "wav_sha256": "74e8b87dc13e929d5f8fad1562901037e2050699b504fa3de6b82422c3902b45",
+   "labels_sha256": "67e6d9801295d2ebb7287af356cece724d5cd7938c11a760914089261c13f499",
+   "seconds": 1.3915,
+   "points": [
+    0.250289,
+    0.874719
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "l-yno3-m1": {
+   "prompt": "Will you live in Ealing",
+   "speaker": "l-m1",
+   "wav_sha256": "0f336e74af20966db2287414084d2c09b4eb5052a174563aa1d0bc1909be2dca",
+   "labels_sha256": "d681b4821f77dd08a3d6bfb070f49ed512886de157589cf7c6e8f0c14e87d0af",
+   "seconds": 1.3084375,
+   "points": [
+    0.232578,
+    0.818
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "l-yno3-m2": {
+   "prompt": "Will you live in Ealing",
+   "speaker": "l-m2",
+   "wav_sha256": "80698bd65e558b181b1b040a0bc44b4231876dcc059c90323c7ad58edcdd0ac5",
+   "labels_sha256": "9e87ea822b2515e489fe61506509cc610fe96b8fdedeb7f698737b024df63be0",
+   "seconds": 1.1838125,
+   "points": [
+    0.223642,
+    0.768137
+   ],
+   "rows": 6,
+   "exclusion": ""
+  },
+  "l-yno3-m3": {
+   "prompt": "Will you live in Ealing",
+   "speaker": "l-m3",
+   "wav_sha256": "d9a2dbd5ed9503ac28102e09def4d4c91eb03c7ad87db9cc321b236fc06940e8",
+   "labels_sha256": "7535104c4b93bec24f9d2502bfbc3443dcb1e4d5edbdb5e25deb4fa091ec4340",
+   "seconds": 1.0799375,
+   "points": [
+    0.211439,
+    0.623692
+   ],
+   "rows": 6,
+   "exclusion": ""
+  }
+ }
+}
