@@ -1,0 +1,7 @@
+{
+  "classes": ["NONE", "S", "F"], "ignore_index": -100,
+  "mapping": {"S": "S", "FH": "F", "FL": "F", "FM": "F"},
+  "other_labels": "IGNORE",
+  "negative_source_label": "none",
+  "notes": "FR is fall-rise, RF rise-fall, DESC a descending-step symbol: excluded, not mapped to F. NONE only on explicit none nuclei or reviewed complete intervals."
+}

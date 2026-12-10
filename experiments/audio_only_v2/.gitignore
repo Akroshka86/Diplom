@@ -1,0 +1,6 @@
+__pycache__/
+results/*/
+checkpoints/*/
+reports/
+selections/
+*.lock

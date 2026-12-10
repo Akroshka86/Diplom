@@ -1,0 +1,15 @@
+{
+  "experiment": "oracle", "mode": "oracle", "architecture": "M3",
+  "features": "F4", "pooling": "center", "context": 0.3,
+  "frame_seconds": 0.02, "prediction_stride": 2, "target_radius": 0.04,
+  "width": 32, "hidden": 24, "attention_heads": 4, "dropout": 0.2,
+  "lr": 0.001, "max_epochs": 50, "patience": 7,
+  "batch_size": 32, "weight_decay": 0.001, "clip": 1.0,
+  "balance": "weights", "scheduler": "plateau", "scheduler_patience": 3,
+  "scheduler_factor": 0.5, "min_lr": 0.00001,
+  "max_windows_per_epoch": null, "amp": false,
+  "forest_trees": 150, "forest_min_leaf": 3,
+  "decoder_profile": "fixed", "selection_seed": 17,
+  "inner_folds": 3, "inner_fold": 0,
+  "bootstrap_repeats": 1000, "overfit_size": 150
+}

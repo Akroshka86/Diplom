@@ -1,0 +1,4 @@
+{
+  "description": "Merge source record IDs here if duplicate/continuation audio is discovered; exact PCM hashes are merged automatically. Near-duplicate screening in v1 is not proof of absence.",
+  "groups": []
+}

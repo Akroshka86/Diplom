@@ -1,0 +1,14 @@
+{
+  "execution": "User only. sweeps are dry-run unless --execute is present.",
+  "selection_seed": 17, "final_neural_seeds": [17,29,43], "outer_folds": [0,1,2,3,4],
+  "sequence": ["overfit and oracle", "pooling", "context", "training", "decoding and two_stage", "final", "features and optional wav2vec"],
+  "A_pooling": {"architectures":["M2","M3","M4"],"pooling":["mean","center","attention"],"context":0.3},
+  "B_context": {"architectures":["M2","M3","M4"],"context":[0.3,0.5,1.0,3.0],"other_settings":"from matching inner selection, otherwise fixed defaults"},
+  "C_training": {"lr":[0.003,0.001,0.0003],"max_epochs":50,"patience":7,"optimizer":"AdamW","scheduler":"ReduceLROnPlateau"},
+  "D_modes": ["oracle","detection"],
+  "E_decoding": "configs/decoders.json; redecode only saved inner probabilities",
+  "F_two_stage": ["detection","two_stage"],
+  "G_features": ["F1","F2","F3","F4"],
+  "M5": "explicit wav2vec study only; frozen existing encoder/cache",
+  "no_full_factorial_grid": true
+}

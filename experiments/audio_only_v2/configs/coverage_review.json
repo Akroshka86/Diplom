@@ -1,0 +1,4 @@
+{
+  "description": "Optional extension of coverage. Empty by default. Each entry must include record, intervals, reviewer, evidence and complete=true. Original explicit none nuclei remain available without this extension.",
+  "records": []
+}

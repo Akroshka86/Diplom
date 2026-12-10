@@ -1,0 +1,11 @@
+{
+  "fixed": [{"method": "legacy", "threshold_s": 0.5, "threshold_f": 0.5, "event_threshold": 0.5, "smooth_seconds": 0.0, "min_distance": 0.0}],
+  "tune": [
+    {"method": "legacy", "threshold_s": 0.5, "threshold_f": 0.5, "event_threshold": 0.5, "smooth_seconds": 0.0, "min_distance": 0.0},
+    {"method": "smooth", "threshold_s": 0.5, "threshold_f": 0.5, "event_threshold": 0.5, "smooth_seconds": 0.08, "min_distance": 0.0},
+    {"method": "peaks", "threshold_s": 0.5, "threshold_f": 0.5, "event_threshold": 0.5, "smooth_seconds": 0.0, "min_distance": 0.12},
+    {"method": "peaks", "threshold_s": 0.35, "threshold_f": 0.55, "event_threshold": 0.4, "smooth_seconds": 0.08, "min_distance": 0.12},
+    {"method": "peaks", "threshold_s": 0.55, "threshold_f": 0.35, "event_threshold": 0.6, "smooth_seconds": 0.08, "min_distance": 0.12},
+    {"method": "peaks", "threshold_s": 0.5, "threshold_f": 0.5, "event_threshold": 0.5, "smooth_seconds": 0.12, "min_distance": 0.2}
+  ]
+}

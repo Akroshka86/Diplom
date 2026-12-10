@@ -45,17 +45,22 @@ def features(x):
  base=np.column_stack([f0,delta,valid,e,np.r_[0,np.diff(e)],np.interp(times,t,centroid),np.interp(times,t,flat)])
  return np.column_stack([base,np.array([np.interp(times,t,v) for v in spectrum]).T]).astype('float32')
 
-def wav_features(x):
+def wav_features(x, device=None, amp=False):
  import torch
  from transformers import Wav2Vec2Model
+ from runtime import autocast
+ device=torch.device(device or "cpu")
  torch.set_num_threads(2)
- model=Wav2Vec2Model.from_pretrained(OUT/'pretrained',local_files_only=True).eval()
+ model=Wav2Vec2Model.from_pretrained(OUT/'pretrained',local_files_only=True).to(device).eval()
+ model.requires_grad_(False)
  parts=[]
  with torch.inference_mode():
   for start in range(0,len(x),16000*10):
    chunk=x[start:start+160000]; chunk=np.pad(chunk,(0,max(0,400-len(chunk))))
    chunk=(chunk-chunk.mean())/np.sqrt(chunk.var()+1e-7)
-   z=model(torch.tensor(chunk)[None]).last_hidden_state[0].numpy()
+   with autocast(device,amp):
+    hidden=model(torch.tensor(chunk,device=device)[None]).last_hidden_state[0]
+   z=hidden.float().cpu().numpy()
    # Encoder stride 20 ms, receptive-field centre about 12.5 ms.
    times=np.arange(len(z))*.02+.0125
    target=np.arange(0,min(160000,len(x)-start)/16000,.02)
